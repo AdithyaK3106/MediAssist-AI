@@ -489,7 +489,6 @@ def generate_clinical_knowledge(diseases):
         "Benign Prostatic Hyperplasia (BPH)": ["urinary", "metabolic"]
     }
     
-    # Display names & clinical descriptions
     display_names = {
         d: {
             "friendly_name": d,
@@ -550,7 +549,7 @@ def generate_clinical_knowledge(diseases):
         "Benign Prostatic Hyperplasia (BPH)": {"friendly_name": "Benign Prostatic Hyperplasia (BPH)", "description": "Non-malignant enlargement of the prostate gland in men, causing weak stream, urinary hesitancy, post-void dribbling, and frequent nocturia."}
     })
 
-    # Home remedies with strict severity gating
+    # Comprehensive evidence-based remedies and severity levels
     remedies = {
         # LOW SEVERITY (Home care allowed)
         "Common Cold": {
@@ -903,7 +902,6 @@ def generate_clinical_knowledge(diseases):
         }
     }
     
-    # Save JSON files in data/
     with open(DATA_DIR / "disease_categories.json", "w", encoding="utf-8") as f:
         json.dump(categories, f, indent=2)
     with open(DATA_DIR / "disease_display_names.json", "w", encoding="utf-8") as f:

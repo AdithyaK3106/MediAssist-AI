@@ -26,7 +26,7 @@ To overcome these structural limitations, we propose **MediAssist AI**: a hybrid
 
 Table I summarizes pivotal peer-reviewed contributions (2023–2026) that contextualize this work.
 
-### Table I: Comparative Analysis of Literature (2023–2026)
+### TABLE I: Architectural Comparison with Existing Healthcare Triage Paradigms
 
 | Citation | Research Paper & Venue | Core Methodology | Identified Research Gaps & Limitations |
 | :--- | :--- | :--- | :--- |

@@ -1,4 +1,8 @@
 {
+  "Acidity & Indigestion (Dyspepsia)": {
+    "friendly_name": "Acidity & Indigestion (Dyspepsia)",
+    "description": "Common upper gastrointestinal irritation causing heartburn, sour burping, bloating, and stomach discomfort after spicy or oily food."
+  },
   "Acne": {
     "friendly_name": "Acne",
     "description": "Preliminary presentation consistent with Acne. Professional clinical consultation advised."
@@ -170,6 +174,10 @@
   "Malaria": {
     "friendly_name": "Malaria",
     "description": "Parasitic infection transmitted by mosquitoes, typically presenting with cyclical chills, high fever, and sweating."
+  },
+  "Mechanical Low Back Strain": {
+    "friendly_name": "Mechanical Low Back Strain",
+    "description": "Muscular stiffness and aching in lower back following lifting, prolonged sitting, or bumpy commutes, without nerve radiation."
   },
   "Migraine": {
     "friendly_name": "Migraine",

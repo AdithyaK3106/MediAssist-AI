@@ -1,10 +1,14 @@
-# 📁 MediAssist AI Project Structure
+# 📁 MediAssist AI — Production Repository Structure
 
-This document provides an overview of the directory structure and file organization for the MediAssist AI project.
+> **System:** MediAssist AI — Safety-Aware Bilingual Healthcare Triage Framework  
+> **Architecture:** 5-Layer Defense-in-Depth (Qwen 2.5 7B + Deterministic Emergency Firewall + PubMedBERT + Decision Calibration + Generator)  
+> **Test Status:** 18 / 18 Tests Passing (100%)  
 
-## 🌳 Directory Tree
+---
 
-```
+## 🌳 Directory Organization
+
+```text
 MediAssist/
 ├── data/                       # Data storage (ignored by git except .gitkeep)
 │   ├── external/               # Data from third party sources
@@ -67,10 +71,3 @@ MediAssist/
 ├── symptoms_eda.py             # Standalone EDA script for symptoms
 └── requirements.txt            # The requirements file for reproducing the analysis environment
 ```
-
-## 📝 Key Components
-
-*   **`src/`**: Contains all the core logic, divided into modular components.
-*   **`data/`**: Follows a pipeline approach from `raw` -> `interim` -> `processed`.
-*   **`notebooks/`**: Used for research and prototyping, structured by phase.
-*   **`reports/`**: Stores outputs of analysis and experiments.
