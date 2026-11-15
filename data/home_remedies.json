@@ -37,6 +37,322 @@
       "Persistent vomiting or unexplained weight loss"
     ]
   },
+  "Acne": {
+    "severity": "low",
+    "home_care": [
+      "Wash face twice daily with mild cleanser",
+      "Avoid touching or squeezing blemishes",
+      "Use non-comedogenic skincare products"
+    ],
+    "seek_medical_attention_if": [
+      "Deep cystic, painful nodules develop",
+      "Severe scarring occurs"
+    ]
+  },
+  "Fungal Infection": {
+    "severity": "low",
+    "home_care": [
+      "Keep affected areas clean and completely dry",
+      "Wear loose breathable cotton clothing",
+      "Do not share personal towels or clothes"
+    ],
+    "seek_medical_attention_if": [
+      "Rash spreads rapidly or shows signs of bacterial infection (pus, warmth)",
+      "No improvement after 2 weeks of over-the-counter topical antifungal"
+    ]
+  },
+  "Impetigo": {
+    "severity": "low",
+    "home_care": [
+      "Gently cleanse sores with antibacterial soap and warm water",
+      "Cover sores loosely to prevent scratching and spread",
+      "Maintain strict hand washing"
+    ],
+    "seek_medical_attention_if": [
+      "Sores spread widely or show increased redness and swelling",
+      "Child develops fever or lethargy"
+    ]
+  },
+  "Scabies": {
+    "severity": "low",
+    "home_care": [
+      "Wash all clothing, bedding, and towels in hot water",
+      "Keep fingernails trimmed to avoid skin injury from scratching",
+      "Apply soothing calamine lotion for itching"
+    ],
+    "seek_medical_attention_if": [
+      "Secondary bacterial infection with pus or yellow crusts",
+      "Severe sleep loss due to intractable nocturnal itching",
+      "Close family contacts develop identical symptoms"
+    ]
+  },
+  "Cervical Spondylosis": {
+    "severity": "low",
+    "home_care": [
+      "Practice gentle neck stretches and maintain ergonomic posture",
+      "Apply warm compresses to stiff neck muscles",
+      "Use a supportive cervical pillow"
+    ],
+    "seek_medical_attention_if": [
+      "Numbness, loss of sensation, or shooting pain radiating down both arms",
+      "Difficulty holding objects or loss of grip strength"
+    ]
+  },
+  "Hemorrhoids": {
+    "severity": "low",
+    "home_care": [
+      "Increase dietary fiber (whole grains, vegetables, fruits)",
+      "Drink at least 2.5 to 3 liters of water daily",
+      "Take warm sitz baths for 15 minutes twice daily"
+    ],
+    "seek_medical_attention_if": [
+      "Substantial rectal bleeding or blood clots in stool",
+      "Severe constant anal pain or hard painful anal lump"
+    ]
+  },
+  "Varicose Veins": {
+    "severity": "low",
+    "home_care": [
+      "Elevate legs above heart level for 15 minutes daily",
+      "Avoid sitting or standing in one position for long stretches",
+      "Wear properly fitted graduated compression stockings"
+    ],
+    "seek_medical_attention_if": [
+      "Sudden severe leg swelling, redness, or heat",
+      "Skin over veins breaks open forming an ulcer"
+    ]
+  },
+  "Hypothyroidism": {
+    "severity": "low",
+    "home_care": [
+      "Ensure a balanced nutrient-dense diet rich in selenium and zinc",
+      "Engage in regular low-to-moderate aerobic exercise",
+      "Maintain consistent sleep and stress management"
+    ],
+    "seek_medical_attention_if": [
+      "Extreme cold intolerance with severe sluggishness or slow heart rate",
+      "Significant unexplained weight gain despite minimal eating",
+      "Severe depression or mental fog"
+    ]
+  },
+  "Iron Deficiency Anemia": {
+    "severity": "low",
+    "home_care": [
+      "Incorporate iron-rich foods (spinach, legumes, beetroot, dates, jaggery)",
+      "Consume Vitamin C alongside iron-rich meals to boost absorption",
+      "Avoid drinking tea or coffee directly with meals"
+    ],
+    "seek_medical_attention_if": [
+      "Shortness of breath on minimal exertion or chest discomfort",
+      "Fainting episodes (syncope) or extreme lightheadedness",
+      "Persistent rapid or pounding heart rate (palpitations)"
+    ]
+  },
+  "Vitamin D Deficiency": {
+    "severity": "low",
+    "home_care": [
+      "Get 15-20 minutes of midday sunlight exposure on arms and legs",
+      "Include fortified milk, mushrooms, and egg yolks in diet",
+      "Perform regular weight-bearing exercises to protect bone density"
+    ],
+    "seek_medical_attention_if": [
+      "Severe persistent bone pain or recurring muscle spasms",
+      "Frequent fractures following minor impact"
+    ]
+  },
+  "PCOS": {
+    "severity": "low",
+    "home_care": [
+      "Follow a low-glycemic, whole-food diet to manage insulin sensitivity",
+      "Exercise consistently for at least 30 minutes 5 days a week",
+      "Track menstrual cycles and symptoms diligently"
+    ],
+    "seek_medical_attention_if": [
+      "Severe sudden pelvic or lower abdominal pain",
+      "Unusually heavy bleeding lasting longer than 7 days causing faintness"
+    ]
+  },
+  "Acute Bronchitis": {
+    "severity": "low",
+    "home_care": [
+      "Drink warm fluids, broths, and honey lemon tea",
+      "Use a cool-mist humidifier in bedroom",
+      "Rest voice and body; avoid smoke exposure"
+    ],
+    "seek_medical_attention_if": [
+      "Cough lasts more than 3 weeks",
+      "Coughing up blood or rust-colored sputum",
+      "Shortness of breath or high fever >101\u00b0F"
+    ]
+  },
+  "Acute Sinusitis": {
+    "severity": "low",
+    "home_care": [
+      "Perform saline nasal irrigation 1-2 times daily",
+      "Inhale warm steam with eucalyptus or plain water",
+      "Apply warm moist towels across forehead and cheeks"
+    ],
+    "seek_medical_attention_if": [
+      "Severe headache or pain behind eyes not relieved by OTC painkillers",
+      "Swelling or redness around one or both eyes",
+      "High fever with stiff neck or vision changes"
+    ]
+  },
+  "Laryngitis": {
+    "severity": "low",
+    "home_care": [
+      "Rest your voice completely; avoid whispering",
+      "Inhale steam and use a room humidifier",
+      "Drink plenty of warm water and avoid caffeine/alcohol"
+    ],
+    "seek_medical_attention_if": [
+      "Hoarseness persists beyond 2 weeks",
+      "Difficulty breathing or swallowing",
+      "Coughing up blood"
+    ]
+  },
+  "Oral Thrush": {
+    "severity": "low",
+    "home_care": [
+      "Rinse mouth with warm mild salt water",
+      "Maintain good oral hygiene; replace toothbrush frequently",
+      "Rinse mouth thoroughly after using steroid inhalers"
+    ],
+    "seek_medical_attention_if": [
+      "White patches bleed significantly or spread to esophagus causing painful swallowing",
+      "High fever or immune-compromised state"
+    ]
+  },
+  "Conjunctivitis": {
+    "severity": "low",
+    "home_care": [
+      "Apply cool or warm moist compresses to closed eyes",
+      "Clean crusts gently from inner to outer eye with sterile gauze",
+      "Do not wear contact lenses until completely resolved",
+      "Wash hands frequently to avoid cross-contamination"
+    ],
+    "seek_medical_attention_if": [
+      "Severe eye pain, extreme photophobia, or vision impairment",
+      "Copious thick yellow-green pus re-accumulating continuously",
+      "Symptoms fail to improve after 3 to 4 days"
+    ]
+  },
+  "Eczema": {
+    "severity": "low",
+    "home_care": [
+      "Apply thick fragrance-free emollient creams within 3 minutes of bathing",
+      "Take short lukewarm showers rather than hot baths",
+      "Wear soft, breathable cotton clothing and avoid wool",
+      "Keep fingernails trimmed short to prevent skin breakdown"
+    ],
+    "seek_medical_attention_if": [
+      "Skin patches become intensely red, warm, oozing pus, or honey-colored crusts",
+      "Eczema suddenly spreads widely with high fever"
+    ]
+  },
+  "Contact Dermatitis": {
+    "severity": "low",
+    "home_care": [
+      "Wash the exposed skin immediately with mild soap and cool water",
+      "Apply cool wet compresses to relieve itching and burning",
+      "Use fragrance-free calamine lotion or colloidal oatmeal baths"
+    ],
+    "seek_medical_attention_if": [
+      "Rash covers large areas of body or involves eyes, mouth, or genitals",
+      "Blisters become infected with yellow oozing discharge",
+      "Severe burning pain does not improve within a week"
+    ]
+  },
+  "Seborrheic Dermatitis": {
+    "severity": "low",
+    "home_care": [
+      "Use medicated anti-dandruff shampoos containing ketoconazole, zinc pyrithione, or selenium sulfide",
+      "Avoid harsh soaps and alcohol-based grooming products",
+      "Gently soften and remove flakes with mineral oil before washing"
+    ],
+    "seek_medical_attention_if": [
+      "Skin develops signs of infection (increased heat, swelling, pus)",
+      "Severe widespread redness not responding to medicated shampoos"
+    ]
+  },
+  "Rosacea": {
+    "severity": "low",
+    "home_care": [
+      "Identify and avoid dietary triggers (spicy food, hot beverages, alcohol)",
+      "Apply broad-spectrum mineral sunscreen (SPF 30+) daily",
+      "Use gentle, fragrance-free skin cleansers and avoid scrubbing"
+    ],
+    "seek_medical_attention_if": [
+      "Eyes feel dry, gritty, red, or light-sensitive (ocular rosacea)",
+      "Nose skin thickens and becomes visibly bulbous (rhinophyma)"
+    ]
+  },
+  "Carpal Tunnel Syndrome": {
+    "severity": "low",
+    "home_care": [
+      "Wear a neutral wrist splint at night during sleep",
+      "Take regular 5-minute ergonomic breaks during computer or typing work",
+      "Perform gentle wrist and finger stretching exercises",
+      "Avoid prolonged tight gripping or sustained wrist bending"
+    ],
+    "seek_medical_attention_if": [
+      "Persistent numbness that does not resolve during daytime",
+      "Visible muscle thinning or wasting at base of thumb (thenar atrophy)",
+      "Frequently dropping objects due to hand weakness"
+    ]
+  },
+  "Gastritis": {
+    "severity": "low",
+    "home_care": [
+      "Eat smaller, frequent, non-irritating meals",
+      "Avoid NSAID painkillers (ibuprofen, aspirin), alcohol, and caffeine",
+      "Do not lie down immediately after eating"
+    ],
+    "seek_medical_attention_if": [
+      "Vomiting blood or coffee-ground material",
+      "Black, tarry stools (melena)",
+      "Severe unrelenting upper abdominal pain"
+    ]
+  },
+  "Irritable Bowel Syndrome (IBS)": {
+    "severity": "low",
+    "home_care": [
+      "Follow a structured low-FODMAP dietary approach with guidance",
+      "Gradually increase dietary soluble fiber intake (psyllium husk)",
+      "Stay well hydrated and engage in regular stress-reducing activities",
+      "Keep a daily food and symptom diary to identify trigger foods"
+    ],
+    "seek_medical_attention_if": [
+      "Unexplained rapid weight loss",
+      "Rectal bleeding or dark blood in stool",
+      "Onset of symptoms after age 50 or pain that wakes you up from sleep"
+    ]
+  },
+  "Benign Prostatic Hyperplasia (BPH)": {
+    "severity": "low",
+    "home_care": [
+      "Limit fluid intake in the evening 2-3 hours before bedtime",
+      "Avoid caffeine, alcohol, and over-the-counter decongestants",
+      "Practice double voiding (waiting a moment and urinating again)"
+    ],
+    "seek_medical_attention_if": [
+      "Complete inability to pass urine (acute urinary retention emergency)",
+      "Burning pain during urination with high fever (acute prostatitis/UTI)",
+      "Visible blood in urine (gross hematuria)"
+    ]
+  },
+  "Inguinal Hernia": {
+    "severity": "low",
+    "home_care": [
+      "Avoid heavy lifting and straining during bowel movements",
+      "Maintain a healthy body weight and consume high fiber to prevent constipation",
+      "Wear a supportive garment if advised by a surgeon"
+    ],
+    "seek_medical_attention_if": [
+      "\ud83d\udea8 Hernia bulge becomes suddenly extremely painful, firm, tender, and cannot be pushed back (incarcerated/strangulated hernia)",
+      "Accompanied by nausea, vomiting, or inability to pass gas"
+    ]
+  },
   "Influenza (Flu)": {
     "severity": "moderate",
     "home_care": [
@@ -63,6 +379,19 @@
       "Inability to keep any liquids down for >12 hours"
     ]
   },
+  "Amoebiasis": {
+    "severity": "moderate",
+    "home_care": [
+      "Frequent sips of ORS solution to maintain electrolyte balance",
+      "Eat freshly prepared light foods; drink strictly boiled water",
+      "Avoid raw street food and unpasteurized drinks"
+    ],
+    "seek_medical_attention_if": [
+      "Frequent bloody stools with severe tenesmus (straining)",
+      "High fever with chills",
+      "Right upper quadrant abdominal tenderness (suspected amoebic liver abscess)"
+    ]
+  },
   "Migraine": {
     "severity": "moderate",
     "home_care": [
@@ -75,12 +404,270 @@
       "Headache accompanied by stiff neck, fever, or vision loss"
     ]
   },
+  "Asthma": {
+    "severity": "moderate",
+    "home_care": [
+      "Use prescribed rescue inhaler promptly as directed",
+      "Sit upright and maintain calm, slow breathing",
+      "Avoid known airborne allergens and smoke"
+    ],
+    "seek_medical_attention_if": [
+      "Severe breathlessness where speaking full sentences is difficult",
+      "Fingernails or lips turning bluish",
+      "Rescue inhaler provides no relief after 15 minutes"
+    ]
+  },
+  "Arthritis": {
+    "severity": "moderate",
+    "home_care": [
+      "Apply warm compresses to stiff joints or ice packs to inflamed joints",
+      "Perform gentle low-impact exercises (swimming, cycling)",
+      "Maintain a healthy body weight to reduce joint load"
+    ],
+    "seek_medical_attention_if": [
+      "Joint becomes hot, intensely red, and swollen with fever (suspected septic arthritis)",
+      "Sudden inability to bear weight on the joint"
+    ]
+  },
+  "Chicken Pox": {
+    "severity": "moderate",
+    "home_care": [
+      "Apply calamine lotion to reduce intense itching",
+      "Take cool baths with baking soda or oatmeal",
+      "Keep patient well-hydrated and isolated until blisters crust"
+    ],
+    "seek_medical_attention_if": [
+      "Rash spreads to the eyes",
+      "Shortness of breath, persistent cough, or severe headache develops",
+      "Skin blisters become infected with oozing pus"
+    ]
+  },
+  "Diabetes": {
+    "severity": "moderate",
+    "home_care": [
+      "Monitor capillary blood glucose levels regularly",
+      "Adhere strictly to prescribed dietary guidelines and hydration",
+      "Inspect feet daily for any minor cuts or sores"
+    ],
+    "seek_medical_attention_if": [
+      "Blood glucose reading consistently exceeds 250 mg/dL or drops below 70 mg/dL",
+      "Signs of ketoacidosis: fruity breath, confusion, extreme thirst, deep breathing",
+      "Non-healing wound or foot infection"
+    ]
+  },
+  "Hypertension": {
+    "severity": "moderate",
+    "home_care": [
+      "Reduce dietary sodium intake and avoid processed foods",
+      "Engage in moderate daily cardiovascular activity",
+      "Practice deep breathing or stress relaxation exercises"
+    ],
+    "seek_medical_attention_if": [
+      "Blood pressure reading exceeds 180/120 mmHg (Hypertensive Urgency/Crisis)",
+      "Severe headache, chest discomfort, or blurred vision"
+    ]
+  },
+  "Peptic Ulcer Disease": {
+    "severity": "moderate",
+    "home_care": [
+      "Eat smaller, more frequent meals; avoid skipping meals",
+      "Avoid NSAID painkillers (ibuprofen, aspirin), alcohol, and caffeine",
+      "Do not eat within 3 hours of sleeping"
+    ],
+    "seek_medical_attention_if": [
+      "Vomiting blood or coffee-ground material",
+      "Black, tarry, foul-smelling stools (melena)",
+      "Sudden, sharp, agonizing stomach pain (suspected perforation)"
+    ]
+  },
+  "Psoriasis": {
+    "severity": "moderate",
+    "home_care": [
+      "Apply thick emollient moisturizers immediately after bathing",
+      "Take brief warm baths with gentle soap",
+      "Expose affected skin to brief natural sunlight"
+    ],
+    "seek_medical_attention_if": [
+      "Psoriasis suddenly spreads over more than 50% of the body surface",
+      "Joints become swollen, stiff, and painful (psoriatic arthritis)"
+    ]
+  },
+  "Urinary Tract Infection (UTI)": {
+    "severity": "moderate",
+    "home_care": [
+      "Drink plenty of water (2 to 3 liters daily) to flush urinary tract",
+      "Urinate frequently and do not hold urine",
+      "Avoid caffeinated and alcoholic beverages"
+    ],
+    "seek_medical_attention_if": [
+      "High fever with chills and shaking rigors",
+      "Flank or lower back pain (suspected kidney infection/pyelonephritis)",
+      "Visible blood in urine with severe pain"
+    ]
+  },
+  "Drug Reaction": {
+    "severity": "moderate",
+    "home_care": [
+      "Immediately stop taking the suspected non-essential offending medication",
+      "Apply cool wet compresses to relieve burning skin",
+      "Take cool showers with mild fragrance-free soap"
+    ],
+    "seek_medical_attention_if": [
+      "Difficulty breathing, wheezing, or tightness in throat",
+      "Swelling of lips, tongue, or eyes (angioedema)",
+      "Blistering or peeling of skin on lips or inside mouth"
+    ]
+  },
+  "Cholecystitis": {
+    "severity": "moderate",
+    "home_care": [
+      "Avoid all fatty, fried, or greasy meals",
+      "Stay hydrated with clear fluids",
+      "Rest in a comfortable position"
+    ],
+    "seek_medical_attention_if": [
+      "High fever with chills and right upper quadrant guarding",
+      "Yellowing of eyes or skin (jaundice)",
+      "Severe persistent pain >6 hours"
+    ]
+  },
+  "Kidney Stone": {
+    "severity": "moderate",
+    "home_care": [
+      "Drink 2.5 to 3 liters of water daily to facilitate stone passage",
+      "Apply warm heating pad to lower back for flank spasms",
+      "Take over-the-counter pain relief as advised by doctor"
+    ],
+    "seek_medical_attention_if": [
+      "Inability to urinate (urinary retention)",
+      "High fever with chills (infected stone emergency)",
+      "Severe uncontrolled vomiting or gross blood in urine"
+    ]
+  },
+  "COPD": {
+    "severity": "moderate",
+    "home_care": [
+      "Use prescribed bronchodilator inhalers as scheduled",
+      "Practice pursed-lip breathing exercises",
+      "Avoid tobacco smoke, dust, and cold damp air"
+    ],
+    "seek_medical_attention_if": [
+      "Rapid worsening of shortness of breath at rest",
+      "Change in sputum color to thick yellow/green with fever",
+      "Confusion, extreme sleepiness, or blue lips"
+    ]
+  },
+  "Strep Throat": {
+    "severity": "moderate",
+    "home_care": [
+      "Warm salt water gargle 3-4 times daily",
+      "Drink soothing warm liquids like honey-lemon tea",
+      "Rest voice and stay well hydrated"
+    ],
+    "seek_medical_attention_if": [
+      "Difficulty breathing or swallowing saliva",
+      "Inability to open mouth fully (trismus / peritonsillar abscess)",
+      "High fever not responding to medication"
+    ]
+  },
+  "Tonsillitis": {
+    "severity": "moderate",
+    "home_care": [
+      "Salt water gargles and throat lozenges",
+      "Cold ice pops or cool liquids to soothe throat swelling",
+      "Adequate rest and hydration"
+    ],
+    "seek_medical_attention_if": [
+      "Swelling causing airway obstruction or noisy breathing",
+      "Severe unilateral throat pain with muffled 'hot potato' voice",
+      "Inability to swallow liquids"
+    ]
+  },
+  "Acute Otitis Media": {
+    "severity": "moderate",
+    "home_care": [
+      "Apply warm compress to the outer ear for pain relief",
+      "Keep ear dry; avoid swimming or water entry",
+      "Rest with head slightly elevated"
+    ],
+    "seek_medical_attention_if": [
+      "Pus or blood draining from ear canal",
+      "High fever with neck stiffness or severe dizziness",
+      "Swelling or redness behind the ear (mastoiditis)"
+    ]
+  },
+  "Gout": {
+    "severity": "moderate",
+    "home_care": [
+      "Elevate and rest the affected inflamed joint",
+      "Apply ice pack wrapped in a towel for 15-20 minutes",
+      "Drink 2 to 3 liters of water to aid uric acid excretion",
+      "Avoid red meat, seafood, beer, and high-fructose corn syrup"
+    ],
+    "seek_medical_attention_if": [
+      "High fever with joint redness (ruling out septic arthritis)",
+      "Involvement of multiple joints simultaneously",
+      "Inability to bear any weight for >48 hours"
+    ]
+  },
+  "Sciatica": {
+    "severity": "moderate",
+    "home_care": [
+      "Apply alternating ice and heat packs to lower back and glutes",
+      "Engage in gentle walking and avoid prolonged bed rest or prolonged sitting",
+      "Sleep with a pillow between knees when on side"
+    ],
+    "seek_medical_attention_if": [
+      "Loss of bladder or bowel control (cauda equina syndrome emergency)",
+      "Numbness in the groin or saddle area",
+      "Progressive leg weakness or foot drop (inability to lift foot)"
+    ]
+  },
+  "Osteoarthritis": {
+    "severity": "moderate",
+    "home_care": [
+      "Perform regular low-impact exercises (swimming, stationary cycling, walking)",
+      "Apply heat wraps before activity and ice packs after activity",
+      "Maintain a healthy body weight to decrease joint loading",
+      "Use walking aids or knee braces during flare-ups"
+    ],
+    "seek_medical_attention_if": [
+      "Joint suddenly becomes red, hot, and severely swollen with fever",
+      "Sudden complete loss of joint motion or inability to bear weight"
+    ]
+  },
+  "Bell Palsy": {
+    "severity": "moderate",
+    "home_care": [
+      "Apply lubricating eye drops frequently and use eye ointment at night",
+      "Wear an eye patch or protective goggles to shield exposed eye from dust",
+      "Perform gentle facial massage as recommended by physiotherapist"
+    ],
+    "seek_medical_attention_if": [
+      "Weakness or numbness develops in arms, legs, or body (rule out stroke)",
+      "Severe eye pain, redness, or corneal ulceration",
+      "No signs of facial improvement after 3 weeks"
+    ]
+  },
+  "Pelvic Inflammatory Disease": {
+    "severity": "moderate",
+    "home_care": [
+      "Complete full course of prescribed clinical antibiotics without interruption",
+      "Rest and avoid strenuous activities during active inflammation",
+      "Ensure sexual partner is evaluated and treated simultaneously"
+    ],
+    "seek_medical_attention_if": [
+      "High fever with shaking chills and severe lower abdominal guarding",
+      "Inability to keep oral medications down due to vomiting",
+      "Pelvic pain rapidly worsening or causing faintness"
+    ]
+  },
   "Dengue": {
     "severity": "high",
     "home_care": [],
     "seek_medical_attention_if": [
-      "Immediate consultation required for platelet monitoring",
-      "Seek emergency care if bleeding gums, blood in stool, or persistent severe vomiting occurs"
+      "Immediate clinical consultation required for platelet count monitoring",
+      "Seek emergency care if bleeding gums, blood in vomit, or persistent severe vomiting occurs"
     ],
     "doctor_visit": "Consult a physician immediately for Dengue NS1/IgM and CBC blood tests."
   },
@@ -93,11 +680,21 @@
     ],
     "doctor_visit": "Visit a clinic immediately for antimalarial prescription."
   },
+  "Typhoid": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "Requires blood culture and targeted antibiotic therapy under medical supervision",
+      "Immediate hospitalization if severe abdominal pain or delirium occurs"
+    ],
+    "doctor_visit": "Immediate clinical consultation required for blood work (Widal / Blood Culture) and antibiotics."
+  },
   "Pneumonia": {
     "severity": "high",
     "home_care": [],
     "seek_medical_attention_if": [
-      "Seek urgent emergency care if lips turn bluish or breathing is rapid and labored"
+      "Seek urgent emergency care if lips turn bluish or breathing is rapid and labored",
+      "High fever with shaking chills and rust-colored sputum"
     ],
     "doctor_visit": "Immediate clinical evaluation and chest imaging required."
   },
@@ -105,8 +702,95 @@
     "severity": "high",
     "home_care": [],
     "seek_medical_attention_if": [
-      "Seek immediate medical attention for sputum AFB testing and chest X-ray"
+      "Seek immediate medical attention for sputum AFB testing and chest X-ray",
+      "Coughing up blood (hemoptysis) requires prompt medical intervention"
     ],
     "doctor_visit": "Strictly requires supervised clinical anti-tubercular therapy (DOTS)."
+  },
+  "Jaundice": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "Requires comprehensive Liver Function Tests (LFT) and abdominal ultrasound",
+      "Seek emergency care if confusion, extreme drowsiness, or bleeding tendency appears"
+    ],
+    "doctor_visit": "Prompt clinical consultation for liver function assessment and etiology diagnosis."
+  },
+  "Snake Bite": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "\ud83d\udea8 CRITICAL MEDICAL EMERGENCY: Immobilize the limb and proceed immediately to the nearest hospital equipped with anti-snake venom",
+      "Do not cut, suck venom, or apply tight tourniquets"
+    ],
+    "doctor_visit": "Immediate emergency room admission required."
+  },
+  "Stroke": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "\ud83d\udea8 CRITICAL MEDICAL EMERGENCY: Call 112/108 immediately for acute thrombolytic stroke evaluation (FAST protocol)",
+      "Note the exact time symptoms started"
+    ],
+    "doctor_visit": "Immediate emergency room admission with stroke unit capability required."
+  },
+  "Heart Attack": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "\ud83d\udea8 CRITICAL MEDICAL EMERGENCY: Call 112/108 immediately for cardiac catheterization / ECG evaluation",
+      "Keep patient seated, loosen tight clothing, and await ambulance"
+    ],
+    "doctor_visit": "Immediate emergency room admission with cardiac ICU capability required."
+  },
+  "Appendicitis": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "Severe right lower abdominal pain with rebound tenderness",
+      "High fever with chills and persistent vomiting",
+      "Sudden relief followed by diffuse peritonitis pain (suspected perforation)"
+    ],
+    "doctor_visit": "\ud83d\udea8 CRITICAL SURGICAL EMERGENCY: Immediate emergency department evaluation required for suspected acute appendicitis."
+  },
+  "Acute Pancreatitis": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "Agonizing epigastric pain radiating to back",
+      "Persistent vomiting and inability to keep fluids down",
+      "Low blood pressure, rapid pulse, or fever"
+    ],
+    "doctor_visit": "\ud83d\udea8 CRITICAL MEDICAL EMERGENCY: Immediate hospitalization required for IV hydration, analgesia, and pancreatic enzymes monitoring."
+  },
+  "Pulmonary Embolism": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "Sudden sharp pleuritic chest pain with severe shortness of breath",
+      "Coughing up blood (hemoptysis)",
+      "Rapid heart rate, syncope, or bluish lips/fingers"
+    ],
+    "doctor_visit": "\ud83d\udea8 CRITICAL CARDIOVASCULAR EMERGENCY: Call 112/108 immediately for urgent CT pulmonary angiography and anticoagulation."
+  },
+  "Food Allergy": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "Swelling of lips, tongue, or airway causing throat tightness",
+      "Wheezing, difficulty breathing, or stridor",
+      "Dizziness, fainting, or sudden blood pressure drop"
+    ],
+    "doctor_visit": "\ud83d\udea8 CRITICAL ANAPHYLAXIS RISK: Administer epinephrine auto-injector if available and seek immediate emergency department care."
+  },
+  "Pyelonephritis": {
+    "severity": "high",
+    "home_care": [],
+    "seek_medical_attention_if": [
+      "High swinging fever >102\u00b0F with severe shivering rigors",
+      "Unilateral flank or kidney angle punch tenderness",
+      "Intractable nausea, vomiting, or cloudy foul-smelling urine"
+    ],
+    "doctor_visit": "Immediate medical consultation and renal ultrasound/urine culture required for targeted antibiotic therapy."
   }
 }

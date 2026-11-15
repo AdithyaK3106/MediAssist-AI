@@ -1,0 +1,201 @@
+disease,symptom_text,language,severity
+Appendicitis,"Doctor, since 3 AM I woke up with an agonizing cramp around my belly button, but over the last four hours it has shifted right above my right hip. Every time I cough or take a step, it feels like a knife stabbing into my lower right stomach.",en,high
+Appendicitis,"I've been feeling nauseated all morning and can't even look at food. There is a deep, persistent ache in the bottom right side of my tummy. When I gently pressed on it and let go quickly, the pain shot through the roof.",en,high
+Appendicitis,"My teenager has been lying curled up in fetal position with a low grade fever around 100.4. She is complaining of unbearable soreness on the lower right flank of her abdomen and threw up twice.",en,high
+Appendicitis,"Sharp stabbing pain in the right iliac fossa for 18 hours. It started as general indigestion yesterday, but now it is localized and intensely tender to touch with noticeable abdominal wall guarding.",en,high
+Appendicitis,"I cannot stand up straight without severe pain pulling in my right lower belly. Bumping the car over road potholes on the way here caused excruciating agony in that exact spot.",en,high
+Appendicitis,"Started with mild diarrhea and bloating yesterday evening, but today it morphed into an unrelenting throbbing pain low on my right side accompanied by chills and loss of appetite.",en,high
+Appendicitis,"Severe right sided abdominal pain that is progressively worsening over the past 12 hours. The pain intensifies when extending my right leg backwards.",en,high
+Appendicitis,"There is a severe persistent ache in my lower right abdomen that won't go away. I tried taking an antacid thinking it was gas, but the pain just kept escalating and now I feel feverish.",en,high
+Appendicitis,"Excruciating abdominal tenderness centered midway between my navel and right hip bone. It hurts when I take deep breaths and my stomach feels rigid like a board.",en,high
+Appendicitis,"Feeling very sick with hot flushes, nausea, and an acute sharp cramp on the lower right side of my abdomen that started 8 hours ago and has doubled in intensity.",en,high
+Appendicitis,"I have had dull pain in my stomach for two days that suddenly became intensely sharp and centered strictly in my right lower side, making walking almost impossible.",en,high
+Appendicitis,"Persistent localized tenderness in the right lower quadrant, unable to pass gas or eat anything without feeling like vomiting.",en,high
+Appendicitis,"Woke up with sharp agonizing stomach ache concentrated near my right pelvis. Coughing, laughing, or sneezing triggers intense spasms in that exact area.",en,high
+Appendicitis,"Began as vague stomach discomfort yesterday afternoon, but by midnight settled into a relentless agonizing throbbing in the lower right flank with mild shivering.",en,high
+Appendicitis,"Unbearable sharp localized pain in the right side of the belly, accompanied by mild fever, dry mouth, and complete inability to keep fluids down.",en,high
+Appendicitis,"Severe abdominal colic that migrated from epigastrium to the right iliac fossa over 10 hours with positive rebound tenderness and tachycardia.",en,high
+Appendicitis,"Every step I take sends a jolt of pain through the right lower portion of my stomach. Lying completely still with my right knee drawn to my chest is the only bearable posture.",en,high
+Appendicitis,"Stomach is hurting terribly on the lower right side. I feel bloated and constipated, but straining causes immense sharp stabbing in the lower abdomen.",en,high
+Appendicitis,"Acute onset of lower right abdominal tenderness that feels like intense swelling or tearing inside, with low grade temperature and dry retching.",en,high
+Appendicitis,"Pain located strictly in McBurney's point with palpable muscular resistance and persistent nausea since early morning.",en,high
+Appendicitis,"कल रात से नाभि के आसपास हल्का दर्द था, लेकिन सुबह होते-होते यह पेट के बिल्कुल निचले दाहिने हिस्से में चला गया। अब वहां हल्का छूने पर भी ऐसा लगता है जैसे कोई सुई चुभो रहा हो।",hi,high
+Appendicitis,"पेट के दाहिने हिस्से में असहनीय तेज दर्द है जो खांसने या करवट लेने पर बहुत तेज हो जाता है। मुझे उल्टी जैसा महसूस हो रहा है और भूख पूरी तरह खत्म हो गई है।",hi,high
+Appendicitis,"सीधा खड़ा नहीं हो पा रहा हूं, पेट के निचले दाहिने भाग में बहुत भयानक खिंचाव और चुभन है। हल्का बुखार भी महसूस हो रहा है।",hi,high
+Appendicitis,"कल से पेट दर्द था, आज दाहिनी तरफ इतनी तेज टीस उठ रही है कि पैर मोड़कर लेटने पर ही थोड़ा आराम मिलता है। पेट छूने पर एकदम कड़ा महसूस हो रहा है।",hi,high
+Appendicitis,"पेट के निचले दाएं हिस्से में असहनीय दर्द और मतली। गैस की दवा ली पर कोई असर नहीं हुआ, दर्द हर घंटे बढ़ता ही जा रहा है।",hi,high
+Appendicitis,"चलने पर पेट के दाईं तरफ बहुत तेज झटका लगता है। हल्का-हल्का बुखार है और दो बार उल्टी हो चुकी है।",hi,high
+Appendicitis,"नाभि से शुरू होकर दाईं तरफ नीचे फैलने वाला भयंकर दर्द, जिससे पेट में सूजन और छूने पर बहुत तेज चीख निकल जाती है।",hi,high
+Appendicitis,"दोपहर से पेट के निचले दाहिने कोने में बहुत तेज ऐंठन है। खांसने पर ऐसा लगता है जैसे अंदर कुछ फट जाएगा।",hi,high
+Appendicitis,"अचानक पेट के निचले हिस्से में दाईं तरफ तेज चुभन शुरू हुई। मुंह सूख रहा है और हल्का ताप चढ़ा हुआ है।",hi,high
+Appendicitis,"पेट के दाएं हिस्से में पत्थर जैसी जकड़न और असहनीय दर्द, जो पिछले 12 घंटों से लगातार तेज होता जा रहा है।",hi,high
+Appendicitis,"Kal raat se naabhi ke paas pain tha, abhi lower right side me shift ho gaya hai aur bohot sharp stabbing dard ho raha hai walk karne pe.",hinglish,high
+Appendicitis,"Right side lower pet me itna tez dard hai ki khansi aane par cheekh nikal jati hai, sath me ulti jaisa lag raha hai aur fever hai.",hinglish,high
+Appendicitis,"Seedhe khade hone me right lower abdomen me extreme khinchav feel ho raha hai, leg fold karke sone par hi thoda relief milta hai.",hinglish,high
+Appendicitis,"Gas ki tablet li thi par right side ka unbearable pain kam nahi ho raha, pet ko touch karne par bhi bohot tez lagta hai.",hinglish,high
+Appendicitis,"12 ghante se right flank me continuous pain hai jo dheere dheere severe ho gaya, bhookh bilkul nahi lag rahi aur nausea hai.",hinglish,high
+Appendicitis,"Chalne par right lower stomach me shock jaisa pain lag raha hai, halka bukhar hai aur do baar vomiting ho chuki hai.",hinglish,high
+Appendicitis,"Lower right abdomen me intense throbbing dard hai jo pichle 8 ghante me double ho gaya hai, bilkul bend hoke chalna pad raha hai.",hinglish,high
+Appendicitis,"Achanak se pet ke right side niche tez chubhan shuru hui, khana khane ka bilkul mann nahi hai aur pet tight ho gaya hai.",hinglish,high
+Appendicitis,"Right side pelvic bone ke paas sharp agonizing pain jo sneezing ya coughing par bohot explode hota hai.",hinglish,high
+Appendicitis,"Pehle pet ke beech me dard tha, ab right side neeche bohot severe ho gaya hai aur temperature 100 touch kar raha hai.",hinglish,high
+Acute Pancreatitis,"Doctor, I have this burning, unbearable pain in the upper middle of my belly that goes straight through into my backbone. I have vomited five times today and it gave zero relief to the stomach pain.",en,high
+Acute Pancreatitis,"Excruciating upper abdominal agony that flared up terribly after a heavy dinner with alcohol last evening. Leaning forward slightly eases the pain, but lying flat on my back makes it feel like my stomach is tearing apart.",en,high
+Acute Pancreatitis,"Continuous severe epigastric pain boring through to my mid-back. My abdomen feels swollen, bloated, and extremely tender, and my heart has been racing rapidly.",en,high
+Acute Pancreatitis,"I can't stop retching and vomiting bile. The pain at the top of my stomach is constant, dull yet deeply intense, and radiates horizontally into my lower back ribs.",en,high
+Acute Pancreatitis,"Agonizing pain in the pit of my stomach that started suddenly 6 hours ago. It is steady and piercing, completely unresponsive to antacids, and breathing deeply feels uncomfortable.",en,high
+Acute Pancreatitis,"Patient presents with intense epigastric tenderness radiating to the dorsolumbar spine, tachycardia of 115 bpm, low-grade fever, and marked abdominal distension.",en,high
+Acute Pancreatitis,"The pain is right below my breastbone and it feels like a heavy burning stone pressing down, with a band of ache encircling my upper abdomen into the spine.",en,high
+Acute Pancreatitis,"Violent nausea with persistent dry heaving and a deep, agonizing ache in the upper gut that worsens whenever I try to swallow even a sip of water.",en,high
+Acute Pancreatitis,"I have had gallstones before, but today I have this sudden agonizing knot of burning pain across my upper abdomen radiating straight into my shoulder blades and back.",en,high
+Acute Pancreatitis,"Severe constant pain across my upper belly that makes it difficult to sit upright. My skin feels clammy, pulse is fast, and my belly is firm and tender when touched.",en,high
+Acute Pancreatitis,"Piercing epigastric pain that started abruptly 4 hours after a rich oily meal. Every bout of vomiting leaves my throat raw, but the burning belly pain remains relentless.",en,high
+Acute Pancreatitis,"Belly is swollen like a balloon and hurting intensely in the upper midline, with a sensation of intense internal heat spreading into the lumbar area.",en,high
+Acute Pancreatitis,"Deep visceral agony in the upper abdomen requiring me to sit hunched over with my knees drawn to my chest to breathe comfortably.",en,high
+Acute Pancreatitis,"Unremitting burning pain under the ribs in the center, accompanied by rapid shallow breathing, profuse cold sweats, and repeated bilious emesis.",en,high
+Acute Pancreatitis,"Severe epigastric pain boring straight backwards into the spine, accompanied by abdominal guarding and complete intolerance to oral intake.",en,high
+Acute Pancreatitis,"Crucial burning pain centered high in the abdomen that does not let up for even a minute. I feel dizzy, faint, and feverish.",en,high
+Acute Pancreatitis,"Agonizing pain in the upper stomach area that radiates to both flanks and the back, accompanied by dark yellow vomiting and extreme exhaustion.",en,high
+Acute Pancreatitis,"My pulse is pounding in my ears, my belly is bloated and rigid, and there is a burning, gnawing pain high in my stomach radiating to the back ribs.",en,high
+Acute Pancreatitis,"Sudden, knife-like pain in the epigastric region piercing to the back, triggered after a weekend of heavy eating and drinking.",en,high
+Acute Pancreatitis,"Relentless central upper abdominal distress that worsens when lying supine and is accompanied by low blood pressure and clammy skin.",en,high
+Acute Pancreatitis,"पेट के ऊपरी हिस्से में सीने की हड्डी के ठीक नीचे बहुत भयानक जलन और दर्द है जो सीधा पीठ की तरफ जा रहा है। पांच बार उल्टी हो चुकी है लेकिन दर्द रत्ती भर कम नहीं हुआ।",hi,high
+Acute Pancreatitis,"आगे झुककर बैठने पर पेट दर्द में थोड़ा सा सहारा मिलता है, सीधा लेटते ही ऐसा लगता है जैसे पेट और रीढ़ की हड्डी में आग लग गई हो।",hi,high
+Acute Pancreatitis,"पेट में बहुत तेज भारीपन, सूजन और पसलियों के नीचे गहरा दर्द। दिल की धड़कन बहुत तेज चल रही है और सांस लेने में भी तकलीफ हो रही है।",hi,high
+Acute Pancreatitis,"कल भारी खाना खाने के बाद आधी रात से पेट के ऊपरी हिस्से में असहनीय दर्द शुरू हुआ जो पीठ के आर-पार चीरता हुआ महसूस हो रहा है।",hi,high
+Acute Pancreatitis,"लगातार कड़वे पीले पानी की उल्टी हो रही है। पेट पूरी तरह पत्थर जैसा कड़ा हो गया है और ऊपरी हिस्से में बहुत तेज जलन है।",hi,high
+Acute Pancreatitis,"पेट के बीचों-बीच पसलियों के संगम पर बहुत गहरा चुभने वाला दर्द जो पीछे पीठ में फैल रहा है। पानी पीने पर भी दर्द की तेज लहर उठती है।",hi,high
+Acute Pancreatitis,"ठंडे पसीने आ रहे हैं, चक्कर आ रहे हैं और पेट के ऊपरी भाग में लगातार आग जैसी जलन और भयानक दर्द बना हुआ है।",hi,high
+Acute Pancreatitis,"पेट बहुत फूल गया है, छूने पर बहुत तेज दर्द होता है और पीठ के बीच में ऐसा लगता है जैसे कोई गर्म सरिया दबा रहा हो।",hi,high
+Acute Pancreatitis,"उल्टी करते-करते गला छिल गया पर पेट का दर्द एक सेकंड के लिए भी शांत नहीं हुआ। आगे की तरफ झुककर बैठना ही एकमात्र सहारा है।",hi,high
+Acute Pancreatitis,"तेज बुखार, तेज नाड़ी और पेट के ऊपरी हिस्से में भयंकर चुभन जो पिछले 8 घंटों से लगातार बढ़ रही है।",hi,high
+Acute Pancreatitis,"Upper stomach me severe burning pain hai jo seedha peeth ke peeche nikal raha hai, aage bend hoke baithne par thoda aaram milta hai.",hinglish,high
+Acute Pancreatitis,"5 baar vomiting ho chuki hai par pet dard bilkul kam nahi ho raha, upper abdomen me lagta hai aag lag gayi hai.",hinglish,high
+Acute Pancreatitis,"Heavy dinner aur drinks ke baad achanak midnight me pet me stabbing pain shuru hua jo spine me radiate ho raha hai.",hinglish,high
+Acute Pancreatitis,"Pet bohot bloated aur tight ho gaya hai, heart rate bohot fast hai aur upper gut me continuous excruciating pain hai.",hinglish,high
+Acute Pancreatitis,"Paani ka ek ghoont peene par bhi violent ulti aati hai aur pet ke center me back piercing dard hota hai.",hinglish,high
+Acute Pancreatitis,"Chest bone ke theek niche heavy burning stone jaisa pain jo back ribs tak spread ho raha hai, seedhe letne par unbearable ho jata hai.",hinglish,high
+Acute Pancreatitis,"Cold sweats aa rahe hai, chakkar aa rahe hai aur upper stomach me severe unremitting pain bana hua hai 6 ghante se.",hinglish,high
+Acute Pancreatitis,"Pet bilkul rigid ho gaya hai touch karne par, ulti me yellow bitter fluid nikal raha hai aur peeth me severe dard hai.",hinglish,high
+Acute Pancreatitis,"Deep visceral pain in upper abdomen jo peeth me ja raha hai, knees fold karke aage jhukne par hi thodi breathing aati hai.",hinglish,high
+Acute Pancreatitis,"Epigastric region me continuous agonizing pain jo painkillers lene ke baad bhi bilkul subside nahi ho raha.",hinglish,high
+Cholecystitis,"Doctor, about an hour after eating fried chicken for dinner, I was hit with this intense cramping pain under my right ribs that travels right up into my right shoulder blade.",en,high
+Cholecystitis,"Severe steady ache in the upper right side of my abdomen. When the doctor pressed beneath my right ribs and asked me to inhale, the pain stopped my breath completely.",en,high
+Cholecystitis,"I am shivering with chills, running a 101.5 fever, and have an excruciating ache tucked under my right rib cage. I've thrown up greenish-yellow bile three times.",en,high
+Cholecystitis,"The pain under my right ribcage is sharp, constant, and making me sweat profusely. It feels like a tight band constricting the right upper side of my stomach.",en,high
+Cholecystitis,"Frequent attacks of stomach pain in the past, but today this upper right quadrant pain has lasted more than six hours without fading and hurts whenever I turn my torso.",en,high
+Cholecystitis,"Intense tenderness in the right hypochondrium with positive Murphy's sign, leukocytosis symptoms, and fever following ingestion of a rich buttery meal.",en,high
+Cholecystitis,"Agonizing pressure beneath the right ribcage radiating into the back between my shoulder blades, accompanied by nausea and yellowish tint in my eyes.",en,high
+Cholecystitis,"Every deep breath I take feels like a knife stabbing into my liver area under the right ribs. Lying on my right side is completely impossible.",en,high
+Cholecystitis,"Bitter taste in my mouth, severe dry retching, and an unyielding ache under the right ribs that worsens each time I try to digest any fatty food.",en,high
+Cholecystitis,"High fever with shivering rigors and constant sharp cramping focused in the upper right abdomen, radiating backwards to the right scapula.",en,high
+Cholecystitis,"Persistent localized pain in the right upper belly that started last night and hasn't settled. My wife says I look flushed and slightly pale.",en,high
+Cholecystitis,"A heavy, grinding pain beneath the right ribs that spreads around my side into my upper back, making sitting upright very painful.",en,high
+Cholecystitis,"Sharp cramping under the right rib cage with extreme sensitivity to touch. Taking a full breath triggers an immediate sharp twinge.",en,high
+Cholecystitis,"I feel nauseated, bloated, and have this constant fiery ache lodged directly under my right lower ribs since eating a greasy fast food lunch.",en,high
+Cholecystitis,"Acute right upper quadrant discomfort with mild yellowing of urine, shaking chills, and nausea that has persisted for over 8 hours.",en,high
+Cholecystitis,"Sudden severe colic in the gallbladder area beneath the right ribs that radiates into my neck and right shoulder.",en,high
+Cholecystitis,"Intense pain on the right side of the stomach right below the ribs, accompanied by vomiting and a fever that spiked after dinner.",en,high
+Cholecystitis,"The right side of my ribcage feels inflamed and bruised inside. When I take a deep breath it catches with a sharp shooting pain.",en,high
+Cholecystitis,"Continuous severe right upper belly tenderness with sweating and chills, completely unresponsive to common digestive antacids.",en,high
+Cholecystitis,"Localized swelling and intense soreness beneath the right costal margin with bile-colored emesis and persistent shivering.",en,high
+Cholecystitis,"रात को तला-भुना और मसालेदार खाना खाने के एक घंटे बाद दाहिनी पसलियों के ठीक नीचे बहुत तेज ऐंठन और दर्द शुरू हो गया, जो दाहिने कंधे और पीठ तक जा रहा है।",hi,high
+Cholecystitis,"दाहिनी पसलियों के नीचे ऐसा दर्द है कि गहरी सांस लेने पर सांस बीच में ही अटक जाती है। तेज कंपकंपी के साथ 101 डिग्री बुखार चढ़ गया है।",hi,high
+Cholecystitis,"पीली-हरी कड़वी उल्टी आ रही है और दाहिने तरफ पेट के ऊपरी हिस्से में बहुत तेज जलन और चुभन है जिसे छूने पर भी चीख निकल जाती है।",hi,high
+Cholecystitis,"पसलियों के नीचे दाहिनी तरफ लगातार भारी दबाव और दर्द बना हुआ है। दर्द पीठ में दाहिने कंधे के ब्लेड के बीच तक पहुंच रहा है।",hi,high
+Cholecystitis,"पहले भी हल्का दर्द उठता था पर आज 6 घंटे से लगातार दाहिनी पसलियों के नीचे असहनीय मरोड़ है और पसीना छूट रहा है।",hi,high
+Cholecystitis,"दाहिनी तरफ पेट के ऊपरी भाग में सूजन और तेज दर्द। करवट लेने या हिलने-डुलने पर दर्द का झटका लगता है।",hi,high
+Cholecystitis,"घी-तेल वाला खाना खाने के बाद पेट के दाएं हिस्से में अचानक भयानक दर्द, जी मिचलाना और बहुत तेज ठंड लगकर बुखार आना।",hi,high
+Cholecystitis,"गहरी सांस खींचने पर दाहिनी पसली में छुरा घोंपने जैसा तेज दर्द होता है। सीधा बैठना मुश्किल हो गया है।",hi,high
+Cholecystitis,"मुंह में कड़वापन, उल्टी का मन और दाहिनी पसलियों के नीचे पत्थर जैसा भारी दर्द जो पीठ तक फैल रहा है।",hi,high
+Cholecystitis,"तेज कंपकंपी, बुखार और पेट के ऊपरी दाहिने हिस्से में असहनीय अकड़न जो किसी भी घरेलू उपाय से ठीक नहीं हो रही।",hi,high
+Cholecystitis,"Right ribs ke theek niche severe cramping pain hai jo right shoulder blade me radiate ho raha hai oily khana khane ke baad.",hinglish,high
+Cholecystitis,"Deep breath lene par right side pasliyo me itna tez pain hota hai ki sans ruk jati hai, sath me 101 fever aur chills hai.",hinglish,high
+Cholecystitis,"Greenish yellow bitter vomiting ho rahi hai aur right upper abdomen me continuous sharp pressure aur tenderness hai.",hinglish,high
+Cholecystitis,"Pehle mild attacks aate the par aaj 6 ghante se right side ribs ke niche unbearable pain bana hua hai aur sweating ho rahi hai.",hinglish,high
+Cholecystitis,"Right ribcage ke niche severe dard jo peeth me right shoulder tak ja raha hai, right side sone par pain bohot badh jata hai.",hinglish,high
+Cholecystitis,"Heavy greasy dinner ke baad achanak right upper stomach me tez marod shuru hui jo antacids lene se bhi nahi ruk rahi.",hinglish,high
+Cholecystitis,"Right side pet ko dabane par extreme pain hota hai, temperature high hai aur continuously ulti jaisa lag raha hai.",hinglish,high
+Cholecystitis,"Pasliyo ke niche right side tight band jaisa bandha hua lag raha hai aur deep breath lene par sharp stabbing hoti hai.",hinglish,high
+Cholecystitis,"Bitter mouth taste, nausea aur right hypochondrium me continuous grinding pain jo pichle 8 ghante se non-stop hai.",hinglish,high
+Cholecystitis,"Right ribs ke niche localized severe tenderness aur shivering chills, gallbladder area me unbearable agony feel ho rahi hai.",hinglish,high
+Kidney Stone,"I have never experienced agony like this in my life. A sudden, razor-sharp pain ripped through my left lower back and flank, radiating straight down into my groin and testicle.",en,high
+Kidney Stone,"Excruciating spasmodic pain in my right side that comes in violent waves every few minutes. I can't stay still—I'm pacing the floor, writhing, and unable to find any comfortable posture.",en,high
+Kidney Stone,"I noticed visible pinkish red blood in my toilet bowl when urinating, accompanied by intense burning and a relentless sharp knife in my left flank.",en,high
+Kidney Stone,"Sudden onset of severe flank pain radiating downward to the suprapubic area, accompanied by severe urinary urgency, microscopic hematuria, and nausea.",en,high
+Kidney Stone,"It feels like a jagged piece of glass is scraping through my urinary tract. The pain is centered under my lower ribs in the back and shoots straight into my bladder.",en,high
+Kidney Stone,"Violent waves of flank colic leaving me doubled over, drenched in cold sweat, and vomiting from the sheer intensity of the pain.",en,high
+Kidney Stone,"Constant urge to urinate every 10 minutes, but only tiny drops come out with intense scalding pain, and my left lower back feels on fire.",en,high
+Kidney Stone,"Sharp stabbing pain in my right kidney area that woke me up at 4 AM. It wraps around my waist and shoots directly down to my inner thigh.",en,high
+Kidney Stone,"I am sweating and shaking from this ungodly back and side cramp. Painkillers have not touched it, and there is dark cloudy reddish urine.",en,high
+Kidney Stone,"Agonizing, unbearable spasms in the right flank that leave me gasping for air. The pain ebbs slightly for a few minutes then hits back twice as hard.",en,high
+Kidney Stone,"Severe groin and lower abdominal distress accompanied by intense flank tenderness and nausea whenever the spasm peaks.",en,high
+Kidney Stone,"Feeling like my kidney is being squeezed in a metal vise. I have passed cloudy urine with noticeable blood specks and severe burning.",en,high
+Kidney Stone,"The pain in my left side and back is so sharp that I threw up twice. It shoots forward into my pelvis whenever I try to stand.",en,high
+Kidney Stone,"Inability to sit, lie down, or stand still because of violent cramping waves in my left flank radiating into my bladder.",en,high
+Kidney Stone,"Acute renal colic with severe costovertebral tenderness, hematuria, and intense frequency of micturition.",en,high
+Kidney Stone,"Sharp intermittent agony in the right waistline dropping into the lower abdomen, accompanied by shivering and nausea.",en,high
+Kidney Stone,"Urination feels like burning acid, accompanied by sudden sharp flank pain that has left me curled in agony on the floor.",en,high
+Kidney Stone,"I can feel a sharp, piercing obstruction sensation in my lower back radiating forward into my groin area with bloody urine.",en,high
+Kidney Stone,"Severe flank ache that came out of nowhere 3 hours ago, rapidly escalating into waves of intolerable agony and dry heaving.",en,high
+Kidney Stone,"Unrelenting sharp pain under the ribs in the back that travels along the ureter line down to the groin, causing dizziness and cold sweat.",en,high
+Kidney Stone,"मेरी कमर के एक तरफ पसलियों के नीचे अचानक इतना भयानक दर्द उठा कि मैं जमीन पर तड़पने लगा। यह दर्द कमर से नीचे जांघ और अंडकोष की तरफ फैल रहा है।",hi,high
+Kidney Stone,"दर्द की तेज लहरें हर पांच मिनट में उठ रही हैं। मैं न बैठ पा रहा हूं न लेट पा रहा हूं, दर्द के मारे बेचैनी में कमरे में चक्कर काट रहा हूं।",hi,high
+Kidney Stone,"पेशाब करते समय बहुत तेज जलन हो रही है और पेशाब का रंग हल्का लाल-गुलाबी आया है। बाईं कमर में ऐसा लगता है जैसे किसी ने चाकू घोंप दिया हो।",hi,high
+Kidney Stone,"पेशाब बार-बार बूंद-बूंद आ रहा है, हर बार आग जैसी जलन होती है और पीठ के एक हिस्से में बहुत तेज असहनीय मरोड़ उठती है।",hi,high
+Kidney Stone,"दर्द इतना भयंकर है कि ठंडा पसीना छूट रहा है और दर्द के झटके से दो बार उल्टी हो चुकी है। कमर से लेकर पेडू तक दर्द की नसें खिंच रही हैं।",hi,high
+Kidney Stone,"दाहिनी कमर में पसलियों के नीचे सुबह 4 बजे अचानक तेज दर्द उठा जो आगे की तरफ पेट और जांघ के अंदरूनी हिस्से में जा रहा है।",hi,high
+Kidney Stone,"कमर के निचले हिस्से में ऐसा लगता है जैसे कोई कांच का टुकड़ा फंस गया हो और रगड़ खा रहा हो। पेशाब में खून के कण दिखाई दे रहे हैं।",hi,high
+Kidney Stone,"दर्द थोड़ी देर के लिए धीमा पड़ता है और फिर दुगुनी ताकत से लहर की तरह उठता है। किसी भी करवट में एक सेकंड के लिए भी चैन नहीं है।",hi,high
+Kidney Stone,"कमर के साइड में भयानक ऐंठन, पेशाब में तेज जलन और बदबूदार मटमैला पेशाब आना। दर्द बर्दाश्त की सीमा से बाहर है।",hi,high
+Kidney Stone,"बाईं कमर से लेकर मूत्राशय तक फैलने वाला असहनीय दर्द, जिसके साथ जी मिचलाना और शरीर का कांपना शुरू हो गया है।",hi,high
+Kidney Stone,"Kamar ke one side ribs ke theek niche achanak itna severe sharp pain utha jo seedha groin aur thigh me radiate ho raha hai.",hinglish,high
+Kidney Stone,"Pain ki violent waves aa rahi hai har 5 minute me, na baith pa raha hu na let pa raha hu, restless hoke ghoom raha hu.",hinglish,high
+Kidney Stone,"Urine pass karte waqt severe burning ho rahi hai aur urine me pinkish red blood dikha hai, flank pain unbearable hai.",hinglish,high
+Kidney Stone,"Bar-bar urine ki urgency lagti hai par sirf 2-3 drops aati hai aag ki tarah jalte hue, left back me stabbing pain hai.",hinglish,high
+Kidney Stone,"Dard ke maare cold sweats aa rahe hai aur do baar ulti ho gayi, kamar se lower stomach tak electric current jaisa pain hai.",hinglish,high
+Kidney Stone,"Right side waist me achanak razor sharp pain start hua jo 3 ghante se bilkul subside nahi ho raha kisi bhi painkiller se.",hinglish,high
+Kidney Stone,"Lagta hai urinary tract me koi sharp pathar ya glass scrap kar raha hai, severe flank colic aur nausea ho raha hai.",hinglish,high
+Kidney Stone,"Kisi bhi posture me relief nahi mil raha, pain waves me aata hai aur jab peak hota hai to behoshi jaisa feel hone lagta hai.",hinglish,high
+Kidney Stone,"Kamar ke peeche flank me continuous agony jo urine ki extreme burning aur blood spotting ke sath aa rahi hai.",hinglish,high
+Kidney Stone,"Left kidney area me severe pressure aur piercing pain jo aage pelvic region me shoot ho raha hai.",hinglish,high
+Inguinal Hernia,"Doctor, I noticed an uncomfortable soft bulge in my right groin that becomes noticeably larger and firmer whenever I stand up, cough, or lift heavy groceries.",en,moderate
+Inguinal Hernia,"There is a visible lump down in my right groin crease that aches with a heavy, dragging sensation when I am on my feet at work all day.",en,moderate
+Inguinal Hernia,"Whenever I lie down flat on my back, the bulge in my groin completely slips back inside, but pops right out again as soon as I stand up or strain.",en,moderate
+Inguinal Hernia,"I was lifting a heavy suitcase and felt a sudden tearing pop in my lower abdomen. Now there is a tender swelling in my groin that aches when I walk.",en,moderate
+Inguinal Hernia,"A dull dragging ache in the scrotum and groin, especially pronounced in the late afternoon after a full day of standing or physical labor.",en,moderate
+Inguinal Hernia,"Palpable reducible protrusion in the right inguinal ring that produces localized burning discomfort on coughing or straining during defecation.",en,moderate
+Inguinal Hernia,"Noticeable swelling in the left groin area that feels heavy and uncomfortable, making brisk walking or running quite painful.",en,moderate
+Inguinal Hernia,"When I strain on the toilet or carry heavy boxes, this lump in my lower groin area pushes forward with a sharp pulling sensation.",en,moderate
+Inguinal Hernia,"I have had this painless groin lump for months, but over the last two days it has become tender, swollen, and feels heavy and sore.",en,moderate
+Inguinal Hernia,"Discomfort and a visible bulge in the crease between my thigh and torso that enlarges when I blow my nose or cough vigorously.",en,moderate
+Inguinal Hernia,"There is a distinct bulge in my groin that feels like a soft balloon. It doesn't hurt constantly, but there is an annoying dull ache whenever I bend over.",en,moderate
+Inguinal Hernia,"Sensation of weakness and pressure in the lower abdominal wall with a palpable swelling that descends toward the scrotum when standing.",en,moderate
+Inguinal Hernia,"I felt a sharp twinge in my right groin while exercising, and now there is an egg-sized lump that throbs when I walk uphill.",en,moderate
+Inguinal Hernia,"Heavy dragging ache in the groin area accompanied by localized tenderness when pressing on the small bulge near my pelvic bone.",en,moderate
+Inguinal Hernia,"The lump in my right groin has become firmer today and is causing a constant nagging ache in my lower belly that makes bending difficult.",en,moderate
+Inguinal Hernia,"Visible protrusion in the left groin fold that is easily pushed back in when lying down, but returns whenever I stand up.",en,moderate
+Inguinal Hernia,"Burning and aching in the groin that radiates down into the inner thigh after lifting heavy equipment at my construction job.",en,moderate
+Inguinal Hernia,"Swelling in the groin that causes friction and discomfort when wearing tight trousers or walking long distances.",en,moderate
+Inguinal Hernia,"Gradually enlarging groin mass that causes a feeling of fullness and dragging ache across the lower abdominal boundary.",en,moderate
+Inguinal Hernia,"Occasional sharp pinch in the groin lump when coughing, followed by a persistent dull heavy sensation for several hours.",en,moderate
+Inguinal Hernia,"मेरी दाईं जांघ के जोड़ (ग्रोइन) में एक नरम गांठ या उभार निकल आया है। जब मैं खड़ा होता हूं या भारी सामान उठाता हूं, तो यह उभरकर बड़ा हो जाता है।",hi,moderate
+Inguinal Hernia,"सीधा लेट जाने पर यह गांठ अपने आप अंदर सरक जाती है, लेकिन खांसते ही या उठते ही दोबारा बाहर निकल आती है।",hi,moderate
+Inguinal Hernia,"दिन भर खड़े रहकर काम करने के बाद शाम को जांघ के जोड़ और अंडकोष में बहुत भारीपन और नीचे की ओर खिंचाव वाला दर्द होता है।",hi,moderate
+Inguinal Hernia,"भारी बोरी उठाने के दौरान पेट के निचले हिस्से में झटका लगा था। तब से ग्रोइन में एक गांठ है जो चलने पर दुखती है।",hi,moderate
+Inguinal Hernia,"शौच के समय जोर लगाने या जोर से खांसने पर पेट के निचले दाएं कोने में उभार बाहर आ जाता है और हल्की जलन होती है।",hi,moderate
+Inguinal Hernia,"ग्रोइन में एक गांठ महसूस होती है जो पहले दर्द नहीं करती थी, लेकिन पिछले दो दिनों से इसमें भारीपन और दुखने वाला दर्द बढ़ गया है।",hi,moderate
+Inguinal Hernia,"पैदल चलने या झुकने पर जांघ के जोड़ में एक अजीब सा खिंचाव और जलन होती है, जहां एक स्पष्ट सूजन दिखाई देती है।",hi,moderate
+Inguinal Hernia,"अंडकोष की तरफ उतरने वाली सूजन और भारीपन, जिससे पैंट पहनने या तेज चलने में काफी असहजता और दर्द होता है।",hi,moderate
+Inguinal Hernia,"पेट की निचली दीवार में कमजोरी महसूस होना और खांसने पर जांघ के पास गांठ में तेज धक-धक या खिंचाव महसूस होना।",hi,moderate
+Inguinal Hernia,"ग्रोइन में अंडे के आकार का उभार जो आराम से लेट जाने पर बैठ जाता है, पर काम करते समय भारी दर्द पैदा करता है।",hi,moderate
+Inguinal Hernia,"Right groin crease me ek soft bulge/lump nikal aaya hai jo khade hone par ya khansi aane par bada ho jata hai.",hinglish,moderate
+Inguinal Hernia,"Bed par seedhe letne par lump andar chala jata hai, par jaise hi khade hoke chalte hai wapas bahar pop out ho jata hai.",hinglish,moderate
+Inguinal Hernia,"Din bhar stand karke kaam karne ke baad groin aur scrotum me heavy dragging ache feel hota hai.",hinglish,moderate
+Inguinal Hernia,"Heavy weight lift karte time achanak lower abdomen me tear jaisa feel hua tha, tab se groin me painful swelling hai.",hinglish,moderate
+Inguinal Hernia,"Toilet me strain karne par ya sneeze karne par groin ka lump aage push ho jata hai aur sharp pulling hoti hai.",hinglish,moderate
+Inguinal Hernia,"Groin crease me visible protrusion hai jo walking ke time inner thigh me friction aur continuous dull ache deti hai.",hinglish,moderate
+Inguinal Hernia,"Pehle ye lump painless tha, par pichle 2 din se isme localized tenderness aur burning sensation badh gayi hai.",hinglish,moderate
+Inguinal Hernia,"Lower belly ke right side me heavy dragging sensation jo bending over ya stairs chadhne par disturb karti hai.",hinglish,moderate
+Inguinal Hernia,"Groin me egg-sized soft lump jo push karne par andar chala jata hai par chalne par wapas aa jata hai.",hinglish,moderate
+Inguinal Hernia,"Right pelvic joint ke paas noticeable swelling jisme khansi aane par sharp jhatka aur ache feel hota hai.",hinglish,moderate

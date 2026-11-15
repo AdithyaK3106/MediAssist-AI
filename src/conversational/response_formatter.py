@@ -7,8 +7,9 @@ class ResponseFormatter:
         if hospitals:
             response += "\n### 🏥 Recommended Hospitals Nearby:\n"
             for h in hospitals:
-                specialties = ", ".join(h['specialties'][:3])
-                response += f"- **{h['name']}** ({h['city']}) | Specialties: {specialties}\n"
+                specialties = ", ".join(h.get('specialties', [])[:3])
+                loc = h.get('zone') or h.get('city') or 'Bangalore'
+                response += f"- **{h['name']}** ({loc}) | Specialties: {specialties}\n"
 
         response += "\n### Suggested Action:\n"
         response += "Please consult a healthcare professional for an accurate diagnosis."

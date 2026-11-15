@@ -5,13 +5,24 @@ COMMON_SYMPTOM_MAP = {
     "fever": ["fever", "bukhar", "high temp", "temperature", "chills", "shivering", "thand", "बुखार", "ताप", "कपकपी"],
     "headache": ["headache", "sar dard", "head pain", "migraine", "heavy head", "सिर दर्द", "सर दर्द"],
     "cough": ["cough", "khansi", "coughing", "dry cough", "phlegm", "mucus", "खांसी", "कफ"],
-    "body pain": ["body pain", "badan dard", "body ache", "muscle ache", "joint pain", "joint ache", "weakness", "बदन दर्द", "जोड़ों में दर्द", "कमजोरी"],
+    "joint pain": ["joint pain", "joint pains", "joint ache", "joint aches", "arthralgia", "जोड़ों में दर्द"],
+    "knee pain": ["knee pain", "knees", "knee", "घुटनों में दर्द", "घुटने का दर्द"],
+    "shoulder pain": ["shoulder pain", "shoulders", "shoulder", "कंधे में दर्द", "कंधे का दर्द"],
+    "joint stiffness": ["joint stiffness", "stiff joint", "stiff joints", "morning stiffness", "stiffness in joints"],
+    "body pain": ["body pain", "badan dard", "body ache", "muscle ache", "muscle pain", "myalgia", "weakness", "बदन दर्द", "मांसपेशियों में दर्द", "कमजोरी"],
     "sore throat": ["sore throat", "gale me dard", "throat pain", "throat irritation", "गले में दर्द", "गले में खराश"],
     "vomiting": ["vomiting", "ulti", "nausea", "puking", "queasy", "उल्टी", "मतली"],
     "diarrhea": ["diarrhea", "loose motion", "dast", "watery stools", "stomach upset", "दस्त"],
     "stomach pain": ["stomach pain", "pet dard", "abdominal pain", "cramps", "पेट दर्द"],
-    "rash": ["rash", "itching", "khujli", "red spots", "skin redness", "चकत्ते", "खुजली", "दाने"],
-    "shortness of breath": ["shortness of breath", "breathless", "sans lene me takleef", "wheezing", "सांस लेने में तकलीफ"]
+    "rash": ["rash", "itching", "khujli", "red spots", "skin redness", "चकत्ते", "खुजली", "दाने", "burrows", "finger webs"],
+    "shortness of breath": ["shortness of breath", "breathless", "sans lene me takleef", "wheezing", "सांस लेने में तकलीफ"],
+    "runny nose": ["runny nose", "sneezing", "congestion", "blocked nose", "chheenke", "छींक"],
+    "snake bite": ["snake bite", "snakebite", "bitten by snake", "puncture marks", "fang marks", "सांप का काटना"],
+    "acne": ["acne", "pimples", "facial acne", "breakouts", "muhase", "मुंहासे"],
+    "irregular periods": ["irregular periods", "irregular menstrual", "missed period", "period delay", "oligomenorrhea", "माहवारी"],
+    "weight gain": ["weight gain", "unexplained weight gain", "vajan badhna", "वजन बढ़ना"],
+    "fatigue": ["fatigue", "tiredness", "exhaustion", "lethargy", "thakan", "थकान"],
+    "jaundice": ["jaundice", "yellow skin", "yellow eyes", "peelia", "पीलिया"]
 }
 
 class SymptomTimelineExtractor:
@@ -99,21 +110,46 @@ Patient Message: "{text}"
         is_hindi = has_devanagari or any(token in text_lower.split() for token in hindi_tokens)
         language = "hi" if is_hindi else "en"
 
-        # 2. Extract symptoms
+        # 2. Extract symptoms with clinical negation detection (e.g. "no fever", "without chills")
         detected_symptoms = []
+        negated_symptoms = []
         for canonical, variants in COMMON_SYMPTOM_MAP.items():
             for v in variants:
-                if re.search(r'\b' + re.escape(v) + r'\b', text_lower):
-                    detected_symptoms.append(canonical)
+                for match in re.finditer(r'\b' + re.escape(v) + r'\b', text_lower):
+                    preceding = text_lower[max(0, match.start() - 35):match.start()]
+                    following = text_lower[match.end():min(len(text_lower), match.end() + 35)]
+                    
+                    is_neg = bool(
+                        re.search(r'\b(?:no|not|without|never|denies|denied|zero|nil|negative for|free of|neither|nor)\s+(?:\w+\s+){0,3}$', preceding) or
+                        re.search(r'^\s+(?:\w+\s+){0,2}\b(?:nahi|nahin|absent|none|negative|free|zero)\b', following)
+                    )
+                    if is_neg:
+                        if canonical not in negated_symptoms:
+                            negated_symptoms.append(canonical)
+                    else:
+                        if canonical not in detected_symptoms:
+                            detected_symptoms.append(canonical)
                     break
         
+        # Remove any negated symptoms from detected affirmative symptoms
+        detected_symptoms = [s for s in detected_symptoms if s not in negated_symptoms]
         if not detected_symptoms:
             detected_symptoms = ["unspecified malaise"]
 
         # 3. Extract duration in days (English, Hinglish, and Devanagari)
         duration_days = None
+        month_match = re.search(r'([0-9०-९]+)\s*(month|months|mahine|महीने|माह)', text_lower)
+        week_match = re.search(r'([0-9०-९]+)\s*(week|weeks|hafte|हफ्ते|सप्ताह)', text_lower)
         duration_match = re.search(r'([0-9०-९]+)\s*(day|days|din|दिन)', text_lower)
-        if duration_match:
+        if month_match:
+            val_str = month_match.group(1)
+            dev_digits = str.maketrans("०१२३४५६७८९", "0123456789")
+            duration_days = int(val_str.translate(dev_digits)) * 30
+        elif week_match:
+            val_str = week_match.group(1)
+            dev_digits = str.maketrans("०१२३४५६७८९", "0123456789")
+            duration_days = int(val_str.translate(dev_digits)) * 7
+        elif duration_match:
             val_str = duration_match.group(1)
             # Map devanagari numerals if present
             dev_digits = str.maketrans("०१२३४५६७८९", "0123456789")
@@ -144,6 +180,20 @@ Patient Message: "{text}"
         if any(w in text_lower for w in ["intermittent", "comes and goes", "sometimes", "kabhi kabhi", "periodic"]):
             frequency = "intermittent"
 
+        # 7. Extract Age Demographics if mentioned
+        age = None
+        age_patterns = [
+            r'\b(?:age\s*(?:is|:)?\s*|i\s*am\s*|im\s*)(\d{1,3})(?:\s*(?:years?\s*old|yo|y/o|saal|साल))?\b',
+            r'\b(\d{1,3})\s*(?:years?\s*old|yo|y/o|saal|साल)\b'
+        ]
+        for pat in age_patterns:
+            m = re.search(pat, text_lower)
+            if m:
+                val = m.group(1)
+                if val and 0 < int(val) <= 120:
+                    age = int(val)
+                    break
+
         timeline = {
             "onset": f"{duration_days} days ago" if duration_days else "Not specified",
             "duration_days": duration_days,
@@ -154,7 +204,10 @@ Patient Message: "{text}"
 
         return {
             "symptoms": list(dict.fromkeys(detected_symptoms)),
+            "negated_symptoms": list(dict.fromkeys(negated_symptoms)),
             "timeline": timeline,
+            "demographics": {"age": age} if age else {},
+            "age": age,
             "language": language
         }
 

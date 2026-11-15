@@ -30,7 +30,16 @@ logs/
 /models/transformers/**/*.bin
 /models/transformers/**/*.safetensors
 /models/transformers/**/*.pt
+/models/transformers/**/*.onnx
+models/transformers/pubmedbert_onnx/*.onnx
+*.onnx
 vector_store/
+
+# Local SQLite Databases
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
 
 # Environment Variables
 .env

@@ -1,0 +1,201 @@
+disease,symptom_text,language,severity
+Eczema,"I have terribly dry, cracked skin on the inner bends of my elbows and behind my knees. The itching becomes excruciating at night, causing me to scratch until the patches weep clear fluid and bleed.",en,low
+Eczema,"For several months, rough red scaly plaques have flared up along my wrists and neck. Over-the-counter moisturizers sting on application and my skin feels leathery and thickened from chronic scratching.",en,low
+Eczema,"My 6-year-old son can't sleep because of intense pruritus in the flexural folds of his arms. The skin looks inflamed, excoriated, and has crusted dry scabs.",en,low
+Eczema,"Persistent itchy erythematous lesions across both antecubital and popliteal fossae with lichenification from repetitive rubbing and xerosis.",en,low
+Eczema,"My hands have developed rough, peeling fissures that burn when exposed to plain tap water. The itchiness comes in sudden intense waves especially in dry cold weather.",en,low
+Eczema,"Chronic itchy patches on my ankles and behind my ears that flare up whenever I get stressed. Scratching gives momentary relief followed by an intense burning sensation.",en,low
+Eczema,"Red, dry, scaly skin on both cheeks and forearms with intermittent flare-ups and tiny fluid-filled bumps that dry out into crusty flakes.",en,low
+Eczema,"My skin barrier seems completely broken. Red irritated patches on the insides of my joints that itch non-stop, leaving blood spots on bedsheets.",en,low
+Eczema,"Recurring dry skin flare-ups since childhood, now localized to my neck and eyelids with severe pruritus, flaking, and hypersensitivity.",en,low
+Eczema,"Leathery thickened skin patches behind both knees that are intensely pruritic. Antihistamines barely touch the nighttime urge to scratch.",en,low
+Eczema,"The creases of my elbows have turned dark red and rough. When I scratch, clear yellowish serum oozes out and forms tiny crusts.",en,low
+Eczema,"Intense itch and burning sensation across the back of my neck and forearms. Skin looks visibly parched, cracked, and rough like sandpaper.",en,low
+Eczema,"My daughter keeps scratching behind her knees until her skin breaks open. The patches are dry, reddish-brown, and heavily inflamed.",en,low
+Eczema,"Chronic atopic dermatitis flare with bilateral flexural eczema, prominent xerosis, and nocturnal pruritus interfering with daily concentration.",en,low
+Eczema,"Rough erythematous plaques on the dorsum of both hands with painful fissures around the knuckles that bleed upon finger flexion.",en,low
+Eczema,"Whenever the season changes from monsoon to winter, my skin breaks out in itchy, dry, cracked red patches on my inner joints.",en,low
+Eczema,"I have constant urge to scratch my forearms and wrists. The skin has become rough, bumpy, and warm to touch after vigorous rubbing.",en,low
+Eczema,"Deeply itchy red patches on the anterior aspect of both wrists and inner thighs, accompanied by general skin dryness and sensitivity to wool fabrics.",en,low
+Eczema,"Persistent cutaneous inflammation with widespread pruritic papules and lichenified plaques concentrated in skin crease areas.",en,low
+Eczema,"My skin feels super tight, cracked, and flaky. The itchiness wakes me up at 2 AM every single night, especially on my elbow creases.",en,low
+Eczema,"मेरी कोहनी के अंदरूनी हिस्से और घुटनों के पीछे बहुत ज्यादा खुजली और रूखापन है। रात में खुजाते-खुजाते चमड़ी छिल जाती है और हल्का पानी जैसा रिसाव होने लगता है।",hi,low
+Eczema,"हाथों और कलाई पर लाल-काले पपड़ीदार चकत्ते हो गए हैं। साबुन लगाने पर बहुत तेज जलन होती है और त्वचा बहुत सख्त और खुरदरी हो गई है।",hi,low
+Eczema,"मेरे 5 साल के बच्चे के गले और घुटने के मोड़ों पर सूखी, लाल खुजलीदार त्वचा हो गई है। वह रात भर खुजलाता रहता है जिससे खून निकल आता है।",hi,low
+Eczema,"त्वचा पर पुरानी खुजली और पपड़ीदार दाने जो सर्दियों में बहुत बढ़ जाते हैं। मॉइस्चराइजर लगाने पर भी रूखापन और खिंचाव दूर नहीं होता।",hi,low
+Eczema,"शरीर के जोड़ों के पास की चमड़ी मोटी और काली पड़ गई है और असहनीय खुजली होती है। खुजलाने के बाद तेज जलन महसूस होती है।",hi,low
+Eczema,"कोहनी के मोड़ और गर्दन पर लाल धब्बे हैं जिनमें से खुजाने पर चिपचिपा पानी निकलता है और फिर सूखी पपड़ी जम जाती है।",hi,low
+Eczema,"सर्दियों की शुरुआत से ही दोनों पैरों के टखनों और कलाई पर सूखी पपड़ीदार खारिश हो रही है। रात को खुजली के मारे नींद नहीं आती।",hi,low
+Eczema,"त्वचा की गंभीर ड्राईनेस और एक्जिमा जैसे चकत्ते। हाथ की उंगलियों के जोड़ों पर चमड़ी फट रही है और खून की बारीक लकीरें बन रही हैं।",hi,low
+Eczema,"चेहरे और पलकों के आसपास रूखी, पपड़ीदार त्वचा और जलन। किसी भी क्रीम से आराम नहीं मिल रहा, दिन-रात खुजली बनी रहती है।",hi,low
+Eczema,"पुरानी चमड़ी की बीमारी जिसमें कोहनी और घुटनों के पीछे लाल खुरदरे पैच बन गए हैं और लगातार खुजलाने का मन करता है।",hi,low
+Eczema,"Mere elbows ke inner fold aur knees ke peeche bohot zyada dryness aur khujli ho rahi hai. Raat ko scratch karte karte skin peel ho jaati hai.",ur,low
+Eczema,"Hands aur wrists par dry rough patches ban gaye hain. Soap lagane par severe burning hoti hai aur skin kaafi hard aur scaly feel hoti hai.",ur,low
+Eczema,"Neck aur inner joints par intense itching rehti hai. Scratching ke baad watery discharge nikalta hai aur crust jam jaati hai.",ur,low
+Eczema,"Bachpan se atopic skin problem hai, ab winter aate hi knees ke piche aur arms par severe itchy flaky rashes flare up ho gaye hain.",ur,low
+Eczema,"Skin bilkul tight aur dehydrated lagti hai, thoda sa scratch karne par bleed karne lagti hai. Moisturizer bhi 10 minute me absorb ho kar gayab ho jata hai.",ur,low
+Eczema,"Kohni ke crease me red rough thick patches hain jo raat ko unbearable itch karte hain. Sleep disturb ho rahi hai.",ur,low
+Eczema,"Fingers ke knuckles par deep cracks pad gaye hain jo move karne par dard aur bleed karte hain. Severe dry itchy skin.",ur,low
+Eczema,"Bilateral flexural eczema jaisa lag raha hai, elbows aur knees ke piche continuously scratching ki aadat ho gayi hai.",ur,low
+Eczema,"Winter season aate hi ankle aur neck area me red scaly plaques appear hone lagte hain with uncontrollable itching sensation.",ur,low
+Eczema,"Body folds me dry khujli wale chhate ban gaye hain jo thande mausam me aggravate ho jaate hain aur bleed karte hain.",ur,low
+Contact Dermatitis,"Ever since I wore an inexpensive nickel-plated wristwatch two days ago, a bright red, itchy, blistered band has developed right under the clasp area.",en,low
+Contact Dermatitis,"I applied a new facial serum on Friday and by Saturday morning my entire face erupted in an angry, burning, red rash with tiny fluid vesicles and swelling.",en,low
+Contact Dermatitis,"After handling industrial cleaning detergents without gloves yesterday, both my palms have become intensely red, stinging, swollen, and covered in micro-blisters.",en,low
+Contact Dermatitis,"Acute allergic contact dermatitis following exposure to a new hair dye with well-demarcated erythematous vesicular eruption along the hairline and ears.",en,low
+Contact Dermatitis,"There is a sharply defined rectangular red rash on my abdomen right where the metal belt buckle sits against my bare skin. It itches and burns relentlessly.",en,low
+Contact Dermatitis,"I pulled weeds in the backyard yesterday and now have linear streaks of small, extremely itchy fluid-filled blisters across my right forearm and shins.",en,low
+Contact Dermatitis,"Applied a medicated adhesive bandage on my thigh, and upon removing it, an exact rectangular outline of bright red, swollen, peeling skin was left behind.",en,low
+Contact Dermatitis,"Severe localized itching and burning sensations on my earlobes within hours of wearing artificial costume jewelry earrings.",en,low
+Contact Dermatitis,"Occupational hand dermatitis on a hairdresser showing erythematous, fissured, and edematous skin with vesicle formation following repeated dye and bleach contact.",en,low
+Contact Dermatitis,"My lips and perioral skin became severely inflamed, cracked, and swollen after switching to a new cinnamon-flavored toothpaste.",en,low
+Contact Dermatitis,"Sharply demarcated itchy red rash on my feet corresponding exactly to the rubber straps of my new flip-flops.",en,low
+Contact Dermatitis,"After spraying a new perfume on my collarbone, the area turned bright scarlet red with intense prickling, burning heat and miniature hives.",en,low
+Contact Dermatitis,"Burning erythematous plaque with crusting exactly underneath a silicone smartwatch strap that hadn't been washed after workouts.",en,low
+Contact Dermatitis,"Linear vesicular eruption on the extremities following contact with toxic plant resin, accompanied by severe pruritus and localized edema.",en,low
+Contact Dermatitis,"My fingers are stinging and blistering after accidentally splashing a household degreaser on my bare hands while scrubbing the kitchen.",en,low
+Contact Dermatitis,"Red, swollen, burning reaction around the eyes and cheeks within 30 minutes of applying a scented sunscreen lotion.",en,low
+Contact Dermatitis,"Erythema and vesicle eruption localized strictly to the dorsal surfaces of both feet matching the leather dye of new shoes.",en,low
+Contact Dermatitis,"A severe itchy rash appeared right around my navel where the metal button of my new jeans rubs against my skin.",en,low
+Contact Dermatitis,"Intensely itchy dermatitis with weeping blisters on my neck right where a gold-plated imitation necklace touched the skin.",en,low
+Contact Dermatitis,"Contact allergic reaction with bright red welts and burning soreness on both palms after using latex disposable gloves for cleaning.",en,low
+Contact Dermatitis,"नकली धातु की घड़ी पहनने के बाद से कलाई पर लाल, सूजे हुए दाने और फफोले निकल आए हैं। जगह बिल्कुल घड़ी के पट्टे जैसी चौकोर लाल है और बहुत खुजली हो रही है।",hi,low
+Contact Dermatitis,"परसों नया फेस वॉश लगाया था, उसके बाद से पूरे चेहरे पर जलन, लाली और छोटे-छोटे पानी भरे दाने निकल आए हैं। छूने पर भी दर्द होता है।",hi,low
+Contact Dermatitis,"बगीचे में जंगली घास-फूंस साफ करने के बाद हाथ और पैर पर लंबी धारियों जैसे पानी भरे फफोले बन गए हैं और भयंकर खुजली हो रही है।",hi,low
+Contact Dermatitis,"नए हेयर डाई लगाने के बाद माथे की हेयरलाइन और कानों के पीछे तेज जलन, सूजन और लाल चकत्ते पड़ गए हैं।",hi,low
+Contact Dermatitis,"जींस के मेटल वाले बटन के संपर्क में आने से नाभि के नीचे तेज लाल रंग का दाद जैसा चकत्ता हो गया है जिसमें तेज जलन और खारिश है।",hi,low
+Contact Dermatitis,"बिना दस्ताने के टॉयलेट क्लीनर इस्तेमाल करने के बाद दोनों हथेलियां लाल हो गई हैं, चमड़ी छिल रही है और भयंकर जलन हो रही है।",hi,low
+Contact Dermatitis,"आर्टिफिशियल कान की बालियां पहनने के कुछ ही घंटों बाद कानों की लौ लाल होकर सूज गई और उसमें से पानी जैसा रिसाव होने लगा।",hi,low
+Contact Dermatitis,"पैरों में नए रबर के चप्पल के पट्टे की जगह पर बिल्कुल साफ लाल निशान और छाले पड़ गए हैं जिनमें बहुत खुजली हो रही है।",hi,low
+Contact Dermatitis,"नया परफ्यूम गर्दन पर छिड़कने के तुरंत बाद वहां लालिमा, जलन और दानेदार चकत्ते उभर आए।",hi,low
+Contact Dermatitis,"हाथ पर बैंडेज पट्टी हटाने के बाद पट्टी की चौकोर सीमा के अंदर लाल दाने और सूजन हो गई है। छूने पर बहुत तेज चुनचुनाहट होती है।",hi,low
+Contact Dermatitis,"Metal buckle wali watch pehenne ke baad wrist par red swelling aur tiny blisters nikal aaye hain with intense burning and itching.",ur,low
+Contact Dermatitis,"New hair color use kiya tha kal, aaj morning forehead ke edges aur ears ke peeche severe red rash aur edema develop ho gaya.",ur,low
+Contact Dermatitis,"Garden me plants clear karne ke baad arms par linear streaks me water-filled blisters ban gaye hain jo bohot khujli kar rahe hain.",ur,low
+Contact Dermatitis,"Artificial earrings pehente hi earlobes swollen, red aur painful ho gaye, lagta hai metal allergy ya contact dermatitis hai.",ur,low
+Contact Dermatitis,"Strong floor detergent use kiya tha bina gloves ke, ab dono palms extremely red, burning aur peel off ho rahi hain.",ur,low
+Contact Dermatitis,"Jeans ke button area par abdomen me exact circular itchy red patch appear ho gaya hai jo belt buckle touch hone se irritate hota hai.",ur,low
+Contact Dermatitis,"New sunscreen lotion apply karne par face par instant heat, severe burning sensation aur red bumps nikal aaye hain.",ur,low
+Contact Dermatitis,"Rubber slippers ke straps ki shape me feet ke upar red welts aur blisters ban gaye hain with severe localized itch.",ur,low
+Contact Dermatitis,"Adhesive tape remove karne ke baad exact rectangular red inflamed border ban gayi hai jo intensely itch kar rahi hai.",ur,low
+Contact Dermatitis,"Latex gloves pehne the hospital visit me, dono hands par severe rash, erythema aur tiny pruritic vesicles develop ho gaye.",ur,low
+Seborrheic Dermatitis,"My scalp is covered in greasy, yellowish scales that shed onto my shoulders. The sides of my nose and my eyebrows are also red, flaky, and persistently irritated.",en,low
+Seborrheic Dermatitis,"I have stubborn greasy dandruff that doesn't go away with normal shampoo. My hairline, nasolabial folds, and beard area have red patches with waxy flaking.",en,low
+Seborrheic Dermatitis,"Noticeable redness and oily yellow crusted flakes in my eyebrows and behind the ears. It stings and gets greasier whenever I sweat.",en,low
+Seborrheic Dermatitis,"Erythematous plaques with overlying greasy, yellowish scales on the scalp, glabella, and nasolabial folds, consistent with seborrheic dermatitis.",en,low
+Seborrheic Dermatitis,"The skin around the creases of my nose has turned reddish-pink with greasy peeling skin flakes that look like dry wax. It itches moderately.",en,low
+Seborrheic Dermatitis,"Yellowish oily crusting and scales on the sternum and mid-chest accompanied by red patches that flare up in cold dry weather.",en,low
+Seborrheic Dermatitis,"Chronic greasy dandruff accompanied by burning red patches behind both ears and inside the external ear canal.",en,low
+Seborrheic Dermatitis,"My mustache and chin area under my beard have developed red inflamed skin covered with thick oily flakes that flake off when combed.",en,low
+Seborrheic Dermatitis,"Seborrheic flare on the face and scalp with yellowish greasy squames and mild erythematous borders along the forehead hairline.",en,low
+Seborrheic Dermatitis,"The skin between my eyebrows keeps peeling with yellowish, oily flakes. Washing my face makes it redder and tighter.",en,low
+Seborrheic Dermatitis,"Persistent oily scaly build-up on the crown of my scalp that feels tender to touch and produces large oily flakes upon scratching.",en,low
+Seborrheic Dermatitis,"Redness and waxy yellow crusting along the skin folds behind the ears, extending slightly down the lateral neck.",en,low
+Seborrheic Dermatitis,"My beard hair keeps falling out slightly due to underlying greasy, flaky, red dermatitis that itches after showering.",en,low
+Seborrheic Dermatitis,"Thick yellowish adherent crusts on the scalp vertex with mild erythema and pruritus, worsening during periods of high work stress.",en,low
+Seborrheic Dermatitis,"The crease on both sides of my nostrils is constantly red, irritated, and shedding greasy dead skin flakes.",en,low
+Seborrheic Dermatitis,"Greasy dandruff that leaves an oily residue on my fingers when scratching. Both eyebrows are constantly red and peeling.",en,low
+Seborrheic Dermatitis,"Mid-facial erythema with prominent yellowish waxy scales concentrated around the T-zone and alar grooves.",en,low
+Seborrheic Dermatitis,"Irritated red skin on my upper chest with fine greasy flakes that feel itchy and aggravated by synthetic shirts.",en,low
+Seborrheic Dermatitis,"Flaking and greasy scaling inside my eyebrows and along the edge of my eyelids with moderate itching and redness.",en,low
+Seborrheic Dermatitis,"My scalp feels oily yet constantly sheds yellowish flakes, and the retroauricular folds are cracked, red, and greasy.",en,low
+Seborrheic Dermatitis,"मेरे सिर में चिपचिपी, पीली पपड़ीदार रूसी जमी हुई है। नाक के दोनों कोनों और भौंहों में भी लालिमा और तैलीय छिलके उतर रहे हैं।",hi,low
+Seborrheic Dermatitis,"दाढ़ी और मूंछों के नीचे की चमड़ी लाल हो गई है और उसमें से पीली चिकनी पपड़ी झड़ती रहती है। खुजाने पर चिकनाहट महसूस होती है।",hi,low
+Seborrheic Dermatitis,"कानों के पीछे और सिर की हेयरलाइन पर लाल धब्बे और तैलीय पपड़ी बन गई है। पसीने में जलन बढ़ जाती है।",hi,low
+Seborrheic Dermatitis,"भौंहों के बीच की त्वचा लाल होकर छिल रही है। तेल जैसा चिपचिपा डैंड्रफ सामान्य शैम्पू से भी बिल्कुल ठीक नहीं हो रहा।",hi,low
+Seborrheic Dermatitis,"सिर की त्वचा पर मोटा पीला पपड़ीदार जमावड़ा है जिसमें हल्की खुजली और छूने पर हल्का दर्द रहता है। बाल भी झड़ रहे हैं।",hi,low
+Seborrheic Dermatitis,"नाक के दोनों किनारों पर लगातार लालपन बना रहता है और वहां से चिकने सूखे छिलके उतरते रहते हैं जो देखने में बहुत भद्दे लगते हैं।",hi,low
+Seborrheic Dermatitis,"छाती के बीचोबीच लाल चकत्ते हैं जिन पर पीली मोम जैसी पपड़ी जमी हुई है। सर्दियों में यह समस्या और ज्यादा बढ़ जाती है।",hi,low
+Seborrheic Dermatitis,"कान के छेद के बाहरी हिस्से और पीछे की त्वचा में चिकनी पपड़ी और लालपन है। हल्का गीलापन और खुजली रहती है।",hi,low
+Seborrheic Dermatitis,"सिर में बहुत ज्यादा चिकना डैंड्रफ जो कंधों पर गिरता है और माथे पर लाल दानेदार खुजलीदार पैच बन जाते हैं।",hi,low
+Seborrheic Dermatitis,"सेबोरहाइक डर्मेटाइटिस के लक्षण: नाक की सिलवटों में लाली, तैलीय पपड़ी और भौंहों में लगातार खुजली और छिलन।",hi,low
+Seborrheic Dermatitis,"Scalp me thick greasy yellowish dandruff hai jo normal anti-dandruff shampoo se nahi ja raha. Nose ke sides par red greasy flakes hain.",ur,low
+Seborrheic Dermatitis,"Eyebrows aur beard ke under skin red aur scaly ho gayi hai with waxy oily peeling. Sweat aane par stinging feel hoti hai.",ur,low
+Seborrheic Dermatitis,"Ears ke peeche aur forehead hairline par yellow greasy crusts aur redness hai jo winter me severe ho jaati hai.",ur,low
+Seborrheic Dermatitis,"Nose folds (nasolabial crease) me constant redness aur oily dead skin flakes shed ho rahe hain with mild itch.",ur,low
+Seborrheic Dermatitis,"Chest ke center me red patches hain covered with yellowish greasy scales. Sebaceous areas me flare-up lag raha hai.",ur,low
+Seborrheic Dermatitis,"Scalp oily rehti hai par continuously large yellow oily flakes nikalte hain. Itching moderate hai par flakes visible hain.",ur,low
+Seborrheic Dermatitis,"Beard ke andar skin irritate ho rahi hai, white-yellow flakes girte rehte hain aur skin underneath bilkul red hai.",ur,low
+Seborrheic Dermatitis,"T-zone area me erythema aur waxy scaling ho rahi hai, especially glabella aur alar grooves me.",ur,low
+Seborrheic Dermatitis,"Ears ke external canal aur retroauricular crease me greasy scaling aur cracking ho gayi hai with soreness.",ur,low
+Seborrheic Dermatitis,"Stress aur cold weather me scalp aur face par greasy flaky dermatitis aggravate ho jata hai.",ur,low
+Rosacea,"My central cheeks and nose flush bright red whenever I drink hot coffee, eat spicy curry, or step out into the afternoon sun. I also see tiny spider veins on my nose.",en,low
+Rosacea,"I have persistent facial erythema across my cheeks and chin with clusters of small red inflammatory bumps that look like acne, but there are no blackheads or whiteheads.",en,low
+Rosacea,"My nose has become progressively redder, slightly bulbous, and warm to the touch. Tiny dilated blood vessels are visibly branching over my nostrils.",en,low
+Rosacea,"Erythematotelangiectatic rosacea with marked central facial flushing triggered by heat and capsaicin, and prominent telangiectasias across the malar eminences.",en,low
+Rosacea,"My face burns and stings intensely after washing it with even gentle facial cleansers. The flushing on my nose and cheeks lasts for hours after a workout.",en,low
+Rosacea,"Papulopustular lesions clustered on the central third of the face without comedones, accompanied by chronic background erythema and facial sensitivity.",en,low
+Rosacea,"Every time I feel slightly embarrassed or drink a sip of wine, my cheeks and forehead turn deep crimson red and throb with heat.",en,low
+Rosacea,"My eyes feel gritty and dry like there's sand under my eyelids, and my cheeks are persistently red and sensitive to sunlight.",en,low
+Rosacea,"The skin over my bridge of nose and cheeks looks permanently sunburned with visible micro-vessels and burning discomfort.",en,low
+Rosacea,"Frequent episodes of severe facial flushing triggered by thermal shifts, accompanied by persistent central erythema and superficial telangiectasia.",en,low
+Rosacea,"I'm 42 and suddenly have what looks like acne all over my nose and cheeks, but it feels more like burning rosacea without clogged pores.",en,low
+Rosacea,"Facial skin feels extraordinarily sensitive, stinging upon application of standard moisturizers, with prominent red capillaries visible on both cheeks.",en,low
+Rosacea,"My nose looks enlarged and thick-skinned with a constant reddish-purple discoloration and prominent oil glands.",en,low
+Rosacea,"Red bumps and pustules on my chin and cheeks that flare up immediately after eating spicy foods or drinking hot tea.",en,low
+Rosacea,"Chronic burning sensation across the mid-face with persistent erythema that spares the peri-orbital and peri-oral zones.",en,low
+Rosacea,"Visible thread-like red blood vessels on my cheeks that won't go away, combined with frequent hot flashes across my face.",en,low
+Rosacea,"My face gets bright red, hot, and flushed for no apparent reason, especially in warm humid rooms, accompanied by small inflammatory papules.",en,low
+Rosacea,"Symmetrical erythema across the nose and cheeks resembling a butterfly distribution, but exacerbated by spicy meals and devoid of systemic lupus signs.",en,low
+Rosacea,"Burning redness on the nose and forehead with fine vascular netting visible upon close inspection, irritated by sun exposure.",en,low
+Rosacea,"Facial flushing accompanied by ocular grittiness, blepharitis, and persistent pustular breakouts on the cheeks.",en,low
+Rosacea,"जब भी मैं गर्म चाय पीता हूँ या धूप में निकलता हूँ, मेरे गाल और नाक एकदम लाल तवे जैसे तपने लगते हैं। नाक पर मकड़ी के जाले जैसी बारीक लाल नसें साफ दिखती हैं।",hi,low
+Rosacea,"चेहरे के बीच के हिस्से यानी गालों और नाक पर हर समय लालिमा बनी रहती है। मुंहासे जैसे लाल दाने भी हैं लेकिन उनमें कोई कील या ब्लैकहेड्स नहीं हैं।",hi,low
+Rosacea,"धूप में जाने या मसालेदार खाना खाने से चेहरा आग की तरह जलने लगता है और घंटों तक गालों की लाली कम नहीं होती।",hi,low
+Rosacea,"गालों की त्वचा बहुत संवेदनशील हो गई है, सादा पानी लगाने पर भी सुइयां जैसी चुभती हैं और बारीक रक्त वाहिकाएं दिखने लगी हैं।",hi,low
+Rosacea,"नाक की चमड़ी मोटी और लाल-बैंगनी सी दिखने लगी है। चेहरे पर जलन और तपिश के साथ लाल फुंसियां निकल आई हैं।",hi,low
+Rosacea,"रोसेसिया के लक्षण: चेहरे पर स्थायी लालपन, धूप और गर्म खाने से तेज फ्लशिंग, और गालों पर दिखाई देने वाली बारीक लाल नसें।",hi,low
+Rosacea,"आंखों में किरकिरापन और सूखापन रहता है और साथ ही दोनों गालों पर स्थायी रूप से लाली और जलन महसूस होती है।",hi,low
+Rosacea,"थोड़ा सा भी तनाव होने या गर्म कमरे में बैठने से चेहरा तुरंत टमाटर जैसा लाल हो जाता है और तेज जलन होती है।",hi,low
+Rosacea,"चेहरे के बीच के हिस्से में जलन वाले लाल दाने और नसों का जाल जो मुंहासे की दवाइयों से भी ठीक नहीं हो रहा।",hi,low
+Rosacea,"गालों और ठोड़ी पर लाल रंग के छोटे-छोटे उभार जिनमें कभी-कभी मवाद जैसा दिखता है, लेकिन त्वचा बहुत सूखी और जलनदार महसूस होती है।",hi,low
+Rosacea,"Spicy food khane ya sun me jaane par cheeks aur nose ekdum bright red ho jaate hain aur face par burning heat feel hoti hai.",ur,low
+Rosacea,"Cheeks par visible spider veins (dilated red capillaries) ban gayi hain aur constantly face sunburned jaisa lagta hai.",ur,low
+Rosacea,"Pimple jaise red bumps cheeks aur nose par bar-bar nikalte hain but blackheads nahi hain. Face par severe stinging sensation hoti hai.",ur,low
+Rosacea,"Hot tea ya coffee peene par instantly facial flushing ho jaati hai jo 2-3 ghante tak subside nahi hoti.",ur,low
+Rosacea,"Erythematotelangiectatic rosacea ke symptoms hain: central facial redness, visible capillaries aur sun hypersensitivity.",ur,low
+Rosacea,"Nose ki skin thodi thick aur bulbous feel ho rahi hai with chronic reddish tone. Soap lagate hi severe burning hoti hai.",ur,low
+Rosacea,"Eyes me dryness aur foreign body sensation rehti hai along with butterfly-shaped persistent redness on cheeks and nose bridge.",ur,low
+Rosacea,"Mild exercise ya heat exposure se face deep red throbbing ho jata hai aur tiny inflammatory papules erupt hote hain.",ur,low
+Rosacea,"Skin par koi bhi normal cream suit nahi kar rahi, instant irritation aur redness badh jaati hai.",ur,low
+Rosacea,"Central face par persistent redness aur pustules jo spicy diet ya temperature shift se immediately trigger ho jate hain.",ur,low
+Food Allergy,"Within 15 minutes of eating shrimp at dinner, my lips and tongue started swelling, intense hives broke out all over my neck, and I'm feeling a tight constriction in my throat.",en,high
+Food Allergy,"After eating peanut butter toast, my child developed itchy raised red welts across his torso, began wheezing, and vomited twice.",en,high
+Food Allergy,"Sudden onset of severe generalized urticaria, facial angioedema, and abdominal cramping shortly after consuming sesame-crusted chicken.",en,high
+Food Allergy,"I ate tree nuts by mistake 20 minutes ago. My mouth feels tingling and itchy, my throat feels like it is closing, and I'm feeling dizzy and lightheaded.",en,high
+Food Allergy,"Acute IgE-mediated hypersensitivity reaction following shellfish ingestion with lip edema, respiratory wheezing, and hypotension.",en,high
+Food Allergy,"Whenever I eat eggs, my throat feels scratchy, hives break out around my collarbone, and I experience sudden violent stomach cramps with nausea.",en,high
+Food Allergy,"My tongue is swollen to twice its size, my voice has turned hoarse, and large raised itchy welts have covered my arms after eating walnuts.",en,high
+Food Allergy,"Severe allergic reaction after dairy exposure: facial flushing, massive eyelid edema, shortness of breath, and feeling of impending doom.",en,high
+Food Allergy,"Minutes after consuming a seafood platter, I developed uncontrollable coughing, stridor, widespread itchy hives, and profuse sweating.",en,high
+Food Allergy,"My 3-year-old ate a bite of soy snack and within five minutes broke out in widespread urticarial plaques and started gasping for air.",en,high
+Food Allergy,"Tingling sensations in the oral mucosa rapidly progressing to pharyngeal swelling, difficulty swallowing, and diffuse red itching welts.",en,high
+Food Allergy,"Immediate allergic response to kiwi fruit with burning mouth sensations, swelling of the uvula, and severe chest tightness.",en,high
+Food Allergy,"Accidental gluten ingestion triggered immediate hives, abdominal vomiting, tachycardia, and sensation of throat blockage.",en,high
+Food Allergy,"Anaphylactic reaction presenting with urticaria, angioedema of the lips and tongue, bronchospasm, and presyncope after eating cashew nuts.",en,high
+Food Allergy,"I ate a crab dish at a restaurant and my eyes swelled shut, my chest tightened up, and red blotchy hives spread across my body.",en,high
+Food Allergy,"Sudden severe itching of the palate followed by hoarseness, stridor, and abdominal cramps within ten minutes of eating almonds.",en,high
+Food Allergy,"Hives all over my back and stomach, vomiting, and a scary sensation that my airway is narrowing after having mustard dressing.",en,high
+Food Allergy,"Severe food hypersensitivity reaction with rapid swelling of the upper airway, dizziness, and low blood pressure after fish consumption.",en,high
+Food Allergy,"My throat feels thick and blocked, lips are visibly puffy, and itchy pink welts have erupted across my chest after eating sesame halva.",en,high
+Food Allergy,"Acute onset of respiratory distress, widespread pruritic wheals, and vomiting following ingestion of a mystery dessert with nuts.",en,high
+Food Allergy,"मूंगफली की चटनी खाने के 10 मिनट के अंदर मेरे होंठ और जीभ बहुत ज्यादा सूज गए हैं, गले में सांस लेने में रुकावट महसूस हो रही है और पूरे शरीर पर लाल चकत्ते उभर आए हैं।",hi,high
+Food Allergy,"होटल में झींगा मछली खाने के तुरंत बाद पूरे बदन में तेज खुजलीदार पित्ती (hives) उछल गई, उल्टी हुई और चक्कर आने लगे हैं।",hi,high
+Food Allergy,"मेरे बेटे ने काजू खाया और कुछ ही पलों में उसकी आंखें और मुंह सूज गया, सांस फूलने लगी और आवाज बैठ गई है। यह कोई गंभीर एलर्जी लग रही है।",hi,high
+Food Allergy,"अंडे का आमलेट खाने के बाद गले में तेज खुजली, सांस लेने में घरघराहट और पेट में तेज मरोड़ के साथ उल्टी शुरू हो गई।",hi,high
+Food Allergy,"खाना खाने के तुरंत बाद होठों में भारी सूजन, छाती में जकड़न और ऐसा लग रहा है जैसे सांस की नली बंद हो रही हो।",hi,high
+Food Allergy,"तीव्र एलर्जिक रिएक्शन: तिल का खाना खाने के बाद चेहरे पर सूजन, पूरे शरीर पर लाल उभरे हुए खुजलीदार निशान और घबराहट।",hi,high
+Food Allergy,"अखरोट खाने के बाद जीभ में सुई जैसी चुभन हुई और अब सांस लेना बहुत मुश्किल हो रहा है, सिर चकरा रहा है।",hi,high
+Food Allergy,"सीफूड खाने के बाद अचानक गला घुटने जैसा महसूस होना, आवाज का भारी होना और त्वचा पर भयंकर चकत्ते निकलना। तुरंत मदद की जरूरत है।",hi,high
+Food Allergy,"दूध का पनीर खाने के पंद्रह मिनट बाद पेट में भयंकर दर्द, उल्टी, दस्त और पूरे शरीर पर पित्ती का फैल जाना।",hi,high
+Food Allergy,"फूड एलर्जी का हमला: बादाम खाने के बाद गले में सूजन, चेहरे पर सूजन और सांस में सीटी जैसी आवाज आना।",hi,high
+Food Allergy,"Peanuts khane ke 10 minutes baad lips aur tongue bohot swell ho gaye hain, gale me suffocation lag raha hai aur body par hives nikal aaye hain.",ur,high
+Food Allergy,"Seafood (prawns) khaya tha dinner me, ab poore body par intense itchy welts hain, vomiting ho rahi hai aur dizziness aa rahi hai.",ur,high
+Food Allergy,"Walnuts khane ke baad throat band hone jaisa feel ho raha hai, breathing me wheezing sound aa rahi hai aur lips swollen hain.",ur,high
+Food Allergy,"Egg dish khane ke turant baad chest tightness, widespread urticaria aur severe abdominal cramps shuru ho gaye hain.",ur,high
+Food Allergy,"Anaphylaxis jaisa lag raha hai: nuts khane ke baad throat me choking sensation, hoarse voice aur blood pressure drop lag raha hai.",ur,high
+Food Allergy,"Sesame seeds khane ke 5 minute me face aur eyelids par massive swelling aa gayi hai with severe generalized body itching.",ur,high
+Food Allergy,"Fish curry khane ke baad breathing problem shuru ho gayi hai, stridor jaisi sound aa rahi hai aur skin par red blotches hain.",ur,high
+Food Allergy,"Baby ne almond piece chew kiya aur immediately coughing, gasping for breath aur lips par severe edema ho gaya.",ur,high
+Food Allergy,"Gluten meal ke baad sudden severe nausea, vomiting, dizziness aur poore jism par moti-moti pitti (hives) ubhar aayi hai.",ur,high
+Food Allergy,"Accidental cashew consumption ke baad throat closing sensation, shortness of breath aur fast heart rate develop ho gayi.",ur,high

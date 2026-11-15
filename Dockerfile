@@ -24,8 +24,8 @@ RUN pip install --no-cache-dir --upgrade pip && \
 # Copy source code and datasets
 COPY . /app/
 
-# Expose ports: 8501 (Streamlit Web UI), 8000 (FastAPI Backend)
-EXPOSE 8501 8000
+# Expose port: 8000 (FastAPI Backend)
+EXPOSE 8000
 
-# Default command runs the Streamlit WhatsApp-style Web UI
-CMD ["streamlit", "run", "src/frontend/app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+# Default command runs the FastAPI multi-channel clinical backend
+CMD ["uvicorn", "src.api.main:app", "--host", "0.0.0.0", "--port", "8000"]

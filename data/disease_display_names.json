@@ -1,31 +1,83 @@
 {
   "Acne": {
     "friendly_name": "Acne",
-    "description": "Preliminary presentation consistent with Acne. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Acne. Professional clinical consultation advised."
+  },
+  "Acute Bronchitis": {
+    "friendly_name": "Acute Bronchitis",
+    "description": "Self-limiting inflammation of the large bronchi, typically viral, presenting with a prominent cough, clear to yellow sputum, and mild chest tightness."
+  },
+  "Acute Otitis Media": {
+    "friendly_name": "Acute Otitis Media",
+    "description": "Middle ear infection common in children and adults following upper respiratory illness, causing severe earache, fever, and temporary hearing muffledness."
+  },
+  "Acute Pancreatitis": {
+    "friendly_name": "Acute Pancreatitis",
+    "description": "Acute inflammatory condition of the pancreas, presenting with severe, unrelenting epigastric pain radiating directly to the back, nausea, and vomiting."
+  },
+  "Acute Sinusitis": {
+    "friendly_name": "Acute Sinusitis (Rhinosinusitis)",
+    "description": "Inflammation of the paranasal sinus cavities causing facial pressure, nasal obstruction, purulent nasal discharge, and toothache."
   },
   "Allergy": {
     "friendly_name": "Allergy",
-    "description": "Preliminary presentation consistent with Allergy. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Allergy. Professional clinical consultation advised."
+  },
+  "Amoebiasis": {
+    "friendly_name": "Amoebiasis (Amoebic Dysentery)",
+    "description": "Intestinal parasitic infection caused by Entamoeba histolytica, causing painful abdominal cramps and dysenteric stools."
+  },
+  "Appendicitis": {
+    "friendly_name": "Acute Appendicitis",
+    "description": "Acute inflammation of the vermiform appendix, typically presenting with periumbilical pain migrating to the right lower quadrant, nausea, and localized guarding."
   },
   "Arthritis": {
     "friendly_name": "Arthritis",
-    "description": "Preliminary presentation consistent with Arthritis. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Arthritis. Professional clinical consultation advised."
   },
   "Asthma": {
     "friendly_name": "Asthma",
-    "description": "Preliminary presentation consistent with Asthma. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Asthma. Professional clinical consultation advised."
+  },
+  "Bell Palsy": {
+    "friendly_name": "Bell's Palsy (Facial Nerve Palsy)",
+    "description": "Acute peripheral lower motor neuron paralysis of the seventh cranial nerve, causing unilateral facial drooping, inability to close the eye, and loss of taste."
+  },
+  "Benign Prostatic Hyperplasia (BPH)": {
+    "friendly_name": "Benign Prostatic Hyperplasia (BPH)",
+    "description": "Non-malignant enlargement of the prostate gland in men, causing weak stream, urinary hesitancy, post-void dribbling, and frequent nocturia."
+  },
+  "COPD": {
+    "friendly_name": "Chronic Obstructive Pulmonary Disease (COPD)",
+    "description": "Progressive chronic inflammatory lung disease causing persistent airflow limitation, chronic productive cough, wheezing, and dyspnea on exertion."
+  },
+  "Carpal Tunnel Syndrome": {
+    "friendly_name": "Carpal Tunnel Syndrome",
+    "description": "Compression neuropathy of the median nerve at the wrist, causing nocturnal numbness, tingling, and paresthesias in the thumb, index, and middle fingers."
   },
   "Cervical Spondylosis": {
     "friendly_name": "Cervical Spondylosis",
-    "description": "Preliminary presentation consistent with Cervical Spondylosis. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Cervical Spondylosis. Professional clinical consultation advised."
   },
   "Chicken Pox": {
     "friendly_name": "Chicken Pox",
-    "description": "Preliminary presentation consistent with Chicken Pox. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Chicken Pox. Professional clinical consultation advised."
+  },
+  "Cholecystitis": {
+    "friendly_name": "Acute Cholecystitis",
+    "description": "Inflammation of the gallbladder, usually caused by gallstones obstructing the cystic duct, causing right upper quadrant pain exacerbated by fatty foods and Murphy's sign."
   },
   "Common Cold": {
     "friendly_name": "Common Cold",
     "description": "Mild viral upper respiratory tract infection marked by nasal congestion, sneezing, sore throat, and low-grade discomfort."
+  },
+  "Conjunctivitis": {
+    "friendly_name": "Conjunctivitis (Pink Eye)",
+    "description": "Inflammation of the conjunctival membrane of the eye, presenting with ocular redness, grittiness, discharge, and morning eyelid matting."
+  },
+  "Contact Dermatitis": {
+    "friendly_name": "Contact Dermatitis",
+    "description": "Localized inflammatory skin reaction triggered by direct contact with an allergen or irritant, characterized by well-demarcated redness and vesicles."
   },
   "Dengue": {
     "friendly_name": "Dengue Fever",
@@ -33,43 +85,87 @@
   },
   "Diabetes": {
     "friendly_name": "Diabetes",
-    "description": "Preliminary presentation consistent with Diabetes. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Diabetes. Professional clinical consultation advised."
   },
   "Drug Reaction": {
     "friendly_name": "Drug Reaction",
-    "description": "Preliminary presentation consistent with Drug Reaction. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Drug Reaction. Professional clinical consultation advised."
+  },
+  "Eczema": {
+    "friendly_name": "Atopic Dermatitis (Eczema)",
+    "description": "Chronic pruritic inflammatory skin disorder presenting with dry, scaly, lichenified erythematous patches primarily on flexural creases."
+  },
+  "Food Allergy": {
+    "friendly_name": "Food Hypersensitivity / Allergy",
+    "description": "IgE-mediated immune reaction occurring rapidly after consuming specific foods, causing hives, lip/tongue swelling, gastrointestinal cramps, and potential anaphylaxis."
   },
   "Fungal Infection": {
     "friendly_name": "Fungal Infection",
-    "description": "Preliminary presentation consistent with Fungal Infection. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Fungal Infection. Professional clinical consultation advised."
   },
   "GERD (Acid Reflux)": {
     "friendly_name": "GERD (Acid Reflux)",
-    "description": "Preliminary presentation consistent with GERD (Acid Reflux). Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with GERD (Acid Reflux). Professional clinical consultation advised."
+  },
+  "Gastritis": {
+    "friendly_name": "Acute / Chronic Gastritis",
+    "description": "Inflammation of the protective stomach lining causing burning epigastric pain, acid belching, early satiety, and nausea."
   },
   "Gastroenteritis": {
     "friendly_name": "Gastroenteritis (Stomach Infection)",
     "description": "Inflammation of the digestive tract commonly caused by viral or bacterial infection, resulting in diarrhea, vomiting, and cramps."
   },
+  "Gout": {
+    "friendly_name": "Acute Gouty Arthritis",
+    "description": "Metabolic crystal arthropathy caused by monosodium urate precipitation, typically causing acute, excruciating nocturnal inflammation in the big toe (podagra)."
+  },
+  "Heart Attack": {
+    "friendly_name": "Acute Myocardial Infarction (Heart Attack)",
+    "description": "Life-threatening cardiac emergency where blood flow to a portion of the heart is blocked; requires immediate emergency ambulance escalation."
+  },
   "Hemorrhoids": {
     "friendly_name": "Hemorrhoids",
-    "description": "Preliminary presentation consistent with Hemorrhoids. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Hemorrhoids. Professional clinical consultation advised."
   },
   "Hypertension": {
     "friendly_name": "Hypertension",
-    "description": "Preliminary presentation consistent with Hypertension. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Hypertension. Professional clinical consultation advised."
+  },
+  "Hypothyroidism": {
+    "friendly_name": "Hypothyroidism (Underactive Thyroid)",
+    "description": "Endocrine disorder where the thyroid gland does not produce enough thyroid hormones, leading to weight gain, fatigue, and cold sensitivity."
   },
   "Impetigo": {
     "friendly_name": "Impetigo",
-    "description": "Preliminary presentation consistent with Impetigo. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Impetigo. Professional clinical consultation advised."
   },
   "Influenza (Flu)": {
     "friendly_name": "Influenza (Flu)",
     "description": "Contagious respiratory illness caused by influenza viruses, marked by rapid onset fever, severe body aches, and exhaustion."
   },
+  "Inguinal Hernia": {
+    "friendly_name": "Inguinal Hernia",
+    "description": "Protrusion of abdominal contents through the inguinal canal, visible as a groin bulge that increases with coughing or straining."
+  },
+  "Iron Deficiency Anemia": {
+    "friendly_name": "Iron Deficiency Anemia",
+    "description": "Condition where blood lacks adequate healthy red blood cells, causing pale skin, dizziness, extreme tiredness, and cold hands."
+  },
+  "Irritable Bowel Syndrome (IBS)": {
+    "friendly_name": "Irritable Bowel Syndrome (IBS)",
+    "description": "Functional gastrointestinal disorder characterized by recurrent abdominal cramping related to defecation, bloating, and alternating bowel habits."
+  },
   "Jaundice": {
     "friendly_name": "Jaundice",
-    "description": "Preliminary presentation consistent with Jaundice. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Jaundice. Professional clinical consultation advised."
+  },
+  "Kidney Stone": {
+    "friendly_name": "Nephrolithiasis (Kidney Stones)",
+    "description": "Crystalline mineral deposits in the urinary tract causing excruciating spasmodic flank pain radiating to the groin and dysuria."
+  },
+  "Laryngitis": {
+    "friendly_name": "Acute Laryngitis",
+    "description": "Inflammation of the vocal cords causing hoarseness, loss of voice, tickling throat discomfort, and a dry hacking cough."
   },
   "Malaria": {
     "friendly_name": "Malaria",
@@ -77,11 +173,27 @@
   },
   "Migraine": {
     "friendly_name": "Migraine",
-    "description": "Preliminary presentation consistent with Migraine. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Migraine. Professional clinical consultation advised."
+  },
+  "Oral Thrush": {
+    "friendly_name": "Oral Candidiasis (Oral Thrush)",
+    "description": "Fungal infection of the oral mucosa caused by Candida albicans, characterized by creamy white curd-like plaques that wipe off leaving red raw surfaces."
+  },
+  "Osteoarthritis": {
+    "friendly_name": "Osteoarthritis",
+    "description": "Degenerative joint disease caused by mechanical breakdown of articular cartilage, resulting in joint pain on exertion, morning stiffness <30 mins, and crepitus."
+  },
+  "PCOS": {
+    "friendly_name": "PCOS (Polycystic Ovary Syndrome)",
+    "description": "Common hormonal disorder in women of reproductive age causing irregular menstrual cycles, acne, and metabolic changes."
+  },
+  "Pelvic Inflammatory Disease": {
+    "friendly_name": "Pelvic Inflammatory Disease (PID)",
+    "description": "Infection of the female upper reproductive tract causing continuous lower pelvic pain, deep dyspareunia, and abnormal purulent vaginal discharge."
   },
   "Peptic Ulcer Disease": {
     "friendly_name": "Peptic Ulcer Disease",
-    "description": "Preliminary presentation consistent with Peptic Ulcer Disease. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Peptic Ulcer Disease. Professional clinical consultation advised."
   },
   "Pneumonia": {
     "friendly_name": "Pneumonia",
@@ -89,22 +201,66 @@
   },
   "Psoriasis": {
     "friendly_name": "Psoriasis",
-    "description": "Preliminary presentation consistent with Psoriasis. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Psoriasis. Professional clinical consultation advised."
+  },
+  "Pulmonary Embolism": {
+    "friendly_name": "Pulmonary Embolism (PE)",
+    "description": "Potentially life-threatening blockage of one or more pulmonary arteries, marked by sudden dyspnea, pleuritic chest pain, tachycardia, and hemoptysis."
+  },
+  "Pyelonephritis": {
+    "friendly_name": "Acute Pyelonephritis (Kidney Infection)",
+    "description": "Severe bacterial upper urinary tract infection marked by high spiking fever with rigors, unilateral flank tenderness, and painful urination."
+  },
+  "Rosacea": {
+    "friendly_name": "Rosacea",
+    "description": "Chronic facial dermatosis characterized by central facial erythema, telangiectasias, flushing triggered by heat/spices, and inflammatory papules/pustules."
+  },
+  "Scabies": {
+    "friendly_name": "Scabies Infestation",
+    "description": "Contagious, intensely itchy skin condition caused by microscopic burrowing mites, typically worse at night."
+  },
+  "Sciatica": {
+    "friendly_name": "Sciatica (Lumbar Radiculopathy)",
+    "description": "Nerve pain caused by irritation or compression of the sciatic nerve root, producing sharp radiating pain from lower back down the leg into the foot."
+  },
+  "Seborrheic Dermatitis": {
+    "friendly_name": "Seborrheic Dermatitis",
+    "description": "Common chronic inflammatory condition affecting sebum-rich areas, causing greasy yellowish scales and redness on scalp, eyebrows, and nasal folds."
+  },
+  "Snake Bite": {
+    "friendly_name": "Snake Bite Envenomation",
+    "description": "Acute toxic emergency caused by venom injection; requires immediate anti-snake venom treatment at an emergency trauma facility."
+  },
+  "Strep Throat": {
+    "friendly_name": "Streptococcal Pharyngitis (Strep Throat)",
+    "description": "Bacterial throat infection caused by Group A Streptococcus, marked by sudden high fever, severe odynophagia, tonsillar exudates, and absence of cough."
+  },
+  "Stroke": {
+    "friendly_name": "Acute Cerebrovascular Event (Stroke)",
+    "description": "Critical neurological emergency resulting from interrupted blood supply to the brain; immediate emergency medical treatment required."
+  },
+  "Tonsillitis": {
+    "friendly_name": "Acute Tonsillitis",
+    "description": "Infection and inflammation of the palatine tonsils causing severe sore throat, painful swallowing, tonsillar exudate, and cervical lymphadenopathy."
   },
   "Tuberculosis": {
     "friendly_name": "Tuberculosis (TB)",
     "description": "Chronic infectious bacterial disease mainly affecting the lungs, marked by persistent cough >3 weeks, weight loss, and night sweats."
   },
   "Typhoid": {
-    "friendly_name": "Typhoid",
-    "description": "Preliminary presentation consistent with Typhoid. Clinical evaluation recommended."
+    "friendly_name": "Typhoid Fever",
+    "description": "Systemic bacterial infection caused by Salmonella typhi, marked by prolonged step-ladder fever, fatigue, and abdominal symptoms."
   },
   "Urinary Tract Infection (UTI)": {
     "friendly_name": "Urinary Tract Infection (UTI)",
-    "description": "Preliminary presentation consistent with Urinary Tract Infection (UTI). Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Urinary Tract Infection (UTI). Professional clinical consultation advised."
   },
   "Varicose Veins": {
     "friendly_name": "Varicose Veins",
-    "description": "Preliminary presentation consistent with Varicose Veins. Clinical evaluation recommended."
+    "description": "Preliminary presentation consistent with Varicose Veins. Professional clinical consultation advised."
+  },
+  "Vitamin D Deficiency": {
+    "friendly_name": "Vitamin D Deficiency",
+    "description": "Nutritional deficiency highly prevalent in urban populations, causing chronic bone ache, muscle weakness, and fatigue."
   }
 }

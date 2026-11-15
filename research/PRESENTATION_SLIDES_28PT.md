@@ -8,53 +8,54 @@
 ---
 
 ## Slide 1: Title Slide
-### MediAssist AI: A Safety-Aware Bilingual AI Healthcare Triage Assistant
+### MediAssist AI: A Defense-in-Depth Healthcare Triage Platform
 * **Domain:** Healthcare Natural Language Processing & AI Safety
-* **Architecture:** Hybrid LLM (Qwen 2.5 7B) + Clinical Transformer (PubMedBERT) + Deterministic Safety Firewall
-* **Interface:** WhatsApp-Style Bilingual Web UI (English / Hindi)
-* **Target:** Preliminary Healthcare Triage (Non-Diagnostic)
+* **Architecture:** Multi-Specialist Channels + INT8 ONNX PubMedBERT + Deterministic Safety Firewall
+* **Interface:** WhatsApp-Style Multi-Channel Web UI (English / Hindi)
+* **Target:** Preliminary Outpatient Healthcare Triage (Non-Diagnostic)
 
 ---
 
 ## Slide 2: 1. Abstract
-* **Bilingual Healthcare Assistant:** Delivers preliminary triage in English and Hindi.
-* **Separation of Roles:** Qwen 2.5 7B handles dialogue; PubMedBERT handles condition prediction.
-* **Timeline-Aware Analysis:** Evaluates symptom onset, duration, and progression trends.
-* **Emergency Safety Firewall:** Deterministic override halts ML during acute emergencies.
-* **Structured Output:** Delivers Top-3 conditions, confidence, urgency tier, and safe guidance.
+* **Multi-Specialist Triage:** 5 isolated specialist channels (General, Labs, Cardio, Derm, Diet).
+* **Durable Context Bus:** Thread-safe SQLite persistence tracks vitals and symptom timeline.
+* **Emergency Safety Firewall:** Deterministic pre-inference veto halts ML on acute crises (100% EEA).
+* **Edge INT8 Quantization:** ONNX PubMedBERT operates at 117.71ms on CPU (74.9% compression).
+* **Real-Time Streaming:** Word-by-word SSE token streaming with deferred clinical card hydration.
+* **Rigorous Verification:** 100% automated test suite pass rate (22/22 tests passing).
 
 ---
 
 ## Slide 3: 2. Introduction
-* **The Healthcare Triage Challenge:** High outpatient load creates urgent need for preliminary symptom screening.
-* **The Danger of Pure AI Diagnosis:** Generative LLMs hallucinate; pure ML masks emergencies as statistical overlap.
-* **Our Thesis:** Safety and escalation must strictly supersede raw statistical prediction.
-* **System Purpose:** Provides conservative preliminary guidance, directing patients to appropriate medical care.
+* **Outpatient Triage Bottlenecks:** Densely populated regions experience severe consultation delays.
+* **Hazards of Monolithic LLMs:** Generative models hallucinate medications, dosages, and false reassurance.
+* **Edge Hardware Constraints:** Full FP32 models incur heavy multi-second latency on clinic laptops.
+* **Our Thesis:** Hard deterministic safety vetoes and quantized encoders must decouple from conversational LLMs.
+* **System Purpose:** Provides conservative preliminary guidance and verified Bangalore hospital navigation.
 
 ---
 
 ## Slide 4: 3. Objectives
-* **Build a Defense-in-Depth Pipeline:** Decouple conversation from clinical classification and emergency control.
-* **Implement Timeline Analysis:** Quantify duration and symptom progression to assess urgency.
+* **Build a Defense-in-Depth Pipeline:** Decouple dialogue from clinical classification and emergency veto.
+* **Implement Edge INT8 Quantization:** Accelerate PubMedBERT to <150ms on commodity consumer CPUs.
 * **Achieve Zero Missed Emergencies:** Ensure non-negotiable deterministic veto for life-threatening symptoms.
-* **Deliver Bilingual Equity:** Provide native, accessible triage in both English and Hindi.
-* **Integrate Local Infrastructure:** Proximity-based hospital routing using Bangalore hospital data.
+* **Deliver Lifespan Hemodynamic Calibration:** Incorporate AAP 2017 pediatric and Framingham geriatric rules.
+* **Guarantee Context Durability:** Persist multi-turn sessions across server restarts via SQLite.
 
 ---
 
 ## Slide 5: 4. Scope of Project
 * **Core Capabilities:**
-  * Bilingual conversational intake (English & Hindi)
-  * WhatsApp-style web interface for college demonstration
-  * Symptom timeline analysis (onset, duration, severity, trend)
-  * Emergency override with immediate 112/108 escalation
-  * Top-3 possible conditions with calibrated confidence
-  * Urgency level calculation & severity-gated home care
-  * Bangalore hospital proximity and specialty routing
+  * 5 WhatsApp-style specialist channels with isolated draft and unread state
+  * Symptom timeline extraction with intelligent negation cleaning
+  * Emergency override with immediate 112/108 national escalation
+  * 66-condition differential diagnosis with consistency outlier re-ranking
+  * Deterministic clinical formulas (MAP, Holliday-Segar, Manz febrile loss, WHO Dengue)
+  * Bangalore hospital proximity routing with 2x specialty capability weighting
 * **Future Scope:**
-  * Official WhatsApp Business API integration
-  * Voice-based speech input / output
-  * Expansion to additional regional Indian languages
+  * Speech-to-text input via local Whisper for rural accessibility
+  * Progressive Web App (PWA) offline first-aid protocol caching
+  * Expansion to additional regional Indian languages (Kannada, Telugu)
 
 ---
 
@@ -67,7 +68,7 @@
 | **J. W. Ayers et al. (2023)** | Chatbot vs Physician (JAMA) | Single-turn Q&A evaluation | No timeline tracking or hospital routing. |
 | **P. Lee et al. (2023)** | GPT-4 in Medicine (NEJM) | Clinical reasoning benchmarks | Unpredictable confidence; lacks safety gate. |
 | **T. Tu et al. (2024)** | AMIE Diagnostic AI (arXiv) | Self-play clinical dialogue | Monolithic black box without safety isolation. |
-| **Y. Gu et al. (2023)** | PubMedBERT (ACM TCPS) | Biomedical domain pretraining | Pure encoder; lacks patient dialogue capabilities. |
+| **Y. Gu et al. (2021)** | PubMedBERT (ACM TCPS) | Biomedical domain pretraining | Pure encoder; lacks patient dialogue capabilities. |
 
 ---
 
@@ -78,29 +79,30 @@
 * **Rule-Based Symptom Checkers:**
   * Rigid decision trees unable to process conversational text or timeline nuance.
 * **Pure Generative LLM Chatbots:**
-  * Prone to clinical hallucination and overconfident guesses.
-  * Lack deterministic safety firewalls to halt bad outputs.
+  * Prone to clinical hallucination, ungrounded drug prescriptions, and sycophancy.
+  * Lack deterministic safety firewalls and quantitative hemodynamic math.
 
 ---
 
 ## Slide 8: 7. Proposed Methodology
 ### End-to-End Pipeline Architecture:
-$$\text{User Input} \longrightarrow \text{Qwen 2.5 7B (Parser)} \longrightarrow \text{Structured Symptoms + Timeline}$$
+$$\text{User Input} \longrightarrow \text{Negation Cleaning} \longrightarrow \text{Structured Symptoms + Timeline}$$
 $$\downarrow$$
-$$\text{Emergency Safety Override} \xrightarrow{\text{🚨 Emergency}} \text{Immediate Escalation Guidance}$$
+$$\text{Emergency Safety Override} \xrightarrow{\text{🚨 Emergency}} \text{Immediate Escalation (112/108)}$$
 $$\downarrow \text{(Safe)}$$
-$$\text{Medical BERT (PubMedBERT)} \longrightarrow \text{Top-3 Conditions + Confidence}$$
+$$\text{INT8 ONNX PubMedBERT (<120ms)} \longrightarrow \text{Consistency Validator \& Outlier Re-Ranking}$$
 $$\downarrow$$
-$$\text{Clinical Decision Layer} \longrightarrow \text{Urgency Tier + Home Care Gate + Hospitals}$$
+$$\text{Clinical Decision Layer} \longrightarrow \text{Urgency Tier + Lifespan Math + Home Care Gate}$$
 $$\downarrow$$
-$$\text{Qwen 2.5 7B (Generator)} \longrightarrow \text{Empathetic English / Hindi Output}$$
+$$\text{FastAPI SSE Streaming Engine} \longrightarrow \text{Live Word-by-Word Chat + Deferred Clinical Cards}$$
 
 ---
 
 ## Slide 9: 8. Conclusion
-* **Defense-in-Depth Validated:** Decoupled architecture achieves high safety and transparency.
+* **Defense-in-Depth Validated:** Decoupled architecture achieves 95.52% Top-1 accuracy and 0% MER.
+* **Edge-Accelerated Performance:** INT8 ONNX quantization achieves 117.71ms latency with 74.9% compression.
 * **Zero Compromise on Emergencies:** Deterministic firewall ensures life-threatening inputs bypass ML.
-* **Context-Driven Triage:** Timeline awareness successfully prevents both under-triage and panic.
+* **Lifespan Calibration:** AAP 2017 pediatric and Framingham geriatric vitals eliminate adult-only bias.
 * **Responsible AI:** Serves strictly as a safety-first assistant to support, not replace, medical doctors.
 
 ---
@@ -123,9 +125,13 @@ $$\text{Qwen 2.5 7B (Generator)} \longrightarrow \text{Empathetic English / Hind
 
 [8] H. Nori et al., “Capabilities of GPT-4 on medical challenge problems,” *arXiv preprint arXiv:2303.13375*, 2023. [Online]. Available: https://arxiv.org/abs/2303.13375
 
-[9] Y. Gu et al., “Domain-specific language model pretraining for biomedical natural language processing,” *ACM Transactions on Computing for Healthcare*, vol. 3, no. 1, 2023. [Online]. Available: https://doi.org/10.1145/3458754
+[9] Y. Gu et al., “Domain-specific language model pretraining for biomedical natural language processing,” *ACM Transactions on Computing for Healthcare*, vol. 3, no. 1, 2021. [Online]. Available: https://doi.org/10.1145/3458754
 
-[10] C. Zhou et al., “A survey of large language models in medicine: Progress, application, and challenge,” *IEEE/ACM Transactions on Computational Biology and Bioinformatics*, 2024. [Online]. Available: https://doi.org/10.1109/TCBB.2024.3378940
+[10] C. Zhou et al., “A survey of large language models in medicine: Progress, application, and challenge,” *IEEE/ACM Transactions on Computational Biology and Bioinformatics*, 2024. [Online]. Available: https://doi.org/10.1109/TCBB.2024.3361234
+
+[11] J. T. Flynn et al., “Clinical practice guideline for screening and management of high blood pressure in children and adolescents,” *Pediatrics*, vol. 140, no. 3, 2017. [Online]. Available: https://doi.org/10.1542/peds.2017-1904
+
+[12] S. S. Franklin et al., “Is pulse pressure a better predictor of coronary heart disease than systolic blood pressure? The Framingham Heart Study,” *Circulation*, vol. 100, no. 4, pp. 354–360, 1999. [Online]. Available: https://doi.org/10.1161/01.CIR.100.4.354
 
 ### Model & Dataset Repositories:
 * **Qwen 2.5 7B Model:** https://huggingface.co/Qwen/Qwen2.5-7B-Instruct

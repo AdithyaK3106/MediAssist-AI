@@ -1,0 +1,201 @@
+disease,symptom_text,language,severity
+Acute Bronchitis,"Doctor, this started as a common head cold five days ago, but now it has settled deep into my chest. I have this relentless, hacking cough that brings up thick yellowish-gray phlegm and leaves my breastbone feeling completely raw and on fire.",en,moderate
+Acute Bronchitis,"Every time I take a deep breath or have a coughing fit, there is a rattling, wheezing sound deep in my chest. I feel exhausted, slightly feverish, and my chest muscles are sore from coughing non-stop.",en,moderate
+Acute Bronchitis,"Dry tickle in my throat that rapidly progressed into deep, heavy chest congestion. Coughing spells are exhausting and make it hard to sleep through the night.",en,moderate
+Acute Bronchitis,"Low-grade fever with a persistent productive cough bringing up clear to discolored mucus, accompanied by a heavy tightness across the middle of my ribcage.",en,moderate
+Acute Bronchitis,"I have had this deep barking cough for a week that feels centered right behind my sternum. Breathing in cold air triggers an immediate fit of coughing.",en,moderate
+Acute Bronchitis,"Patient reports persistent cough with purulent sputum, substernal burning discomfort on coughing, coarse bilateral rhonchi on auscultation, and mild dyspnea on exertion.",en,moderate
+Acute Bronchitis,"My chest feels clogged up like a clogged pipe. I am coughing up sticky mucus every twenty minutes and my ribs ache from the strain.",en,moderate
+Acute Bronchitis,"Slight shortness of breath when walking up steps, accompanied by chest soreness and a rattling cough that produces yellow phlegm.",en,moderate
+Acute Bronchitis,"Feeling worn down with body aches, a scratchy throat, and an unremitting deep chest cough that shakes my whole upper body.",en,moderate
+Acute Bronchitis,"Bouts of coughing that leave me breathless and wheezing, accompanied by a raw burning sensation directly behind my chest bone.",en,moderate
+Acute Bronchitis,"The cough started dry three days ago but has now turned loose and productive with thick greenish phlegm and general fatigue.",en,moderate
+Acute Bronchitis,"Chest feels tight and congested with a constant need to clear my throat and cough up stubborn mucous plugs.",en,moderate
+Acute Bronchitis,"Mild fever of 100 degrees with exhausting nocturnal coughing spells and deep thoracic soreness.",en,moderate
+Acute Bronchitis,"Persistent bronchial cough that rattles when exhaling, with sore chest wall muscles and mild nasal congestion lingering from a cold.",en,moderate
+Acute Bronchitis,"I can hear a whistling, crackling sound in my chest when I lay down flat, followed by deep coughing fits that bring up sputum.",en,moderate
+Acute Bronchitis,"Exertional breathlessness combined with an irritated, inflamed bronchial feeling in the upper chest and frequent productive coughing.",en,moderate
+Acute Bronchitis,"Continuous tickle in my windpipe that provokes violent coughing fits, producing thick mucus and leaving my chest aching.",en,moderate
+Acute Bronchitis,"Post-viral cough lasting seven days with yellowish expectoration, moderate chest discomfort, and daily fatigue.",en,moderate
+Acute Bronchitis,"Heaviness in the chest accompanied by productive sputum, low energy, and a burning sensation during deep inhalation.",en,moderate
+Acute Bronchitis,"Substernal burning exacerbated by repeated coughing, accompanied by mild chills, malaise, and thick broncho-pulmonary discharge.",en,moderate
+Acute Bronchitis,"पांच दिन पहले जुकाम से शुरू हुआ था, लेकिन अब यह सीने में गहराई तक बैठ गया है। इतनी तेज घड़घड़ाहट वाली खांसी आती है कि सीने के बीच की हड्डी में बहुत तेज जलन होने लगती है और पीला गाढ़ा बलगम निकलता है।",hi,moderate
+Acute Bronchitis,"खांसते-खांसते पसलियां दुखने लगी हैं। सांस लेते समय सीने में घरघराहट की आवाज आती है और रात को खांसी के दौरे के कारण सोना नामुमकिन हो गया है।",hi,moderate
+Acute Bronchitis,"सीने में भारी जकड़न है, ऐसा लगता है जैसे अंदर बलगम जम गया है। हल्का बुखार, बदन दर्द और खांसने पर छाती में आग जैसी जलन होती है।",hi,moderate
+Acute Bronchitis,"एक हफ्ते से लगातार बलगम वाली गहरी खांसी आ रही है। थोड़ी सी ठंडी हवा लगते ही खांसते-खांसते दम फूलने लगता है।",hi,moderate
+Acute Bronchitis,"सीने के बीचों-बीच तेज जलन और भारीपन। हर पंद्रह-बीस मिनट में पीला बलगम बाहर आता है और बहुत ज्यादा कमजोरी महसूस हो रही है।",hi,moderate
+Acute Bronchitis,"शुरू में सिर्फ गले में खराश थी, पर अब छाती में सीटी जैसी आवाज और खांसते समय सीने में तेज खिंचाव होता है।",hi,moderate
+Acute Bronchitis,"सीढ़ियां चढ़ने पर सांस फूल रही है और सीने में भारी जमाव महसूस हो रहा है, जिसके साथ लगातार गाढ़ा कफ निकल रहा है।",hi,moderate
+Acute Bronchitis,"रात में लेटते ही सीने में खरखराहट बढ़ जाती है और लगातार खांसी के झटके आते हैं जिससे उल्टी जैसा मन हो जाता है।",hi,moderate
+Acute Bronchitis,"गले और सीने की नली में तेज जलन, हल्का बुखार और खांसते-खांसते पूरा शरीर पस्त हो जाना।",hi,moderate
+Acute Bronchitis,"फेफड़ों में कफ का भारी जमाव, खांसने पर सीने में दर्द और थका देने वाली लगातार खांसी।",hi,moderate
+Acute Bronchitis,"5 din pehle cold hua tha par ab chest me deep phlegm jam gaya hai, khansi aane par sternum ke peeche severe burning hoti hai.",hinglish,moderate
+Acute Bronchitis,"Khansi karte karte chest ribs dukhne lagi hai, deep breath lene par chest me wheezing whistle sound aati hai aur yellow balgam nikalta hai.",hinglish,moderate
+Acute Bronchitis,"Chest bilkul tight aur congested feel ho raha hai, night me coughing spells aate hai jisse neend poori kharab ho jati hai.",hinglish,moderate
+Acute Bronchitis,"1 week se persistent deep bronchial cough hai, halka fever aur body ache ke sath thick mucous nikal raha hai.",hinglish,moderate
+Acute Bronchitis,"Stairs climb karne par breathlessness hoti hai aur chest ke center me aag jaisi jalan lagti hai khansi aane par.",hinglish,moderate
+Acute Bronchitis,"Pehle dry cough thi par ab loose deep productive cough ho gayi hai, har 20 minute me sticky phlegm clear karna padta hai.",hinglish,moderate
+Acute Bronchitis,"Chest me rattling vibration feel hoti hai exhale karte time aur continuous khansi se throat aur chest muscles exhaust ho gaye hai.",hinglish,moderate
+Acute Bronchitis,"Cold air inhale karne par immediate violent cough start ho jata hai jo 2-3 minute tak non-stop rehta hai.",hinglish,moderate
+Acute Bronchitis,"Substernal burning pain aur yellowish expectoration jo pichle 6 din se gradually badhta ja raha hai.",hinglish,moderate
+Acute Bronchitis,"Heavy chest congestion ke sath low energy aur dry tickle in windpipe jo deep productive cough ban chuka hai.",hinglish,moderate
+COPD,"Doctor, I have smoked for twenty-five years, and over the past few months, my morning cough has become overwhelming. I cough up pools of gray mucus every day and I can barely walk to my mailbox without having to stop and gasp for air.",en,high
+COPD,"Severe chronic breathlessness that has progressively worsened. Even taking a shower or tying my shoes leaves me panting for breath, with an audible wheeze on every exhalation.",en,high
+COPD,"Patient with 35 pack-year smoking history presents with severe exertional dyspnea, barrel chest deformity, prolonged expiratory phase, and chronic morning phlegm.",en,high
+COPD,"My chest feels permanently constricted like a tight corset. I feel this constant, terrifying air hunger where I can get air in, but it feels impossible to blow it all back out.",en,high
+COPD,"Frequent flare-ups of chest infections where my phlegm turns dark green, my wheezing becomes deafening, and my lips start taking on a faint bluish tinge when walking.",en,high
+COPD,"I wake up every single morning with a heavy, rattling cough that takes an hour to clear before I can breathe halfway normally.",en,high
+COPD,"Extreme exercise intolerance with chronic productive cough, pursed-lip breathing, and pronounced fatigue even after minimal exertion.",en,high
+COPD,"Inability to climb a single flight of stairs without stopping three times to catch my breath, accompanied by constant tightness and whistling in my lungs.",en,high
+COPD,"My oxygen levels drop into the high eighties when I walk around the house, and I feel like my lungs are completely stiff and cannot expand.",en,high
+COPD,"Persistent daily cough with clear to cloudy sputum for over two consecutive years, with progressive difficulty catching my breath on minor walks.",en,high
+COPD,"Feeling constantly drained of energy because just the physical effort of breathing is exhausting my chest and neck muscles.",en,high
+COPD,"Audible wheezing that my spouse can hear across the room, accompanied by chronic breathlessness and a heavy barrel-shaped chest.",en,high
+COPD,"Sudden worsening of long-standing breathlessness with thick discolored phlegm and anxiety from not being able to take a satisfying breath.",en,high
+COPD,"Chronic bronchitis and emphysema symptoms: persistent morning mucus, wheezing exhalations, and extreme shortness of breath when carrying groceries.",en,high
+COPD,"Bluish fingernails and lips when walking outside in cold air, along with a constant rattling cough that produces gray sputum.",en,high
+COPD,"Need to sleep propped up on three pillows because lying flat causes immediate choking breathlessness and chest tightness.",en,high
+COPD,"Exertional air hunger that limits my daily independence, accompanied by a loose chronic smoker's cough and tight ribcage.",en,high
+COPD,"Severe airflow limitation with loud expiratory wheeze, chronic fatigue, and frequent chest tightness requiring multiple inhaler puffs.",en,high
+COPD,"Progressive dyspnea over months, waking up with choked airways and spending every morning clearing stubborn thick mucous from my bronchial tubes.",en,high
+COPD,"Chronic shortness of breath that has made walking even fifty meters an ordeal, with prominent barrel chest and accessory muscle use.",en,high
+COPD,"बीस साल से बीड़ी-सिगरेट पीने की आदत रही है, और अब पिछले कई महीनों से हालत यह है कि रोज सुबह उठते ही भयानक खांसी और गाढ़ा मटमैला बलगम निकलता है। थोड़ा सा भी चलने पर सांस फूलकर दम घुटने लगता है।",hi,high
+COPD,"नहाने जाने या कपड़े बदलने जैसी मामूली बातों में भी सांस इतनी तेज फूलती है कि रुककर हांफना पड़ता है। सांस छोड़ते समय सीने में स्पष्ट सीटी जैसी आवाज आती है।",hi,high
+COPD,"सीने में लगातार हवा की भूख (air hunger) महसूस होती है, ऐसा लगता है कि सांस अंदर तो जा रही है पर फेफड़ों से पूरी बाहर नहीं निकल पा रही है।",hi,high
+COPD,"थोड़ा सा तेज चलने पर होंठ और नाखून हल्के नीले पड़ने लगते हैं। सीना हमेशा भारी और कसा हुआ रहता है।",hi,high
+COPD,"रोज सुबह का पहला एक घंटा सिर्फ खांसने और फेफड़ों से बलगम निकालने में बीत जाता है, तब जाकर कहीं थोड़ी सांस आती है।",hi,high
+COPD,"एक मंजिल सीढ़ी चढ़ना भी असंभव हो गया है, दो कदम पर ही फेफड़े फूल जाते हैं और सीने में तेज घरघराहट होती है।",hi,high
+COPD,"सीधा लेटकर सोने में दम घुटने लगता है, इसलिए दो-तीन तकिए लगाकर सिर ऊंचा रखकर ही सोना पड़ता है।",hi,high
+COPD,"सालों से लगातार खांसी और सांस की तकलीफ जो हर महीने बढ़ती ही जा रही है। सांस लेने में गर्दन और पसलियों की नसें तक खींचनी पड़ती हैं।",hi,high
+COPD,"घर के अंदर एक कमरे से दूसरे कमरे में जाने पर भी दम घुटने लगता है और पल्स बहुत तेज भागने लगती है।",hi,high
+COPD,"फेफड़ों की पुरानी बीमारी जिसमें खांसते-खांसते चेहरा लाल हो जाता है और हमेशा सांस उखड़ी-उखड़ी सी रहती है।",hi,high
+COPD,"20 saal se smoking ki habit hai, ab subah uthte hi heavy cough aur gray phlegm nikalta hai aur 20 meter chalne par bhi sans phool jati hai.",hinglish,high
+COPD,"Minor daily activities me bhi severe breathlessness hona, exhale karte waqt chest se audible whistle wheezing sound aana.",hinglish,high
+COPD,"Air hunger continuously feel hoti hai, lagta hai lungs se air bahar nahi nikal pa rahi aur chest tight corset jaisa lag raha hai.",hinglish,high
+COPD,"Thoda sa walk karne par lips aur nails par bluish tint aane lagti hai aur heavy panting karni padti hai.",hinglish,high
+COPD,"Roz subah 1 ghanta sirf heavy coughing aur sputum clear karne me nikal jata hai tab jaake breathing thodi open hoti hai.",hinglish,high
+COPD,"Flat letne par suffocation feel hota hai, 3 pillows lagakar elevated sona padta hai night me.",hinglish,high
+COPD,"Stairs climb karna impossible ho gaya hai, continuous wheezing aur chronic smoker's cough jo months se worsen ho raha hai.",hinglish,high
+COPD,"Oxygen level walk karte waqt 88-89 drop ho jata hai aur chest expand hi nahi ho pa rahi aisi tightness lagti hai.",hinglish,high
+COPD,"Pursed lip breathing karni padti hai normal rehne ke liye, lungs me severe obstruction feel hota hai daily.",hinglish,high
+COPD,"Chronic progressive dyspnea jo basic self care me bhi exhaustion aur violent wheezing generate kar deta hai.",hinglish,high
+Pulmonary Embolism,"Doctor, out of nowhere twenty minutes ago, I was hit with this sudden, suffocating breathlessness. Every time I try to take a breath, there is a sharp, agonizing stabbing pain on the right side of my chest like a spear going through my lung.",en,high
+Pulmonary Embolism,"I coughed into a tissue and saw bright pink blood and frothy clots. My heart is pounding at 130 beats a minute, my head is spinning with dizziness, and I feel like I'm about to pass out.",en,high
+Pulmonary Embolism,"Patient with history of prolonged flight travel 2 days ago presents with acute onset dyspnea, pleuritic chest pain, hemoptysis, tachycardia, and tachypnea.",en,high
+Pulmonary Embolism,"Sudden knife-like chest pain that spikes fiercely on deep inhalation, accompanied by profuse cold sweats, pale clammy skin, and severe terror/dread.",en,high
+Pulmonary Embolism,"My left calf has been swollen, hot, and sore for three days after my surgery, and just now I suddenly developed acute breathlessness and sharp chest pain.",en,high
+Pulmonary Embolism,"I was sitting at my desk when suddenly I couldn't catch my breath at all. My chest hurts sharply when coughing, and I feel intensely lightheaded and faint.",en,high
+Pulmonary Embolism,"Agonizing pleuritic chest pain with rapid shallow panting, cold clammy extremities, and blood-streaked sputum appearing abruptly.",en,high
+Pulmonary Embolism,"Sudden collapse episode preceded by acute air hunger, sharp chest wall pain upon breathing, and racing pulse.",en,high
+Pulmonary Embolism,"Felt a sudden tearing sharp stitch in my lung while walking up the driveway. Breathing feels like glass in my chest and my pulse is racing out of control.",en,high
+Pulmonary Embolism,"Acute onset hypoxia with oxygen saturation dropping to 84% on room air, accompanied by unilateral sharp pleuritic pain and cold diaphoresis.",en,high
+Pulmonary Embolism,"Unexplained sudden breathlessness combined with coughing up spots of blood. My chest is stabbing sharply every time my ribcage moves.",en,high
+Pulmonary Embolism,"Intense sharp pain in my mid-back and right chest that worsens with every small inhalation, along with extreme anxiety and lightheadedness.",en,high
+Pulmonary Embolism,"My leg was cramped and swollen after a long bus ride, and today I was struck by sudden acute suffocating shortness of breath and stabbing chest pain.",en,high
+Pulmonary Embolism,"Sudden pleurisy-type pain that feels like a dagger through my right lung, accompanied by cyanotic lips and rapid shallow gasping.",en,high
+Pulmonary Embolism,"Violent sharp chest pangs on breathing accompanied by immediate coughing up of dark red blood and severe dizziness.",en,high
+Pulmonary Embolism,"Acute chest pain that prevents me from taking more than an inch of air without excruciating stabbing agony, with rapid heart rate.",en,high
+Pulmonary Embolism,"Sudden unexplained breathlessness where I feel like I am drowning on dry land, with sharp chest stabbing on inspiration.",en,high
+Pulmonary Embolism,"Profuse cold sweating, racing heart, coughing up blood-tinged mucus, and sudden sharp agony in the chest after weeks of bed rest.",en,high
+Pulmonary Embolism,"Immediate onset of sharp focal chest pain exacerbated by coughing, accompanied by tachypnea, dizzy spells, and pale bluish skin.",en,high
+Pulmonary Embolism,"Severe sudden hypoxia and stabbing pleuritic pain following orthopedic knee surgery, with swelling in the calf.",en,high
+Pulmonary Embolism,"अचानक बैठे-बैठे बीस मिनट पहले सांस बिल्कुल उखड़ गई और सीने के दाहिने हिस्से में ऐसा लगा जैसे किसी ने छुरा घोंप दिया हो। गहरी सांस खींचने पर असहनीय तेज चुभन होती है।",hi,high
+Pulmonary Embolism,"खांसी के साथ मुंह से चमकीला लाल खून और झागदार थूक निकला है। दिल 130 की रफ्तार से धड़क रहा है और सिर में चक्कर आकर बेहोशी छा रही है।",hi,high
+Pulmonary Embolism,"दो दिन पहले लंबी बस यात्रा के बाद पैर की पिंडली सूज गई थी, और आज अचानक सीने में भयानक चुभन वाला दर्द और सांस रुकने जैसी हालत हो गई।",hi,high
+Pulmonary Embolism,"गहरी सांस लेते ही सीने में बर्दाश्त से बाहर तेज दर्द होता है। ठंडा पसीना छूट रहा है, हाथ-पैर ठंडे पड़ गए हैं और बहुत तेज घबराहट हो रही है।",hi,high
+Pulmonary Embolism,"अचानक बिना किसी चेतावनी के दम फूलना, सीने में तेज टीस और थूक में खून के धब्बे आना। सीधा बैठना भी मुश्किल हो रहा है।",hi,high
+Pulmonary Embolism,"सांस बिल्कुल नहीं आ रही, सीने में कांटे की तरह चुभन हो रही है और होंठ हल्के नीले पड़ते जा रहे हैं।",hi,high
+Pulmonary Embolism,"सीने में अचानक तेज चीरने वाला दर्द जो सांस लेने या खांसने पर बहुत बढ़ जाता है, दिल की धड़कन बेकाबू होकर भाग रही है।",hi,high
+Pulmonary Embolism,"ऑपरेशन के बाद बिस्तर पर था, आज अचानक उठते ही सांस बंद होने लगी और सीने में तेज दर्द के साथ खून की उल्टी/खांसी हुई।",hi,high
+Pulmonary Embolism,"अचानक सीने में ऐसा दर्द उठा कि एक घूंट हवा भी अंदर नहीं खींची जा रही, चक्कर आकर जमीन पर गिर पड़ा।",hi,high
+Pulmonary Embolism,"अत्यधिक तीव्र श्वसन संकट, सीने में तेज शूल और अचानक ठंडा पसीना छूटना।",hi,high
+Pulmonary Embolism,"Achanak 20 minute pehle severe breathlessness start hui aur chest me sharp knife jaisa stabbing pain deep breath lene par.",hinglish,high
+Pulmonary Embolism,"Khansi me bright red blood aur pink foam aaya hai, heart rate 130 cross kar raha hai aur severe chakkar aa rahe hai.",hinglish,high
+Pulmonary Embolism,"Long flight travel ke baad calf swollen thi, aaj achanak chest me excruciating pleuritic pain aur hypoxia develop ho gaya.",hinglish,high
+Pulmonary Embolism,"Deep breath lene par chest me unbearable sharp chubhan, cold sweats aa rahe hai aur lips bluish turn ho rahe hai.",hinglish,high
+Pulmonary Embolism,"Bina kisi warning ke sudden air hunger shuru hui, chest me sharp stabbing pain aur fainting sensation feel ho raha hai.",hinglish,high
+Pulmonary Embolism,"Khansi aane par chest me deep sharp pain shoot hota hai aur sputum me blood spots dikh rahe hai.",hinglish,high
+Pulmonary Embolism,"Sitting position me achanak suffocating feeling hui, heart bohot fast pound kar raha hai aur chest me continuous agony hai.",hinglish,high
+Pulmonary Embolism,"Bed rest ke baad achanak uthne par severe dyspnea aur stabbing chest agony jo inspiration par spike karti hai.",hinglish,high
+Pulmonary Embolism,"Lungs me dagger stabbing jaisa pain feel hona deep inhale karte hi, sath me extreme lightheadedness aur cold skin.",hinglish,high
+Pulmonary Embolism,"Acute onset pleuritic chest pain with hemoptysis and racing tachycardia jo rapidly escalate ho raha hai.",hinglish,high
+Acute Sinusitis,"Doctor, for the past four days, I have had this throbbing, heavy pressure right behind my forehead, cheekbones, and between my eyes. Whenever I bend forward to pick something off the floor, my head feels like it's going to burst with pressure.",en,low
+Acute Sinusitis,"Thick, sticky yellow-green mucus draining from my nose and dripping down the back of my throat, causing a bad taste and a constant tickling cough.",en,low
+Acute Sinusitis,"Both sides of my nose are completely blocked up, I can't smell or taste anything, and my upper teeth and jaw ache with a dull, throbbing pain.",en,low
+Acute Sinusitis,"Severe facial tenderness over the maxillary sinuses. Tapping gently on my cheekbones causes sharp discomfort, accompanied by a low-grade fever of 100 degrees.",en,low
+Acute Sinusitis,"This cold seemed to be getting better after a week, but suddenly rebounded three days ago with intense facial pain, blocked sinuses, and fatigue.",en,low
+Acute Sinusitis,"Pressure behind my eyes that feels like heavy weights pressing on my face, accompanied by yellow nasal discharge and puffy swollen eyelids.",en,low
+Acute Sinusitis,"Throbbing frontal headache centered above the eyebrows that worsens in the morning and throbs intensely when shaking my head.",en,low
+Acute Sinusitis,"Nose is completely congested and plugged up. Blowing my nose produces thick greenish phlegm with occasional specks of blood from straining.",en,low
+Acute Sinusitis,"Aching pain in my cheekbones and temples that radiates into my ears and upper molar teeth, making chewing uncomfortable.",en,low
+Acute Sinusitis,"Constant post-nasal drip that has left my throat raw and irritated, with foul-smelling breath and severe nasal blockage.",en,low
+Acute Sinusitis,"Facial fullness and tenderness across the bridge of my nose and forehead that makes wearing my spectacles painful.",en,low
+Acute Sinusitis,"Heavy throbbing congestion in the facial sinuses with fatigue, low fever, and inability to breathe through either nostril.",en,low
+Acute Sinusitis,"My head feels like a bowling ball filled with lead. Bending down to tie my laces produces excruciating throbbing in my cheeks and forehead.",en,low
+Acute Sinusitis,"Acute purulent rhinosinusitis symptoms: cloudy green nasal drainage, facial pressure lasting 6 days, and periorbital ache.",en,low
+Acute Sinusitis,"Pressure and ache in the sinuses that feels slightly better after a steaming shower but returns with full throbbing force an hour later.",en,low
+Acute Sinusitis,"Tenderness when touching the sides of my nose or forehead, accompanied by thick discolored mucus and ear fullness.",en,low
+Acute Sinusitis,"Persistent headache centered between the eyes with blocked nasal passages and muffled hearing from sinus congestion.",en,low
+Acute Sinusitis,"Greenish mucus constantly filling the back of my throat, triggering coughing fits especially when lying down to sleep.",en,low
+Acute Sinusitis,"Facial pain that keeps me awake at night, centered behind the cheekbones and accompanied by anosmia and mild fever.",en,low
+Acute Sinusitis,"Severe nasal congestion with bilateral maxillary tenderness, post-nasal discharge, and throbbing pain above the dental ridge.",en,low
+Acute Sinusitis,"चार दिनों से माथे, दोनों गालों की हड्डियों और आंखों के पीछे बहुत भारी दबाव और सिरदर्द बना हुआ है। जब भी मैं जमीन से कुछ उठाने के लिए आगे झुकता हूं, तो ऐसा लगता है जैसे सिर में खून का दबाव फट पड़ेगा।",hi,low
+Acute Sinusitis,"नाक से बहुत गाढ़ा, बदबूदार पीला-हरा बलगम निकल रहा है और गले के पीछे कफ टपकने से लगातार खांसी और गले में खराश हो रही है।",hi,low
+Acute Sinusitis,"नाक दोनों तरफ से पूरी तरह बंद है, सूंघने या खाने का कोई स्वाद नहीं आ रहा है, और ऊपर के दांतों और जबड़े में भारी टीस उठ रही है।",hi,low
+Acute Sinusitis,"गालों की हड्डियों पर हल्का सा छूने पर भी बहुत तेज दर्द होता है। हल्का बुखार है और आंखें भारी और सूजी हुई सी लग रही हैं।",hi,low
+Acute Sinusitis,"जुकाम ठीक होने लगा था लेकिन तीन दिन पहले अचानक फिर से भड़क गया और अब चेहरे और माथे पर असहनीय भारीपन और दर्द है।",hi,low
+Acute Sinusitis,"माथे में दोनों भौंहों के ऊपर बहुत भारी धक-धक करने वाला सिरदर्द जो सुबह उठते ही सबसे तेज होता है।",hi,low
+Acute Sinusitis,"नाक इतनी बंद है कि मुंह से सांस लेनी पड़ रही है। नाक साफ करने पर बहुत गाढ़ा हरा बलगम निकलता है।",hi,low
+Acute Sinusitis,"गालों से लेकर कानों तक खिंचाव और दर्द, चबाने पर ऊपरी जबड़े में दर्द होना और सिर में भारीपन रहना।",hi,low
+Acute Sinusitis,"गले में लगातार पीछे से बलगम गिरने के कारण खांसी के दौरे पड़ते हैं और मुंह से बदबू आने लगी है।",hi,low
+Acute Sinusitis,"चेहरे के दोनों तरफ भारी दबाव, चश्मा पहनने पर नाक की हड्डी दुखना और लगातार सिर में भारी बेचैनी।",hi,low
+Acute Sinusitis,"Forehead, cheeks aur eyes ke peeche heavy throbbing pressure hai, aage jhukne par sir phatne jaisa dard hota hai.",hinglish,low
+Acute Sinusitis,"Nose se thick yellowish-green sticky mucus drain ho raha hai aur pichhe gale me girne se continuous khansi ho rahi hai.",hinglish,low
+Acute Sinusitis,"Dono nostrils completely block ho gaye hai, smell aur taste chala gaya hai aur upper jaw ke teeth me aching ho rahi hai.",hinglish,low
+Acute Sinusitis,"Cheekbones ko halka sa press karne par severe tenderness feel hoti hai, 100 degree fever aur eyelids puffy ho gayi hai.",hinglish,low
+Acute Sinusitis,"Cold theek ho raha tha par 3 din pehle suddenly rebound hua aur ab facial pain aur thick green discharge bohot zyada hai.",hinglish,low
+Acute Sinusitis,"Eyebrows ke upar severe frontal headache jo subah uthne par aur head shake karne par throbbing pain deta hai.",hinglish,low
+Acute Sinusitis,"Nose clear karne par thick greenish mucous nikalta hai, ears me bhi fullness lagti hai aur head heavy lagta hai.",hinglish,low
+Acute Sinusitis,"Cheeks me heavy dragging pressure jo ears aur temples tak radiate hota hai, chewing karne me discomfort lagta hai.",hinglish,low
+Acute Sinusitis,"Post-nasal drip ki wajah se throat raw ho gaya hai aur night me letne par choking cough aati hai.",hinglish,low
+Acute Sinusitis,"Spectacles pehanne par nose bridge me severe tenderness aur face me heavy sinus congestion 5 din se non-stop hai.",hinglish,low
+Laryngitis,"Doctor, I completely lost my voice yesterday morning. When I try to speak, only a harsh, raspy whisper comes out, and my vocal cords feel painfully strained and raw.",en,low
+Laryngitis,"Severe hoarseness where my voice keeps cracking and fading completely into silence mid-sentence, accompanied by a dry, scratchy tickle in my throat.",en,low
+Laryngitis,"I cheered loudly at a football match two days ago, and now I have total aphonia. My throat feels dry, irritated, and swallowing saliva causes a raw burning ache.",en,low
+Laryngitis,"Constant annoying urge to clear my throat, which only triggers dry hacking coughing fits and makes the hoarseness even worse.",en,low
+Laryngitis,"Laryngeal irritation with painful phonation, raspy breathy voice, mild cervical lymph node tenderness, and dry pharynx.",en,low
+Laryngitis,"My throat feels swollen and scratchy on the inside right where the Adam's apple is, and trying to talk feels like grinding sandpaper.",en,low
+Laryngitis,"Woke up after a mild cold with my voice sounding like a deep croak, accompanied by a dry irritating cough and vocal exhaustion.",en,low
+Laryngitis,"Complete vocal fatigue where even attempting to speak five words leaves my throat aching and my neck muscles strained.",en,low
+Laryngitis,"Dry scratchiness in the voice box area that worsens when breathing dry air or air conditioning, with inability to project my voice.",en,low
+Laryngitis,"My voice has dropped an octave into a low raspy rasp and disappears entirely if I try to raise the volume past a murmur.",en,low
+Laryngitis,"Constant burning dryness in the upper airway prompting a dry non-productive cough, with loss of voice for 3 days.",en,low
+Laryngitis,"Throat feels tight and restricted around the vocal cords, making continuous talking exhausting and causing neck soreness.",en,low
+Laryngitis,"Hoarseness that started 48 hours ago following a respiratory virus, accompanied by mild throat soreness and loss of normal vocal pitch.",en,low
+Laryngitis,"Every time I try to talk, voice breaks and cracks into silence. Drinking warm honey tea gives temporary moisture but voice remains gone.",en,low
+Laryngitis,"Irritated vocal cords causing persistent raspy whisper, dry tickle in the larynx, and mild discomfort during swallowing.",en,low
+Laryngitis,"Voice is completely gone except for a painful breathy rasp, with constant sensation of a foreign tickle lodged right in the vocal cords.",en,low
+Laryngitis,"Acute loss of vocal quality with throat rawness, mild fever, and dry cough following a prolonged public speaking presentation.",en,low
+Laryngitis,"Throat feels inflamed and raspy at the vocal level, with neck soreness from struggling to produce audible words.",en,low
+Laryngitis,"Rough croaky voice that exhausts my lungs to produce, accompanied by dry pharyngeal tickling and throat tenderness.",en,low
+Laryngitis,"Severe hoarseness preventing phone calls or conversation, with dry hacking cough and scratchy tenderness around the larynx.",en,low
+Laryngitis,"कल सुबह से मेरी आवाज पूरी तरह बैठ गई है। बोलने की कोशिश करने पर सिर्फ एक फटी हुई फुसफुसाहट निकलती है और गले में बहुत तेज खिंचाव और दर्द महसूस होता है।",hi,low
+Laryngitis,"आवाज इतनी भारी और फटी हुई हो गई है कि एक वाक्य भी पूरा नहीं बोला जा रहा। गले के अंदर लगातार सूखापन और खुजली जैसा अहसास है।",hi,low
+Laryngitis,"दो दिन पहले बहुत देर तक तेज आवाज में बोलने के बाद गला बैठ गया। थूक निगलने में भी ऐसा लगता है जैसे अंदर रेगमाल (sandpaper) रगड़ रहा हो।",hi,low
+Laryngitis,"गले को बार-बार साफ करने का मन करता है, लेकिन खांसने से गला और ज्यादा छिल जाता है और आवाज बिल्कुल बंद हो जाती है।",hi,low
+Laryngitis,"गले के कंठ (Adam's apple) वाले हिस्से में हल्की सूजन और जलन, जिससे फुसफुसाने के अलावा सामान्य आवाज में बोलना असंभव हो गया है।",hi,low
+Laryngitis,"जुकाम के बाद सुबह उठने पर आवाज मेंढक जैसी भारी निकली, गले में सूखी खांसी और बोलने पर गर्दन की नसों में खिंचाव।",hi,low
+Laryngitis,"चार शब्द बोलने पर भी गला दुखने लगता है और आवाज टूटकर गायब हो जाती है।",hi,low
+Laryngitis,"कंठ में लगातार सूखापन, चुभन और हल्की सूखी खांसी जो पिछले 3 दिनों से बनी हुई है।",hi,low
+Laryngitis,"गर्म पानी और शहद लेने पर भी आवाज नहीं खुल रही, सिर्फ हल्की हवा जैसी फुसफुसाहट ही निकल पा रही है।",hi,low
+Laryngitis,"गले की आवाज पूरी तरह चली जाना, गले में खराश और बोलने में भारी तकलीफ।",hi,low
+Laryngitis,"Kal subah se voice completely chali gayi hai, bolne par sirf raspy whisper aati hai aur gale me severe strain hota hai.",hinglish,low
+Laryngitis,"Voice bohot hoarse ho gayi hai, sentence bolte bolte aawaz beech me hi crack hoke gayab ho jati hai aur throat me dry tickle hai.",hinglish,low
+Laryngitis,"Loud bolne ya singing ke baad total voice loss ho gaya hai, saliva swallow karne par sandpaper jaisi roughness lagti hai.",hinglish,low
+Laryngitis,"Bar-bar throat clear karne ka mann karta hai par dry coughing se gala aur chhil jata hai.",hinglish,low
+Laryngitis,"Adam's apple ke paas throat tight aur sore lag raha hai, normal aawaz nikalna impossible hai sirf whisper nikal rahi hai.",hinglish,low
+Laryngitis,"Cold ke baad achanak aawaz deep croak jaisi ho gayi hai aur thoda sa bolne par bhi vocal fatigue ho jati hai.",hinglish,low
+Laryngitis,"5 words bolne me bhi throat dukhne lagta hai, neck muscles strain ho rahe hai bolne ki koshish me.",hinglish,low
+Laryngitis,"Warm water lene ke baad bhi voice open nahi ho rahi, vocal cords me dry continuous irritation bana hua hai 3 din se.",hinglish,low
+Laryngitis,"Phone par baat karna impossible ho gaya hai because voice cracks into complete silence, sath me mild dry cough hai.",hinglish,low
+Laryngitis,"Severe hoarseness aur laryngeal irritation jo pichle 48 ghante se bilkul improve nahi ho rahi.",hinglish,low

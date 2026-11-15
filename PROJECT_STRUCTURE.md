@@ -30,6 +30,10 @@ MediAssist/
 │   ├── figures/                # Generated graphics and plots
 │   └── metrics/                # Model evaluation metrics
 ├── src/                        # Source code for use in this project
+├── web/                        # WhatsApp-style Next.js 16 Web UI (Multi-Specialist Channels)
+│   ├── src/app/                # App Router pages and API routes (/api/chat)
+│   ├── src/components/         # Sidebar, ChatStage, MessageBubble, SpecialistCards
+│   └── src/types/              # Normalized SpecialistChannel data models
 │   ├── __init__.py             # Makes src a Python module
 │   ├── api/                    # FastAPI backend for model serving
 │   │   └── main.py             # API entry point
@@ -37,8 +41,6 @@ MediAssist/
 │   ├── evaluation/             # Scripts to evaluate model performance
 │   ├── explainability/         # Model explainability (SHAP, Lime)
 │   ├── features/               # Scripts to turn raw data into features for modeling
-│   ├── frontend/               # Streamlit user interface
-│   │   └── app.py              # Streamlit application
 │   ├── models/                 # Scripts to train models and then use trained models to make predictions
 │   │   ├── classical_ml/       # Classical ML models (Logistic Regression, etc.)
 │   │   ├── ensemble/          # Hybrid/Ensemble model logic

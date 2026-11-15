@@ -1,8 +1,101 @@
 {
+  "Acne": [
+    "skin"
+  ],
+  "Allergy": [
+    "respiratory",
+    "skin",
+    "eye"
+  ],
+  "Amoebiasis": [
+    "gastrointestinal",
+    "systemic",
+    "fever"
+  ],
+  "Arthritis": [
+    "musculoskeletal",
+    "systemic"
+  ],
+  "Asthma": [
+    "respiratory",
+    "cardiovascular"
+  ],
+  "Cervical Spondylosis": [
+    "musculoskeletal",
+    "neurological"
+  ],
+  "Chicken Pox": [
+    "skin",
+    "fever",
+    "systemic"
+  ],
+  "Common Cold": [
+    "respiratory",
+    "fever"
+  ],
   "Dengue": [
     "fever",
     "systemic",
     "musculoskeletal",
+    "skin"
+  ],
+  "Diabetes": [
+    "metabolic",
+    "urinary",
+    "systemic"
+  ],
+  "Drug Reaction": [
+    "skin",
+    "systemic",
+    "fever"
+  ],
+  "Fungal Infection": [
+    "skin"
+  ],
+  "GERD (Acid Reflux)": [
+    "gastrointestinal",
+    "cardiovascular"
+  ],
+  "Gastroenteritis": [
+    "gastrointestinal",
+    "systemic",
+    "fever"
+  ],
+  "Heart Attack": [
+    "cardiovascular",
+    "respiratory",
+    "systemic"
+  ],
+  "Hemorrhoids": [
+    "gastrointestinal"
+  ],
+  "Hypertension": [
+    "cardiovascular",
+    "neurological",
+    "systemic"
+  ],
+  "Hypothyroidism": [
+    "metabolic",
+    "systemic",
+    "skin"
+  ],
+  "Impetigo": [
+    "skin"
+  ],
+  "Influenza (Flu)": [
+    "respiratory",
+    "fever",
+    "systemic",
+    "musculoskeletal"
+  ],
+  "Iron Deficiency Anemia": [
+    "systemic",
+    "cardiovascular",
+    "neurological"
+  ],
+  "Jaundice": [
+    "gastrointestinal",
+    "systemic",
     "skin"
   ],
   "Malaria": [
@@ -11,20 +104,17 @@
     "musculoskeletal",
     "gastrointestinal"
   ],
-  "Typhoid": [
-    "fever",
-    "gastrointestinal",
+  "Migraine": [
+    "neurological",
+    "eye"
+  ],
+  "PCOS": [
+    "metabolic",
+    "skin",
     "systemic"
   ],
-  "Influenza (Flu)": [
-    "respiratory",
-    "fever",
-    "systemic",
-    "musculoskeletal"
-  ],
-  "Common Cold": [
-    "respiratory",
-    "fever"
+  "Peptic Ulcer Disease": [
+    "gastrointestinal"
   ],
   "Pneumonia": [
     "respiratory",
@@ -32,39 +122,32 @@
     "cardiovascular",
     "systemic"
   ],
+  "Psoriasis": [
+    "skin",
+    "musculoskeletal"
+  ],
+  "Scabies": [
+    "skin"
+  ],
+  "Snake Bite": [
+    "systemic",
+    "neurological",
+    "cardiovascular",
+    "skin",
+    "musculoskeletal"
+  ],
+  "Stroke": [
+    "neurological",
+    "cardiovascular"
+  ],
   "Tuberculosis": [
     "respiratory",
     "fever",
     "systemic"
   ],
-  "Asthma": [
-    "respiratory",
-    "cardiovascular"
-  ],
-  "Gastroenteritis": [
+  "Typhoid": [
+    "fever",
     "gastrointestinal",
-    "systemic",
-    "fever"
-  ],
-  "GERD (Acid Reflux)": [
-    "gastrointestinal",
-    "cardiovascular"
-  ],
-  "Peptic Ulcer Disease": [
-    "gastrointestinal"
-  ],
-  "Migraine": [
-    "neurological",
-    "eye"
-  ],
-  "Hypertension": [
-    "cardiovascular",
-    "neurological",
-    "systemic"
-  ],
-  "Diabetes": [
-    "metabolic",
-    "urinary",
     "systemic"
   ],
   "Urinary Tract Infection (UTI)": [
@@ -72,52 +155,139 @@
     "fever",
     "systemic"
   ],
-  "Chicken Pox": [
-    "skin",
-    "fever",
-    "systemic"
-  ],
-  "Acne": [
-    "skin"
-  ],
-  "Psoriasis": [
-    "skin",
-    "musculoskeletal"
-  ],
-  "Impetigo": [
-    "skin"
-  ],
-  "Fungal Infection": [
-    "skin"
-  ],
-  "Arthritis": [
-    "musculoskeletal",
-    "systemic"
-  ],
-  "Cervical Spondylosis": [
-    "musculoskeletal",
-    "neurological"
-  ],
-  "Jaundice": [
-    "gastrointestinal",
-    "systemic",
-    "skin"
-  ],
-  "Hemorrhoids": [
-    "gastrointestinal"
-  ],
   "Varicose Veins": [
     "cardiovascular",
     "musculoskeletal"
   ],
-  "Allergy": [
-    "respiratory",
-    "skin",
-    "eye"
-  ],
-  "Drug Reaction": [
-    "skin",
+  "Vitamin D Deficiency": [
+    "musculoskeletal",
     "systemic",
+    "neurological"
+  ],
+  "Appendicitis": [
+    "gastrointestinal",
+    "surgical",
     "fever"
+  ],
+  "Acute Pancreatitis": [
+    "gastrointestinal",
+    "surgical",
+    "systemic"
+  ],
+  "Cholecystitis": [
+    "gastrointestinal",
+    "fever",
+    "surgical"
+  ],
+  "Kidney Stone": [
+    "urinary",
+    "surgical",
+    "systemic"
+  ],
+  "Inguinal Hernia": [
+    "surgical",
+    "gastrointestinal"
+  ],
+  "Acute Bronchitis": [
+    "respiratory",
+    "fever"
+  ],
+  "COPD": [
+    "respiratory",
+    "cardiovascular"
+  ],
+  "Pulmonary Embolism": [
+    "respiratory",
+    "cardiovascular",
+    "emergency"
+  ],
+  "Acute Sinusitis": [
+    "ent",
+    "respiratory",
+    "fever"
+  ],
+  "Laryngitis": [
+    "ent",
+    "respiratory"
+  ],
+  "Tonsillitis": [
+    "ent",
+    "fever",
+    "respiratory"
+  ],
+  "Strep Throat": [
+    "ent",
+    "fever",
+    "respiratory"
+  ],
+  "Acute Otitis Media": [
+    "ent",
+    "fever"
+  ],
+  "Oral Thrush": [
+    "oral",
+    "fungal",
+    "skin"
+  ],
+  "Conjunctivitis": [
+    "eye",
+    "infection"
+  ],
+  "Eczema": [
+    "skin"
+  ],
+  "Contact Dermatitis": [
+    "skin",
+    "allergic"
+  ],
+  "Seborrheic Dermatitis": [
+    "skin"
+  ],
+  "Rosacea": [
+    "skin"
+  ],
+  "Food Allergy": [
+    "allergic",
+    "systemic",
+    "respiratory",
+    "gastrointestinal"
+  ],
+  "Gout": [
+    "musculoskeletal",
+    "metabolic"
+  ],
+  "Sciatica": [
+    "neurological",
+    "musculoskeletal"
+  ],
+  "Osteoarthritis": [
+    "musculoskeletal"
+  ],
+  "Bell Palsy": [
+    "neurological"
+  ],
+  "Carpal Tunnel Syndrome": [
+    "neurological",
+    "musculoskeletal"
+  ],
+  "Gastritis": [
+    "gastrointestinal"
+  ],
+  "Irritable Bowel Syndrome (IBS)": [
+    "gastrointestinal"
+  ],
+  "Pyelonephritis": [
+    "urinary",
+    "fever",
+    "systemic"
+  ],
+  "Pelvic Inflammatory Disease": [
+    "reproductive",
+    "urinary",
+    "fever"
+  ],
+  "Benign Prostatic Hyperplasia (BPH)": [
+    "urinary",
+    "metabolic"
   ]
 }

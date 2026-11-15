@@ -2,7 +2,7 @@ import json
 import logging
 from pathlib import Path
 import re
-from datetime import datetime
+from datetime import datetime, timezone
 
 # Configure logging
 log_dir = Path("logs/safety")
@@ -130,7 +130,7 @@ class EmergencyRuleEngine:
 
     def _log_emergency(self, user_input: str, response: dict):
         log_entry = {
-            "timestamp": datetime.utcnow().isoformat(),
+            "timestamp": datetime.now(timezone.utc).isoformat(),
             "input": user_input,
             "detected_categories": response["categories"],
             "triggered_symptoms": response["triggered_symptoms"],

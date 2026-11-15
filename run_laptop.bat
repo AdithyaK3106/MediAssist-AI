@@ -43,24 +43,20 @@ if %ERRORLEVEL% EQU 0 (
     echo [OK] Docker daemon is running.
     echo.
     echo [3/3] Starting MediAssist via Docker Compose...
-    echo       WhatsApp-style Web UI: http://localhost:8501
     echo       FastAPI Clinical API:  http://localhost:8000
+    echo       WhatsApp-style Web UI: http://localhost:3000
     echo ==================================================================
     docker compose up --build
 ) else (
-    echo [INFO] Docker daemon is not active. Falling back to native virtual environment.
-    if exist ".venv\Scripts\activate.bat" (
-        echo [OK] Found .venv virtual environment.
-        echo.
-        echo [3/3] Starting Streamlit natively on http://localhost:8501...
-        echo ==================================================================
-        call ".venv\Scripts\activate.bat"
-        python -m streamlit run src/frontend/app.py --server.port 8501
-    ) else (
-        echo [ERROR] Neither Docker daemon nor .venv was found.
-        echo Please run 'uv venv' and install requirements, or start Docker Desktop.
-        pause
-    )
+    echo [INFO] Docker daemon is not active. Running native servers.
+    echo.
+    echo [3/3] Starting FastAPI Backend and Next.js WhatsApp Web UI...
+    echo       FastAPI Backend:  http://localhost:8000
+    echo       WhatsApp Web UI:  http://localhost:3000
+    echo ==================================================================
+    start "MediAssist Backend" cmd /k "python -m uvicorn src.api.main:app --host 0.0.0.0 --port 8000"
+    timeout /t 2 /nobreak >nul
+    start "MediAssist Web UI" cmd /k "cd /d "%~dp0web" && npm run dev"
 )
 
 pause

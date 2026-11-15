@@ -9,8 +9,15 @@ try:
 except ImportError:
     TORCH_AVAILABLE = False
 
+try:
+    import onnxruntime as ort
+    ONNX_AVAILABLE = True
+except ImportError:
+    ONNX_AVAILABLE = False
+
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_MODEL_DIR = PROJECT_ROOT / "models" / "transformers" / "pubmedbert"
+ONNX_MODEL_DIR = PROJECT_ROOT / "models" / "transformers" / "pubmedbert_onnx"
 DATA_DIR = PROJECT_ROOT / "data" / "processed" / "bert"
 
 def calculate_entropy(probs):
@@ -51,11 +58,28 @@ class MedicalBERTInferencePipeline:
 
         self.model = None
         self.tokenizer = None
+        self.ort_session = None
         self._load_model()
 
     def _load_model(self):
+        quant_onnx_path = ONNX_MODEL_DIR / "model_quantized.onnx"
+        
+        # 1. Prefer ONNX INT8 Quantized model if available
+        if ONNX_AVAILABLE and quant_onnx_path.exists():
+            try:
+                print(f"[PubMedBERT] Loading INT8 ONNX Runtime model from {quant_onnx_path}...")
+                session_options = ort.SessionOptions()
+                session_options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
+                self.ort_session = ort.InferenceSession(str(quant_onnx_path), session_options, providers=["CPUExecutionProvider"])
+                self.tokenizer = AutoTokenizer.from_pretrained(str(self.model_path))
+                print("[PubMedBERT] INT8 ONNX Runtime engine active (accelerated inference ready).")
+                return
+            except Exception as e:
+                print(f"[PubMedBERT] ONNX loading failed ({e}). Falling back to native PyTorch.")
+
+        # 2. PyTorch Checkpoint Fallback
         if TORCH_AVAILABLE and self.model_path.exists() and (self.model_path / "config.json").exists():
-            print(f"[PubMedBERT] Loading fine-tuned model from {self.model_path} on {self.device}")
+            print(f"[PubMedBERT] Loading fine-tuned PyTorch model from {self.model_path} on {self.device}")
             self.tokenizer = AutoTokenizer.from_pretrained(str(self.model_path))
             self.model = AutoModelForSequenceClassification.from_pretrained(str(self.model_path)).to(self.device)
             self.model.eval()
@@ -76,8 +100,50 @@ class MedicalBERTInferencePipeline:
         """
         results = []
         
-        if self.model is not None and self.tokenizer is not None:
-            # Transformer model inference
+        if self.ort_session is not None and self.tokenizer is not None:
+            # ONNX INT8 Accelerated Inference
+            encoded = self.tokenizer(
+                texts,
+                padding=True,
+                truncation=True,
+                max_length=128,
+                return_tensors="np"
+            )
+            ort_inputs = {
+                "input_ids": encoded["input_ids"],
+                "attention_mask": encoded["attention_mask"]
+            }
+            ort_outputs = self.ort_session.run(None, ort_inputs)
+            logits = ort_outputs[0]
+            # Softmax
+            exp_logits = np.exp(logits - np.max(logits, axis=-1, keepdims=True))
+            probs = exp_logits / np.sum(exp_logits, axis=-1, keepdims=True)
+
+            for i, text in enumerate(texts):
+                prob = probs[i]
+                entropy = calculate_entropy(prob)
+                gap = calculate_top2_gap(prob)
+                max_conf = float(np.max(prob))
+                top_indices = np.argsort(prob)[-top_k:][::-1]
+                top_preds = [
+                    {
+                        "disease": self.label_mapping.get(int(idx), "Unknown"),
+                        "probability": float(prob[idx])
+                    }
+                    for idx in top_indices
+                ]
+                results.append({
+                    "text": text,
+                    "predictions": top_preds,
+                    "uncertainty": {
+                        "entropy": entropy,
+                        "top2_gap": gap,
+                        "max_confidence": max_conf
+                    },
+                    "flag_unreliable": bool(max_conf < 0.30 or entropy > 2.5)
+                })
+        elif self.model is not None and self.tokenizer is not None:
+            # Transformer PyTorch model inference
             with torch.no_grad():
                 inputs = self.tokenizer(
                     texts,

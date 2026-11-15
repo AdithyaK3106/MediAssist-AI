@@ -1,0 +1,201 @@
+disease,symptom_text,language,severity
+Gout,"I woke up at 3 AM with unbearable, throbbing pain in my right big toe. The joint is swollen to twice its size, glowing crimson red, hot to the touch, and even the weight of a light bedsheet touching it causes excruciating agony.",en,moderate
+Gout,"Sudden acute onset of severe monoarticular inflammation in the first metatarsophalangeal joint. The joint is exquisitely tender, erythematous, and severely edematous following a heavy red meat and alcohol dinner.",en,moderate
+Gout,"My big toe feels like it's on fire and trapped in a vice. I cannot bear even a single step on my right foot, and the skin over the joint is shiny, taut, and purplish-red.",en,moderate
+Gout,"Podagra flare with intense throbbing pain, heat, and joint effusion in the left great toe. Walking is impossible and gentle palpation produces severe pain.",en,moderate
+Gout,"Recurring acute gout attack in my ankle and big toe. High uric acid levels on my previous blood test, and now the joint feels scorching hot, tight, and pulsating with agony.",en,moderate
+Gout,"The base of my left big toe became violently painful within hours overnight. It's bright red, swollen like a tomato, and intensely sensitive to touch.",en,moderate
+Gout,"Severe inflammatory arthritis localized to the first MTP joint with noticeable periarticular swelling, erythema, and inability to bear weight.",en,moderate
+Gout,"I had mutton biryani and beer last evening and woke up before dawn with terrible, burning throbbing pain in my right toe joint. Can't put on socks or shoes.",en,moderate
+Gout,"Exquisite tenderness and acute swelling in the right knee and big toe. The joint is radiating intense heat and feels like shattered glass inside.",en,moderate
+Gout,"Acute hyperuricemic gouty arthritis episode with rapid-onset erythema, warmth, and marked joint limitation in the left hallux.",en,moderate
+Gout,"My big toe joint is so painful and tender that even a gentle breeze or blowing on it makes me wince. It's swollen, glossy, and burning hot.",en,moderate
+Gout,"Sudden sharp attack of pain in the ball of my right foot that woke me from deep sleep. The skin is stretched shiny red and the entire joint is throbbing.",en,moderate
+Gout,"Severe nocturnal monoarthritis in the 1st MTP joint with extensive erythema, periarticular warmth, and systemic low-grade fever during acute crystal synovitis.",en,moderate
+Gout,"I can't put any weight on my heel or toe. The big toe joint is red hot, severely inflamed, and pulsating with sharp, intense pain.",en,moderate
+Gout,"Acute swelling and burning agony in my left ankle and great toe. Any movement feels like someone is hammering a nail into the bone.",en,moderate
+Gout,"My husband is in severe pain; his big toe joint swelled up overnight, became dark red, and he screams in pain if anyone walks near the bed.",en,moderate
+Gout,"Inflammatory monoarticular flare-up with extreme tactile allodynia over the right first metatarsophalangeal joint following dehydration and dietary purine excess.",en,moderate
+Gout,"The skin over my right big toe is stretched taut, purplish-red, and scorching hot. The throbbing ache prevents me from resting or sleeping.",en,moderate
+Gout,"Sharp, knife-like pain in the base of the big toe with localized hot swelling and inability to bend the toe without tears.",en,moderate
+Gout,"Classic podagra presentation with rapid crescendo of pain within 12 hours, extreme warmth, swelling, and violaceous erythema over the right hallux joint.",en,moderate
+Gout,"रात को 3 बजे अचानक मेरे पैर के अंगूठे में भयंकर, असहनीय दर्द शुरू हो गया। अंगूठे का जोड़ सूजकर टमाटर की तरह लाल और गर्म हो गया है, चादर छूने पर भी चीख निकल जाती है।",hi,moderate
+Gout,"पैर के बड़े अंगूठे में भयानक जलन और धड़कता हुआ दर्द। मैं पैर जमीन पर बिल्कुल नहीं रख पा रहा हूँ। अंगूठे की त्वचा चमकदार लाल और बहुत गर्म है।",hi,moderate
+Gout,"कल रात मटन और भारी खाना खाने के बाद सुबह पैर के अंगूठे में भयंकर सूजन और दर्द हो गया। यूरिक एसिड बढ़ा हुआ था, लगता है गाउट का दौरा पड़ा है।",hi,moderate
+Gout,"पैर के अंगूठे के जोड़ में तेज छुरा घोंपने जैसा दर्द। हल्की सी हवा लगने या छूने से भी असहनीय पीड़ा होती है। जोड़ पूरी तरह लाल और सूजा हुआ है।",hi,moderate
+Gout,"गाउट का तीव्र हमला: पैर के प्रथम जोड़ में भयंकर सूजन, गर्माहट, अत्यधिक संवेदनशीलता और चलने-फिरने में पूरी तरह असमर्थता।",hi,moderate
+Gout,"दाहिने पैर का अंगूठा सूजकर दोगुना हो गया है और उसमें से भयंकर आग जैसी जलन निकल रही है। जूता या मोजा पहनना तो नामुमकिन है।",hi,moderate
+Gout,"रात में अचानक उठे पैर के जोड़ के दर्द से नींद टूट गई। अंगूठे के जोड़ पर त्वचा खिंची हुई, लाल और बहुत गर्म है।",hi,moderate
+Gout,"यूरिक एसिड के क्रिस्टल जमने की वजह से पैर के अंगूठे और टखने में भयंकर दर्द, सूजन और गर्माहट। करवट बदलने पर भी दर्द होता है।",hi,moderate
+Gout,"अंगूठे की हड्डी में ऐसा लगता है जैसे कांच के टुकड़े रगड़ रहे हों। तेज लालिमा, सूजन और हाथ लगाने पर तेज चीस उठती है।",hi,moderate
+Gout,"पैर के अंगूठे में तीव्र सूजन और लाली। रात के समय दर्द इतना बढ़ गया कि बैठना या लेटना भी भारी हो गया है।",hi,moderate
+Gout,"Raat ko 3 baje achanak right foot ke big toe me unbearable throbbing pain shuru ho gaya. Toe ekdum swollen, red hot hai aur bedsheet touch hone par bhi cheekh nikal jati hai.",ur,moderate
+Gout,"Big toe joint me severe burning aur swelling hai. Foot zameen par rakhna impossible hai, uric acid pehle bhi high aaya tha. Podagra attack lag raha hai.",ur,moderate
+Gout,"Overnight right toe joint bilkul red tomato jaisa swell ho gaya aur bohot heat radiate kar raha hai. Shoes ya socks pehenna unthinkable hai.",ur,moderate
+Gout,"Heavy dinner aur mutton ke baad dawn me extreme sharp pain utha foot ke base me. Skin tight, shiny aur deep red ho chuki hai.",ur,moderate
+Gout,"Acute gout attack in first MTP joint. Throbbing agony, extreme tenderness to touch aur weight-bearing zero ho chuki hai.",ur,moderate
+Gout,"Pao ke anguthe me aag jaisi jalan aur itna dard ki hawa lagne par bhi painful sensation hoti hai. Joint bilkul tight aur inflamed hai.",ur,moderate
+Gout,"Left toe joint severely inflamed with violaceous erythema aur burning pain. Walking bilkul impossible ho gayi hai.",ur,moderate
+Gout,"Uric acid crystals ki wajah se sudden nocturnal monoarthritis attack hua hai right hallux me, joint bahut garam aur red hai.",ur,moderate
+Gout,"Big toe me sharp glass cutting jaisa pain feel ho raha hai, pulsating throbbing ke sath pura joint suja hua hai.",ur,moderate
+Gout,"Ankle aur big toe base par sudden agonizing pain and intense hot swelling after alcohol and high purine food.",ur,moderate
+Sciatica,"I have a sharp, shooting, electric-shock pain that starts deep in my right lower back and buttock, shoots down the back of my thigh and calf, and tingles all the way to my big toe.",en,moderate
+Sciatica,"Persistent burning pain radiating down the posterior aspect of my left leg. Sitting down makes the ache ten times worse, and coughing or sneezing sends an agonizing jolt through my leg.",en,moderate
+Sciatica,"Radicular pain in the L5-S1 dermatomal distribution with burning paresthesias in the lateral calf and numbness along the plantar aspect of the left foot.",en,moderate
+Sciatica,"A searing, electric burning sensation tracks straight down from my right glute to my ankle. Standing up from a sofa triggers an unbearable sharp stabbing jolt.",en,moderate
+Sciatica,"My lower back aches, but the real agony is this intense, shooting cramp-like nerve pain running down the back of my right thigh into my heel.",en,moderate
+Sciatica,"Severe lumbar disc herniation symptoms with unilateral lower extremity pain, positive straight leg raise, and foot drop sensation when walking.",en,moderate
+Sciatica,"Every time I try to straighten my left knee while sitting, an intense electric current shoots from my buttocks down to the tips of my toes.",en,moderate
+Sciatica,"Pins and needles, burning numbness, and weakness in my left calf and outer foot, preceded by a sudden pop in my lower lumbar back while lifting a box.",en,moderate
+Sciatica,"Lancinating nerve pain radiating down the posterior thigh and popliteal space into the lateral malleolus, severely aggravated by sitting for more than 15 minutes.",en,moderate
+Sciatica,"Constant dull toothache-like ache in the buttock combined with sharp lightning shocks down the leg whenever I take a forward stride.",en,moderate
+Sciatica,"I can't sit comfortably at my work desk; after five minutes, intense fire shoots from my hip down through the back of my knee and into my ankle.",en,moderate
+Sciatica,"My right leg feels heavy, numb, and tingles constantly, while a sharp electric nerve pain travels down the posterior sciatic nerve path.",en,moderate
+Sciatica,"Lumbar radiculopathy presenting with unilateral shooting pain exacerbated by Valsalva maneuvers (coughing, straining), with decreased Achilles reflex.",en,moderate
+Sciatica,"A sharp, searing pain tracks like a wire from my lower back through the center of my left buttock and down the back of my leg to my toes.",en,moderate
+Sciatica,"Bending forward sends a horrific shooting pain down the back of both legs, but predominantly down the right calf with marked numbness.",en,moderate
+Sciatica,"My right foot feels asleep with pins and needles, and I have a constant burning electric ache running down my posterior thigh.",en,moderate
+Sciatica,"Sciatic nerve impingement with persistent gluteal pain, radicular thigh discomfort, and difficulty standing upright without leaning to the unaffected side.",en,moderate
+Sciatica,"Sitting in a car seat triggers an unbearable hot, pulling, shooting sensation from my waist down to my ankle. Sneezing makes it dramatically worse.",en,moderate
+Sciatica,"Sharp nerve pain radiating down my left leg making it difficult to lift my toes or walk normally without dragging my foot.",en,moderate
+Sciatica,"Unilateral L5 nerve root compression causing intense lateral calf dysesthesia, buttock spasms, and severe pain on straight leg elevation.",en,moderate
+Sciatica,"मेरी कमर के निचले हिस्से और कूल्हे से शुरू होकर एक बहुत तेज बिजली के झटके जैसा दर्द मेरी दाहिनी जांघ के पीछे से होता हुआ पिंडलियों और पैर के पंजे तक जाता है।",hi,moderate
+Sciatica,"कुर्सी पर बैठने या गाड़ी चलाने पर बाएं पैर में भयंकर खिंचाव और जलन वाला दर्द होता है। खांसने या छींकने पर पैर में करंट जैसा झटका लगता है।",hi,moderate
+Sciatica,"कमर से पैर के अंगूठे तक जाने वाला नसों का खिंचाव और दर्द। पैर में सुन्नपन, चींटियां काटने जैसी झनझनाहट और भारीपन महसूस होता है।",hi,moderate
+Sciatica,"साइटिका का दर्द: कूल्हे के बीच से लेकर घुटने के पीछे और एड़ी तक तेज तीर जैसा दर्द जो चलने और झुकने पर बहुत बढ़ जाता है।",hi,moderate
+Sciatica,"भारी सामान उठाने के बाद से कमर में झटका लगा और अब दाहिने पैर के पिछले हिस्से में लगातार सुन्नपन और तेज जलनदार दर्द बना हुआ है।",hi,moderate
+Sciatica,"पैर को सीधा उठाने पर जांघ के पीछे असहनीय दर्द और खिंचाव होता है। सीधे खड़े होने में भी कठिनाई हो रही है।",hi,moderate
+Sciatica,"कमर के निचले हिस्से से पैर की उंगलियों तक बिजली का करंट दौड़ने जैसा दर्द। रात को पैर सीधा करके लेटने पर भी बहुत बेचैनी होती है।",hi,moderate
+Sciatica,"पिंडली और पंजे में कमजोरी, सुन्नपन और कूल्हे से नीचे उतरने वाला भयंकर नसों का दर्द जो बैठने पर बदतर हो जाता है।",hi,moderate
+Sciatica,"रीढ़ की हड्डी की नस दबने का दर्द: कमर से शुरू होकर पैर के पिछले हिस्से में आग जैसी जलन और झनझनाहट।",hi,moderate
+Sciatica,"बाएं पैर में तेज चुभन, खिंचाव और सुन्नपन। खांसने पर कमर से पैर तक बिजली का झटका महसूस होता है।",hi,moderate
+Sciatica,"Lower back aur buttock se ek sharp electric shock jaisa pain shuru hokar right leg ke peeche se calf aur foot tak shoot karta hai.",ur,moderate
+Sciatica,"Sitting position me left leg ke back side me severe burning nerve pain hota hai. Khansne ya sneeze karne par leg me current lagta hai.",ur,moderate
+Sciatica,"Kamar ke nichle hisse se ankle tak continuous radicular pain radiate ho raha hai with pins and needles and numbness in the toes.",ur,moderate
+Sciatica,"Sciatica nerve compression lag rahi hai: heavy weight uthane ke baad lumbar pain shuru hua aur ab pura leg khinch raha hai.",ur,moderate
+Sciatica,"Car drive karte waqt ya sofa par baithte hi hip se calf tak agonizing shooting pain shuru ho jata hai, straight leg raise impossible hai.",ur,moderate
+Sciatica,"Right leg bilkul heavy aur numb feel hota hai, foot drop jaisa sensation hai aur posterior thigh me sharp electric jolts lagte hain.",ur,moderate
+Sciatica,"L5-S1 disc bulge ke symptoms: buttock spasm, calf dysesthesia aur coughing par lower back se foot tak lancinating pain.",ur,moderate
+Sciatica,"Leg ko seedha stretch karte hi piche ki nas me bohot tez khinchaw aur burning sensation hoti hai.",ur,moderate
+Sciatica,"Bending forward karne par buttocks se lekar heel tak continuous current jaisa pain daudta hai with severe weakness.",ur,moderate
+Sciatica,"Persistent radiating ache down the left posterior leg jo rest karne par thoda behtar hota hai par walk karne par severe shoot karta hai.",ur,moderate
+Osteoarthritis,"Both of my knees feel stiff and ache deeply after sitting for an hour, and whenever I climb stairs there is a loud grinding, crunching sound in the joints.",en,moderate
+Osteoarthritis,"Chronic progressive bilateral knee pain worsened by prolonged standing and descending stairs, with bony enlargement and crepitus on passive flexion.",en,moderate
+Osteoarthritis,"My knees feel stiff for about 15 minutes every morning when I get out of bed. As the day goes on and I walk around, a deep dull ache settles inside the joint.",en,moderate
+Osteoarthritis,"Hard, knobby bony swellings have developed on the distal joints of my fingers (Heberden nodes), making it painful to open jars or grip small items.",en,moderate
+Osteoarthritis,"Deep aching pain in my right hip and knee that worsens with cold, damp weather and prolonged walking, but improves significantly with rest.",en,moderate
+Osteoarthritis,"Degenerative joint disease in bilateral knees with visible joint space narrowing, audible crepitation, and loss of full terminal extension.",en,moderate
+Osteoarthritis,"I can barely kneel or squat down anymore. My kneecaps feel like they are rubbing bone-on-bone with a dry grating sensation.",en,moderate
+Osteoarthritis,"Morning stiffness in both hands and knees lasting roughly 20 minutes, followed by persistent joint tenderness and restricted range of motion.",en,moderate
+Osteoarthritis,"My hip joint aches deeply into the groin whenever I walk more than a block, and the joint feels stiff after sitting in a cinema seat.",en,moderate
+Osteoarthritis,"Bony enlargement of the proximal and distal interphalangeal finger joints with painful stiffness during fine motor tasks like writing or buttoning shirts.",en,moderate
+Osteoarthritis,"There is a crunchy, grinding noise every time I bend my knees to sit down on a chair. By evening, both knees feel swollen and tired.",en,moderate
+Osteoarthritis,"Chronic wear-and-tear arthritis in the weight-bearing joints with reduced mobility, osteophyte formation, and pain relieved by offloading.",en,moderate
+Osteoarthritis,"My mother is 68 and struggles to climb the staircase because of severe grating knee pain, stiffness after resting, and swollen knee joints.",en,moderate
+Osteoarthritis,"Persistent dull ache in the base of both thumbs and knees, aggravated by household chores and carrying grocery bags.",en,moderate
+Osteoarthritis,"Knee osteoarthritis presenting with joint line tenderness, quadriceps atrophy, mechanical grinding sensations, and mild non-inflammatory effusion.",en,moderate
+Osteoarthritis,"After sitting at my desk for two hours, standing up causes intense stiffness and ache in both knees for the first dozen steps.",en,moderate
+Osteoarthritis,"Severe crunching crepitus in the right knee joint with progressive difficulty walking downhill and persistent dull bone ache at night.",en,moderate
+Osteoarthritis,"Swollen knobby finger knuckles with restricted bending and a deep dull ache in the hands during winter mornings.",en,moderate
+Osteoarthritis,"Degenerative changes in the lumbar spine and hips causing chronic dull load-bearing pain, early morning stiffness, and difficulty getting out of low cars.",en,moderate
+Osteoarthritis,"Bilateral knee discomfort that flares up after grocery shopping, accompanied by stiffness that resolves within 15 to 20 minutes of light movement.",en,moderate
+Osteoarthritis,"सीढ़ियां चढ़ने और उतरने पर मेरे दोनों घुटनों में कटकट की आवाज आती है और तेज दर्द होता है। घुटने अंदर से घिसने जैसे महसूस होते हैं।",hi,moderate
+Osteoarthritis,"सुबह सोकर उठने पर 15-20 मिनट तक घुटनों और उंगलियों में तेज अकड़न रहती है। चलने-फिरने पर अकड़न कम होती है लेकिन दिन ढलते ही दर्द बढ़ जाता है।",hi,moderate
+Osteoarthritis,"हाथ की उंगलियों के जोड़ों पर कठोर गांठे बन गई हैं, जिससे कोई भी चीज पकड़ने या ढक्कन खोलने में बहुत दर्द होता है।",hi,moderate
+Osteoarthritis,"घुटनों में जोड़ों का घिसाव (ऑस्टियोआर्थराइटिस): जोड़ में सूखापन, चलने पर हड्डियों के रगड़ाव की आवाज और सूजन।",hi,moderate
+Osteoarthritis,"जमीन पर पालथी मारकर बैठना या उकड़ू बैठना बिल्कुल नामुमकिन हो गया है। घुटनों में गहरा सुस्त दर्द हमेशा बना रहता है।",hi,moderate
+Osteoarthritis,"देर तक एक जगह बैठने के बाद उठकर चलने में घुटने जाम महसूस होते हैं और शुरुआत के कुछ कदम बहुत दर्दनाक होते हैं।",hi,moderate
+Osteoarthritis,"कूल्हे और घुटने में पुराना घिसाव वाला दर्द जो ठंड और नम मौसम में बहुत बढ़ जाता है, लेकिन आराम करने पर थोड़ा घटता है।",hi,moderate
+Osteoarthritis,"65 साल की उम्र में दोनों घुटनों में लगातार दर्द, चलने में लंगड़ाहट और घुटने मोड़ते समय चरमराहट की साफ आवाज आना।",hi,moderate
+Osteoarthritis,"उंगलियों के पोरों में सूजन और कठोर उभार, सुबह के समय हाथों में जकड़न और रोजमर्रा के काम करने में कठिनाई।",hi,moderate
+Osteoarthritis,"घुटनों के बीच की चिकनाई खत्म होने से हड्डियों में घर्षण, सीढ़ियों पर असहनीय दर्द और घुटनों के चारों तरफ हल्की सूजन।",hi,moderate
+Osteoarthritis,"Stairs chadhne aur utarne par dono knees me loud crunching/grinding sound (crepitus) aati hai aur deep bone ache hota hai.",ur,moderate
+Osteoarthritis,"Morning me bed se uthte waqt knees aur fingers 15-20 minute ke liye tight aur stiff rehti hain, fir thoda move karne par loosen up hoti hain.",ur,moderate
+Osteoarthritis,"Osteoarthritis ke symptoms hain: weight-bearing joints me pain, knee flexion par friction feel hona aur prolonged standing se swelling.",ur,moderate
+Osteoarthritis,"Squatting ya floor par baithna bilkul band ho gaya hai. Knee joint aisa lagta hai jaise bone par bone rub ho rahi ho.",ur,moderate
+Osteoarthritis,"Fingers ke knuckles par hard bony lumps (nodes) nikal aaye hain, bottle cap kholne ya write karne me severe pain hota hai.",ur,moderate
+Osteoarthritis,"Desk par 1 hour baithne ke baad stand up hone par knees ekdum jam aur stiff feel hoti hain, starting me limp karna padta hai.",ur,moderate
+Osteoarthritis,"Bilateral knee joint space narrowing ho chuki hai, walk karne par evening me dull throbbing ache aur exhaustion hoti hai.",ur,moderate
+Osteoarthritis,"Hip joint me deep groin ache jo continuous walking se aggravate hota hai par lying down karne par relieve ho jata hai.",ur,moderate
+Osteoarthritis,"Cold weather aate hi joints me severe tightness, dull ache aur mechanical grinding badh jaati hai.",ur,moderate
+Osteoarthritis,"Degenerative arthritis in knees: joint line tenderness, restriction in full bending aur severe stair-climbing difficulty.",ur,moderate
+Bell Palsy,"I woke up this morning and when I looked in the mirror, the right side of my face was completely drooped. I can't close my right eye, and coffee was leaking out of the corner of my mouth.",en,moderate
+Bell Palsy,"Acute unilateral peripheral facial nerve palsy with complete paralysis of the left facial muscles, loss of the left nasolabial fold, and inability to wrinkle the forehead.",en,moderate
+Bell Palsy,"My smile is completely crooked; the left side of my mouth doesn't move at all, food gets trapped in my left cheek, and my left eye burns because it won't shut completely.",en,moderate
+Bell Palsy,"Sudden weakness of right-sided facial muscles, lagophthalmos of the right eye, hyperacusis in the right ear, and retroauricular ache behind the mastoid.",en,moderate
+Bell Palsy,"I brushed my teeth this morning and couldn't hold water in my mouth; it just dribbled out the left side. My left eyebrow won't lift at all.",en,moderate
+Bell Palsy,"Idiopathic lower motor neuron facial nerve paralysis presenting with complete hemifacial paresis involving both upper and lower facial quadrants.",en,moderate
+Bell Palsy,"My right eye won't blink or close, causing severe dryness and tears running down my cheek. The right side of my face feels numb and completely limp.",en,moderate
+Bell Palsy,"I noticed a mild pain behind my right ear yesterday, and today the entire right side of my face is paralyzed; I can't whistle or smile.",en,moderate
+Bell Palsy,"Loss of taste on the anterior part of my tongue, sensitivity to loud noises in my left ear, and severe drooping of the left eyelid and mouth.",en,moderate
+Bell Palsy,"Complete unilateral facial drop on the left side with inability to purse lips, puff cheeks, or furrow brow, without any limb weakness.",en,moderate
+Bell Palsy,"Water dribbles out of my mouth when drinking from a glass, and my right eye stays open even when I try as hard as I can to shut both eyes tight.",en,moderate
+Bell Palsy,"Acute seventh cranial nerve neuropathy characterized by sudden facial asymmetry, Bell's phenomenon, and impaired salivation and lacrimation.",en,moderate
+Bell Palsy,"I thought I was having a stroke, but my arms and legs are completely normal; only the entire left side of my face, including my forehead, is totally frozen and droopy.",en,moderate
+Bell Palsy,"Severe drooping of the right corner of the mouth, constant tearing from the right eye due to incomplete eyelid closure, and slurred speech when pronouncing B and P.",en,moderate
+Bell Palsy,"Unilateral facial flaccidity with obliteration of forehead wrinkles and nasolabial crease, accompanied by dull ache near the stylomastoid foramen.",en,moderate
+Bell Palsy,"My face looks distorted when I talk. The right cheek feels completely dead and unresponsive, and chewing food on that side is impossible.",en,moderate
+Bell Palsy,"I woke up unable to smile on the left side. My left eye feels exposed, dry, and gritty because the eyelid won't come down to blink.",en,moderate
+Bell Palsy,"Rapid onset hemifacial paralysis over 24 hours with lagophthalmos, flattened nasolabial fold, hyperacusis, and dysgeusia on the ipsilateral tongue.",en,moderate
+Bell Palsy,"Can't puff up my cheeks with air; all the air escapes from the right corner of my lips. Right eyebrow remains totally frozen.",en,moderate
+Bell Palsy,"Unilateral lower motor neuron 7th nerve palsy with forehead involvement, differentiating it from an acute central stroke lesion.",en,moderate
+Bell Palsy,"सुबह उठकर आईने में देखा तो चेहरे का दाहिना हिस्सा पूरी तरह लटक गया था। दाहिनी आंख पूरी बंद नहीं हो रही है और पानी पीने पर मुंह के कोने से बाहर बह रहा है।",hi,moderate
+Bell Palsy,"मुस्कुराने पर चेहरा एकदम टेढ़ा हो जाता है। बाईं तरफ का होंठ और गाल बिल्कुल नहीं हिल रहे हैं और माथे पर शिकन भी नहीं पड़ रही है।",hi,moderate
+Bell Palsy,"चेहरे का एकतरफा फालिज (बेल्स पाल्सी): चेहरे की एक तरफ की नसों में कमजोरी, आंख का खुला रह जाना और मुंह से लार टपकना।",hi,moderate
+Bell Palsy,"दांत साफ करते समय कुल्ला करने पर मुंह के एक तरफ से सारा पानी बाहर गिर गया। एक तरफ की भौंह बिल्कुल ऊपर नहीं उठ रही है।",hi,moderate
+Bell Palsy,"कान के पीछे हल्का दर्द था, और आज सुबह से चेहरे का आधा हिस्सा पूरी तरह सुन्न और बेजान हो गया है। सीटी बजाना या फूंक मारना मुमकिन नहीं है।",hi,moderate
+Bell Palsy,"आंख पूरी तरह बंद न होने के कारण आंख से लगातार पानी बह रहा है और सूखापन व जलन महसूस हो रही है। हाथ-पैर बिल्कुल ठीक हैं।",hi,moderate
+Bell Palsy,"जीभ के आगे के हिस्से में खाने का स्वाद महसूस नहीं हो रहा है और चेहरे की एक तरफ की नसें पूरी तरह काम करना बंद कर चुकी हैं।",hi,moderate
+Bell Palsy,"अचानक चेहरे का टेढ़ापन: माथे की सिलवटें गायब होना, होंठ का लटक जाना और खाना चबाते समय गाल के अंदर खाना फंस जाना।",hi,moderate
+Bell Palsy,"चेहरे के आधे हिस्से में पक्षाघात, तेज आवाजों से कान में परेशानी और आंख की पलक न झपका पाना।",hi,moderate
+Bell Palsy,"मुंह के दाहिने कोने से पानी टपकना और दाहिनी आंख का आधा खुला रहना। बोलने में शब्द लड़खड़ा रहे हैं लेकिन शरीर के बाकी हिस्से सामान्य हैं।",hi,moderate
+Bell Palsy,"Morning me mirror dekha to right side ka face poora drop ho chuka tha. Right eye close nahi ho rahi aur water drink karte waqt mouth se spill ho raha hai.",ur,moderate
+Bell Palsy,"Left facial muscles completely paralyzed lag rahe hain, forehead wrinkle nahi ho raha aur smile ekdum crooked ho gayi hai.",ur,moderate
+Bell Palsy,"Bell's palsy ke classical symptoms: unilateral facial weakness, lagophthalmos (eye open rehna), aur ear ke piche mild pain.",ur,moderate
+Bell Palsy,"Toothbrush karne ke baad rinse kiya to saara paani left side of lips se nikal gaya. Eyebrow bilkul raise nahi ho rahi.",ur,moderate
+Bell Palsy,"Chehre ka adha hissa frozen aur numb feel ho raha hai, but hands aur legs me poori strength hai, no stroke signs in limbs.",ur,moderate
+Bell Palsy,"Eye blink nahi ho rahi isliye continuous tearing aur dryness ho rahi hai, aur ear me loud noises bohot sensitive lag rahi hain (hyperacusis).",ur,moderate
+Bell Palsy,"Tongue ke front me taste sensation chali gayi hai aur right corner of mouth se saliva dribble ho raha hai.",ur,moderate
+Bell Palsy,"Acute 7th nerve palsy: forehead creases gayab hain, nasolabial fold flat ho gaya hai aur whistling bilkul impossible hai.",ur,moderate
+Bell Palsy,"Chehra bolte waqt ek taraf khinch jata hai aur affected side ka cheek completely flaccid aur dead behave kar raha hai.",ur,moderate
+Bell Palsy,"Sudden overnight facial asymmetry with inability to shut the eyelid tight and food getting pocketed between teeth and cheek.",ur,moderate
+Carpal Tunnel Syndrome,"I wake up in the middle of the night with intense pins and needles, burning numbness, and pain in my thumb, index, and middle fingers. I have to vigorously shake my hand out of bed to get any relief.",en,low
+Carpal Tunnel Syndrome,"Median nerve compression at the wrist presenting with nocturnal acroparesthesias in the radial three and a half digits, positive Tinel sign, and thenar weakness.",en,low
+Carpal Tunnel Syndrome,"Typing on my computer keyboard or holding my smartphone causes a numb, tingling buzz across my thumb, index, and middle finger. My little finger is completely unaffected.",en,low
+Carpal Tunnel Syndrome,"My right hand feels clumsy; I've dropped a coffee mug and my car keys twice this week because the tips of my fingers feel dead and lack pinch grip strength.",en,low
+Carpal Tunnel Syndrome,"Every morning my hands feel swollen, numb, and full of pins and needles. Shaking my hands like flicking water off them helps restore feeling.",en,low
+Carpal Tunnel Syndrome,"Burning dysesthesia and prickling numbness localized strictly to the palmar surface of the thumb, index, middle finger, and half of the ring finger.",en,low
+Carpal Tunnel Syndrome,"Holding the steering wheel while driving triggers unbearable tingling and numbness in my thumb and first two fingers within ten minutes.",en,low
+Carpal Tunnel Syndrome,"Noticeable flattening and weakness in the muscular mound at the base of my thumb (thenar atrophy), with difficulty buttoning shirts or grasping a pen.",en,low
+Carpal Tunnel Syndrome,"Tapping on the volar aspect of my wrist sends an electric tingle shooting directly into my thumb and index finger (positive Tinel's percussion test).",en,low
+Carpal Tunnel Syndrome,"Chronic carpal tunnel syndrome with severe nocturnal awakenings due to hand pain, daytime numbness during sustained gripping, and decreased two-point discrimination.",en,low
+Carpal Tunnel Syndrome,"I do data entry all day and now my wrist aches deeply while my first three fingers go numb and feel like they are packed in ice.",en,low
+Carpal Tunnel Syndrome,"Numbness and pins and needles that spare the pinky finger completely, worsening after prolonged wrist flexion while using a computer mouse.",en,low
+Carpal Tunnel Syndrome,"My right hand goes completely numb at 4 AM every single night, waking me up with a throbbing ache that extends up into my forearm.",en,low
+Carpal Tunnel Syndrome,"Carpal tunnel neuropathy secondary to repetitive manual strain, exhibiting positive Phalen maneuver within 30 seconds of wrist flexion.",en,low
+Carpal Tunnel Syndrome,"Difficulty opening tightly sealed jars because my thumb and index finger have lost their pinching power and feel persistently tingly.",en,low
+Carpal Tunnel Syndrome,"Tingling and numbness in the thumb and pointer finger that gets so bad while reading a book that I constantly have to drop my hand down and shake it.",en,low
+Carpal Tunnel Syndrome,"The pads of my index and middle fingers have lost sensitive touch perception; typing feels like touching plastic through thick gloves.",en,low
+Carpal Tunnel Syndrome,"Electric prickling sensation in the median nerve distribution triggered immediately by bending my wrists forward for one minute.",en,low
+Carpal Tunnel Syndrome,"Weakened grip strength, recurrent object dropping, and persistent daytime paresthesias in the radial digits of the dominant hand.",en,low
+Carpal Tunnel Syndrome,"Burning nighttime numbness in the right hand that forces me to hang my arm over the side of the mattress and shake it vigorously.",en,low
+Carpal Tunnel Syndrome,"रात को सोते समय मेरे अंगूठे, पहली उंगली और बीच की उंगली में तेज झनझनाहट, सुन्नपन और जलन होती है जिससे नींद खुल जाती है। हाथ को हवा में जोर-जोर से हिलाने पर ही थोड़ा आराम मिलता है।",hi,low
+Carpal Tunnel Syndrome,"कंप्यूटर पर टाइपिंग करने या मोबाइल पकड़ने पर हाथ की पहली तीन उंगलियों में चींटियां काटने जैसी झनझनाहट और सुन्नपन आ जाता है। छोटी उंगली बिल्कुल ठीक रहती है।",hi,low
+Carpal Tunnel Syndrome,"हाथ की पकड़ कमजोर हो गई है; चाय का कप या चाबी हाथ से छूटकर गिर जाती है क्योंकि अंगूठे और उंगलियों के पोरों में छूने का अहसास कम हो गया है।",hi,low
+Carpal Tunnel Syndrome,"कलाई की नस दबने (कार्पल टनल सिंड्रोम) के लक्षण: रात में हाथ का सुन्न पड़ना, उंगलियों में करंट जैसा चुभना और हाथ हिलाने पर राहत मिलना।",hi,low
+Carpal Tunnel Syndrome,"गाड़ी चलाते समय स्टीयरिंग पकड़ने पर 10 मिनट के अंदर ही दाहिने हाथ की उंगलियां सुन्न पड़ जाती हैं और तेज झनझनाहट होने लगती है।",hi,low
+Carpal Tunnel Syndrome,"कलाई के बीच में हल्की सी थपकी देने पर अंगूठे और पहली दो उंगलियों में बिजली का करंट दौड़ता महसूस होता है।",hi,low
+Carpal Tunnel Syndrome,"अंगूठे के नीचे की मांसपेशी कमजोर और चपटी हो गई है। कमीज के बटन बंद करने या पेन पकड़ने में बहुत परेशानी हो रही है।",hi,low
+Carpal Tunnel Syndrome,"सुबह उठने पर हाथ भारी और सुन्न महसूस होता है जैसे खून का दौरा रुक गया हो। उंगलियों में सुइयां चुभने जैसा दर्द होता है।",hi,low
+Carpal Tunnel Syndrome,"कलाई में पुराना दर्द और हाथ की तीन उंगलियों में जलन व सुन्नपन जो लगातार कंप्यूटर माउस चलाने से बहुत बढ़ जाता है।",hi,low
+Carpal Tunnel Syndrome,"रात के 3 बजे हाथ में भयंकर सुन्नपन और दर्द से आंख खुलना, हाथ को बिस्तर से नीचे लटकाकर झटकने पर ही सुन्नपन हल्का होना।",hi,low
+Carpal Tunnel Syndrome,"Raat ko 3 AM par right hand ke thumb, index aur middle finger me severe pins and needles aur numbness ki wajah se neend toot jaati hai. Hand shake karne par thoda relief milta hai.",ur,low
+Carpal Tunnel Syndrome,"Laptop par coding ya typing karte waqt thumb aur first two fingers numb ho jaati hain. Chhoti finger (pinky) bilkul normal rehti hai.",ur,low
+Carpal Tunnel Syndrome,"Hand grip kaafi weak ho gayi hai, glass ya pen drop ho jata hai hath se. Median nerve compression lag rahi hai wrist me.",ur,low
+Carpal Tunnel Syndrome,"Bike handle ya steering pakadte hi 5-10 minute me hand me intense tingling buzz shuru ho jata hai.",ur,low
+Carpal Tunnel Syndrome,"Wrist par tap karne par fingers me electric shocks jaisa sensation trigger hota hai (positive Tinel test).",ur,low
+Carpal Tunnel Syndrome,"Thumb ke base par jo muscle pad hai wo shrink/atrophy ho raha hai aur button band karne me difficulty aati hai.",ur,low
+Carpal Tunnel Syndrome,"Carpal tunnel syndrome ke classical nocturnal paresthesias: hath jhatakne (flick sign) se circulation wapas aana.",ur,low
+Carpal Tunnel Syndrome,"Mouse use karne se wrist me deep ache aur index/middle fingers me severe burning numbness ho rahi hai.",ur,low
+Carpal Tunnel Syndrome,"Subah uthne par fingers bilkul stiff aur swollen feel hoti hain with loss of fine pinch sensation.",ur,low
+Carpal Tunnel Syndrome,"Median nerve dermatome (thumb, index, middle finger) me burning dysesthesia jo continuous office desk work se aggravate hoti hai.",ur,low

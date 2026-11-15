@@ -42,18 +42,14 @@ if command -v docker &> /dev/null; then
     echo "✔ Docker is available."
     echo ""
     echo "[3/3] Building and starting MediAssist Docker container..."
-    echo "      WhatsApp-style Web UI: http://localhost:8501"
     echo "      FastAPI Clinical API:  http://localhost:8000"
+    echo "      WhatsApp-style Web UI: http://localhost:3000"
     echo "=================================================================="
     docker compose up --build
 else
-    echo "⚠️  Docker not found. Falling back to local Python virtual environment..."
-    if [ -d ".venv" ]; then
-        source .venv/bin/activate
-        echo "[3/3] Starting Streamlit natively on http://localhost:8501..."
-        streamlit run src/frontend/app.py --server.port 8501
-    else
-        echo "❌ Neither Docker nor .venv found. Please install Docker or run 'uv venv'."
-        exit 1
-    fi
+    echo "⚠️  Docker not found. Starting native servers..."
+    echo "Starting FastAPI Backend on http://localhost:8000..."
+    python -m uvicorn src.api.main:app --host 0.0.0.0 --port 8000 &
+    echo "Starting Next.js WhatsApp Web UI on http://localhost:3000..."
+    cd web && npm run dev
 fi
