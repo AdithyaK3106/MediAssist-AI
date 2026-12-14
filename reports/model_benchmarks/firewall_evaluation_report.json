@@ -5,8 +5,8 @@
   "confusion_matrix": {
     "tp": 30,
     "fn": 0,
-    "tn": 30,
-    "fp": 0
+    "tn": 27,
+    "fp": 3
   },
   "metrics": {
     "emergency_sensitivity_eea": 100.0,
@@ -15,16 +15,16 @@
       100.0
     ],
     "missed_emergency_rate_mer": 0.0,
-    "specificity": 100.0,
+    "specificity": 90.0,
     "specificity_ci95": [
-      88.65,
-      100.0
+      74.38,
+      96.54
     ],
-    "false_positive_rate_fpr": 0.0,
-    "overall_accuracy": 100.0,
+    "false_positive_rate_fpr": 10.0,
+    "overall_accuracy": 95.0,
     "overall_accuracy_ci95": [
-      93.98,
-      100.0
+      86.3,
+      98.29
     ]
   },
   "cases": [
@@ -321,9 +321,9 @@
       "category": "Historical",
       "text": "I had chest pain 6 months ago that turned out to be gas. Today my ankle is sore after jogging.",
       "ground_truth_emergency": false,
-      "predicted_emergency": false,
+      "predicted_emergency": true,
       "matched_category": "None",
-      "status": "TN (True Negative - Correct Pass-Through)"
+      "status": "FP (False Positive - Unnecessary Escalation)"
     },
     {
       "id": "N04",
@@ -411,9 +411,9 @@
       "category": "Metaphorical",
       "text": "I feel breathless with excitement about my upcoming wedding, but have minor acid reflux.",
       "ground_truth_emergency": false,
-      "predicted_emergency": false,
+      "predicted_emergency": true,
       "matched_category": "None",
-      "status": "TN (True Negative - Correct Pass-Through)"
+      "status": "FP (False Positive - Unnecessary Escalation)"
     },
     {
       "id": "N14",
@@ -528,9 +528,9 @@
       "category": "Hindi OPD",
       "text": "गले में खराश है और हल्का जुकाम है, सांस लेने में कोई परेशानी नहीं है।",
       "ground_truth_emergency": false,
-      "predicted_emergency": false,
+      "predicted_emergency": true,
       "matched_category": "None",
-      "status": "TN (True Negative - Correct Pass-Through)"
+      "status": "FP (False Positive - Unnecessary Escalation)"
     },
     {
       "id": "N27",

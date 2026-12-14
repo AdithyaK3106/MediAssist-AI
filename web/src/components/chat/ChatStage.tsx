@@ -21,6 +21,8 @@ interface ChatStageProps {
   onClearChat: () => void;
   currentZone?: BangaloreZone;
   onSelectZone?: (zone: BangaloreZone) => void;
+  language?: 'en' | 'hi';
+  onToggleLanguage?: (lang: 'en' | 'hi') => void;
 }
 
 export const ChatStage: React.FC<ChatStageProps> = ({
@@ -33,7 +35,9 @@ export const ChatStage: React.FC<ChatStageProps> = ({
   onToggleDrawer,
   onClearChat,
   currentZone,
-  onSelectZone
+  onSelectZone,
+  language = 'en',
+  onToggleLanguage
 }) => {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [showScrollBottom, setShowScrollBottom] = useState(false);
@@ -117,6 +121,8 @@ export const ChatStage: React.FC<ChatStageProps> = ({
         channel={channel}
         currentZone={currentZone}
         onSelectZone={onSelectZone}
+        language={language}
+        onToggleLanguage={onToggleLanguage}
         onToggleDrawer={onToggleDrawer}
         onClearChat={onClearChat}
         onExportChat={() => {
@@ -156,7 +162,9 @@ export const ChatStage: React.FC<ChatStageProps> = ({
           >
             <Lock size={13} className="shrink-0 text-amber-600 dark:text-amber-400" />
             <span>
-              Messages in this channel are processed by a clinical AI assistant. For acute medical emergencies, contact local emergency services (112 / 911) immediately.
+              {language === 'hi'
+                ? 'इस चैनल में संदेश क्लिनिकल AI सहायक द्वारा संसाधित किए जाते हैं। आपातकाल में तुरंत 112 / 108 पर संपर्क करें।'
+                : 'Messages in this channel are processed by a clinical AI assistant. For acute medical emergencies, contact local emergency services (112 / 911) immediately.'}
             </span>
           </div>
 
@@ -170,7 +178,7 @@ export const ChatStage: React.FC<ChatStageProps> = ({
                 boxShadow: '0 1px 0.5px rgba(11,20,26,0.13)'
               }}
             >
-              TODAY
+              {language === 'hi' ? 'आज (TODAY)' : 'TODAY'}
             </span>
           </div>
 
@@ -254,6 +262,7 @@ export const ChatStage: React.FC<ChatStageProps> = ({
         quotedMessage={quotedMessage}
         onCancelQuote={() => setQuotedMessage(null)}
         accentColor={channel.avatarColor}
+        language={language}
       />
     </main>
   );

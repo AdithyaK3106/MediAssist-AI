@@ -20,6 +20,8 @@ interface NavRailProps {
   setActiveNavTab: (tab: string) => void;
   onOpenDirectory?: () => void;
   onOpenStarred?: () => void;
+  language?: 'en' | 'hi';
+  onToggleLanguage?: (lang: 'en' | 'hi') => void;
 }
 
 export const NavRail: React.FC<NavRailProps> = ({
@@ -27,7 +29,9 @@ export const NavRail: React.FC<NavRailProps> = ({
   activeNavTab,
   setActiveNavTab,
   onOpenDirectory,
-  onOpenStarred
+  onOpenStarred,
+  language = 'en',
+  onToggleLanguage
 }) => {
   const { theme, toggleTheme } = useTheme();
 
@@ -95,8 +99,23 @@ export const NavRail: React.FC<NavRailProps> = ({
         </button>
       </div>
 
-      {/* Bottom Stack: Theme, Settings, Profile */}
+      {/* Bottom Stack: Language, Theme, Settings, Profile */}
       <div className="flex flex-col items-center gap-2.5 w-full mt-auto">
+        {/* Language Toggle Button */}
+        <motion.button
+          onClick={() => onToggleLanguage?.(language === 'hi' ? 'en' : 'hi')}
+          title={language === 'hi' ? 'Switch to English' : 'हिन्दी में बदलें (Force Hindi Mode)'}
+          whileTap={{ scale: 0.88 }}
+          className="w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-150 text-[12px] font-bold hover:bg-[rgba(134,150,160,0.12)]"
+          style={{
+            backgroundColor:
+              language === 'hi' ? 'rgba(0, 168, 132, 0.22)' : 'transparent',
+            color: language === 'hi' ? 'var(--brand-emerald)' : 'var(--icon-default)'
+          }}
+        >
+          {language === 'hi' ? 'हि' : 'EN'}
+        </motion.button>
+
         {/* Theme Toggle Button */}
         <motion.button
           onClick={toggleTheme}

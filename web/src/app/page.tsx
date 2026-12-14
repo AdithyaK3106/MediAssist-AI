@@ -22,11 +22,12 @@ export default function WhatsAppMedicalApp() {
   const [activeNavTab, setActiveNavTab] = useState<string>('chats');
   const [isDrawerOpen, setIsDrawerOpen] = useState<boolean>(false);
   const [currentZone, setCurrentZone] = useState<BangaloreZone>(BANGALORE_ZONES[0]);
+  const [language, setLanguage] = useState<'en' | 'hi'>('en');
 
   // Active channel reference
   const activeChannel = channels[activeChannelId];
 
-  // Hydrate channels from localStorage on initial client mount
+  // Hydrate channels & language preference from localStorage on initial client mount
   useEffect(() => {
     try {
       const saved = localStorage.getItem('mediassist_channels_v2');
@@ -36,8 +37,21 @@ export default function WhatsAppMedicalApp() {
           setChannels(parsed);
         }
       }
+      const savedLang = localStorage.getItem('mediassist_lang');
+      if (savedLang === 'hi' || savedLang === 'en') {
+        setLanguage(savedLang);
+      }
     } catch (e) {
-      console.warn('Could not restore chat channels from localStorage:', e);
+      console.warn('Could not restore chat channels or language from localStorage:', e);
+    }
+  }, []);
+
+  const handleToggleLanguage = useCallback((newLang: 'en' | 'hi') => {
+    setLanguage(newLang);
+    try {
+      localStorage.setItem('mediassist_lang', newLang);
+    } catch (e) {
+      console.warn('Could not save language preference to localStorage:', e);
     }
   }, []);
 
@@ -118,7 +132,8 @@ export default function WhatsAppMedicalApp() {
         text,
         timestamp: timeStr,
         createdAt: now,
-        status: 'read'
+        status: 'read',
+        language
       };
 
       const botMessageId = `bot-${channelId}-${now + 1}`;
@@ -145,6 +160,7 @@ export default function WhatsAppMedicalApp() {
         sessionId: 'mediassist_client_user',
         latitude: currentZone.lat,
         longitude: currentZone.lon,
+        language,
         onToken: (token: string) => {
           const streamTime = Date.now();
           const streamTimeStr = new Date(streamTime).toLocaleTimeString([], {
@@ -167,7 +183,8 @@ export default function WhatsAppMedicalApp() {
                 timestamp: streamTimeStr,
                 createdAt: streamTime,
                 status: 'read',
-                isStreaming: true
+                isStreaming: true,
+                language
               };
               return {
                 ...prev,
@@ -204,6 +221,9 @@ export default function WhatsAppMedicalApp() {
             if (!ch) return prev;
             const updatedMessages = ch.messages.map((msg) => {
               if (msg.id === botMessageId) {
+                const isEmergency = Boolean(
+                  meta.is_emergency || meta.status === 'EMERGENCY_OVERRIDE'
+                );
                 return {
                   ...msg,
                   isStreaming: false,
@@ -212,7 +232,9 @@ export default function WhatsAppMedicalApp() {
                   recommendedHospitals: meta.recommended_hospitals || undefined,
                   formulaCitation: meta.citation || undefined,
                   quickReplies: meta.quick_replies || undefined,
-                  clinicalAlert: meta.is_emergency
+                  clinicalAlert: isEmergency,
+                  is_emergency: isEmergency,
+                  language: meta.language || language
                 };
               }
               return msg;
@@ -277,11 +299,15 @@ export default function WhatsAppMedicalApp() {
             const errorBotMessage: Message = {
               id: botMessageId,
               sender: 'bot',
-              text: 'Understood. Clinical assessment logged (offline fallback mode).',
+              text:
+                language === 'hi'
+                  ? 'क्लिनिकल मूल्यांकन दर्ज किया गया (ऑफ़लाइन फ़ॉलबैक मोड)।'
+                  : 'Understood. Clinical assessment logged (offline fallback mode).',
               timestamp: replyTimeStr,
               createdAt: replyTime,
               status: 'read',
-              isStreaming: false
+              isStreaming: false,
+              language
             };
 
             return {
@@ -297,7 +323,7 @@ export default function WhatsAppMedicalApp() {
         }
       });
     },
-    [activeChannelId, currentZone]
+    [activeChannelId, currentZone, language]
   );
 
   // ── Upload & Analyze Lab Report (PDF / Image) ──────────────────────────
@@ -431,6 +457,8 @@ export default function WhatsAppMedicalApp() {
           totalUnreadCount={totalUnreadCount}
           activeNavTab={activeNavTab}
           setActiveNavTab={setActiveNavTab}
+          language={language}
+          onToggleLanguage={handleToggleLanguage}
           onOpenDirectory={() => setIsDrawerOpen(true)}
           onOpenStarred={() => {
             // Switch to triage and show quick starter
@@ -459,6 +487,8 @@ export default function WhatsAppMedicalApp() {
           onUploadFile={handleUploadFile}
           currentZone={currentZone}
           onSelectZone={setCurrentZone}
+          language={language}
+          onToggleLanguage={handleToggleLanguage}
           onSwitchSpecialist={(targetId, presetText) => {
             handleSelectChannel(targetId, presetText);
           }}

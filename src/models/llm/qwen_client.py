@@ -1,7 +1,12 @@
 import json
 import urllib.request
 import urllib.error
-from typing import Optional, List, Dict
+from typing import Optional, List, Dict, Any
+
+from src.models.llm.specialist_engine import (
+    build_specialist_llm_prompt,
+    generate_native_specialist_response
+)
 
 class QwenLLMClient:
     """
@@ -85,6 +90,51 @@ class QwenLLMClient:
                 print(f"[QwenClient] Adaptive Ollama call failed ({e}). Using native differential rules.")
 
         return self._generate_native_adaptive(top_predictions, conversation_text, language)
+
+    def generate_specialist_response(
+        self,
+        persona: str,
+        user_message: str,
+        clinical_context: Dict[str, Any],
+        language: str = "en"
+    ) -> str:
+        """
+        Generate prompt-tailored, clinically grounded response for specialized bots
+        (nutri, derm, cardio, labs) in English or Hindi.
+        Combines deterministic calculations (Holliday-Segar fluids, BMR, AHA BP stages, lab biomarkers)
+        with LLM generation or dynamic intent-aware clinical fallback.
+        """
+        if self.is_available():
+            try:
+                return self._generate_specialist_via_ollama(persona, user_message, clinical_context, language)
+            except Exception as e:
+                print(f"[QwenClient] Specialist Ollama call failed for {persona} ({e}). Using native prompt-tailored engine.")
+
+        return generate_native_specialist_response(persona, user_message, clinical_context, language)
+
+    def _generate_specialist_via_ollama(
+        self,
+        persona: str,
+        user_message: str,
+        clinical_context: Dict[str, Any],
+        language: str
+    ) -> str:
+        prompt = build_specialist_llm_prompt(persona, user_message, clinical_context, language)
+        payload = json.dumps({
+            "model": self.model,
+            "prompt": prompt,
+            "stream": False,
+            "options": {"temperature": 0.3}
+        }).encode("utf-8")
+
+        req = urllib.request.Request(
+            f"{self.base_url}/api/generate",
+            data=payload,
+            headers={"Content-Type": "application/json"}
+        )
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            return data.get("response", "").strip()
 
     def _generate_adaptive_via_ollama(self, top_predictions: list, conversation_text: str, language: str) -> str:
         c1 = top_predictions[0]["disease"] if len(top_predictions) > 0 else "Condition A"

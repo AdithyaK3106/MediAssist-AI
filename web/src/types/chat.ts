@@ -43,6 +43,8 @@ export interface Message {
   recommendedHospitals?: RecommendedHospital[];
   formulaCitation?: string;
   clinicalAlert?: boolean;
+  is_emergency?: boolean;
+  language?: 'en' | 'hi';
   quickReplies?: string[];
   isStreaming?: boolean;
   quotedMessage?: {

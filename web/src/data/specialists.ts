@@ -54,7 +54,7 @@ export const INITIAL_SPECIALISTS: SpecialistStateStore = {
       {
         id: 'triage-m3',
         sender: 'bot',
-        text: 'Thank you for sharing. A 2-day fever with joint pain requires tracking temperature peaks and hydration. For your blood test, our specialized laboratory agent can read your exact platelet, WBC, and ESR markers in detail.',
+        text: 'Clinical Triage Assessment\n\nPossible Conditions: Viral Prodrome / Dengue Surveillance\nUrgency Level: Moderate (Within 24 Hours)\n\nRecommended Action: Maintain oral rehydration therapy, monitor core temperature every 4-6 hours, and avoid NSAIDs until platelet count is verified.',
         timestamp: formatTime(minutesAgo(2)),
         createdAt: minutesAgo(2),
         status: 'read',
@@ -66,7 +66,30 @@ export const INITIAL_SPECIALISTS: SpecialistStateStore = {
           description: 'Multi-modal CBC & biomarker analyzer. Interprets platelets, leukocytes, and inflammatory markers.',
           buttonText: 'Message PathoLab AI',
           promptPreset: 'I have a 2-day fever and joint pain. Here is my blood test summary:'
-        }
+        },
+        recommendedHospitals: [
+          {
+            name: 'Bowring & Lady Curzon Hospital',
+            zone: 'Central Bangalore',
+            specialties: ['General Medicine', 'Fever Clinic', '24x7 Emergency'],
+            distance: 1.4,
+            phone: '+91 80 2559 1362'
+          },
+          {
+            name: 'Manipal Hospital — HAL Old Airport Rd',
+            zone: 'East Bangalore',
+            specialties: ['Infectious Diseases', 'Hematology', 'Tertiary ICU'],
+            distance: 3.2,
+            phone: '+91 80 2502 4444'
+          },
+          {
+            name: "St. John's Medical College Hospital",
+            zone: 'Koramangala',
+            specialties: ['Internal Medicine', 'Emergency Care', 'Laboratory Medicine'],
+            distance: 4.8,
+            phone: '+91 80 2206 5000'
+          }
+        ]
       }
     ]
   },

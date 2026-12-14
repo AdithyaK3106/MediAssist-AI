@@ -67,7 +67,8 @@ class MediAssistTriageOrchestrator:
         user_message: str,
         session_id: str = "default_session",
         user_lat: float = 12.9716,
-        user_lon: float = 77.5946
+        user_lon: float = 77.5946,
+        language: str = None
     ) -> dict:
         sess = self._get_session(session_id)
         sess["accumulated_text"].append(user_message)
@@ -80,7 +81,9 @@ class MediAssistTriageOrchestrator:
         profile = self.extractor.extract(combined_text)
         sess["last_profile"] = profile
         self.last_profile = profile
-        language = profile.get("language", "en")
+        detected_lang = profile.get("language", "en")
+        active_lang = language or detected_lang
+        profile["language"] = active_lang
 
         # Persist extracted age if discovered
         if profile.get("age"):
@@ -90,9 +93,12 @@ class MediAssistTriageOrchestrator:
         emergency_result = self.emergency_firewall.evaluate(combined_text, structured_profile=profile)
         if emergency_result.get("is_emergency"):
             # HALT all predictions immediately
-            msg = emergency_result["guidance_hi"] if language == "hi" else emergency_result["guidance_en"]
+            msg = emergency_result["guidance_hi"] if active_lang == "hi" else emergency_result["guidance_en"]
             contacts = emergency_result.get("contacts", {})
-            contacts_text = f"\n\nEmergency Contacts: National Emergency: {contacts.get('national_emergency', '112')} | Ambulance: {contacts.get('ambulance', '108')}"
+            if active_lang == "hi":
+                contacts_text = f"\n\nआपातकालीन संपर्क: राष्ट्रीय आपातकाल: {contacts.get('national_emergency', '112')} | एम्बुलेंस: {contacts.get('ambulance', '108')}"
+            else:
+                contacts_text = f"\n\nEmergency Contacts: National Emergency: {contacts.get('national_emergency', '112')} | Ambulance: {contacts.get('ambulance', '108')}"
             
             self.storage.save_triage_session(session_id, sess)
             return {
@@ -110,7 +116,7 @@ class MediAssistTriageOrchestrator:
                 sess["pending_followup"] = True
                 self.pending_followup = True
                 questions_formatted = "\n".join([f"• {q}" for q in followup["questions"]])
-                prompt_intro = "कृपया मुझे और समझने में मदद करें:" if language == "hi" else "To help assess your symptoms accurately, please answer:"
+                prompt_intro = "कृपया मुझे और समझने में मदद करें:" if active_lang == "hi" else "To help assess your symptoms accurately, please answer:"
                 
                 self.storage.save_triage_session(session_id, sess)
                 return {
@@ -167,7 +173,7 @@ class MediAssistTriageOrchestrator:
             adaptive_msg = self.llm_client.generate_adaptive_clarification(
                 top_predictions=validated_preds[:2],
                 conversation_text=combined_text,
-                language=language
+                language=active_lang
             )
             self.storage.save_triage_session(session_id, sess)
             return {
@@ -202,7 +208,7 @@ class MediAssistTriageOrchestrator:
         final_response = self.llm_client.generate_triage_response(
             decision_bundle=decision_bundle,
             timeline=profile.get("timeline", {}),
-            language=language
+            language=active_lang
         )
 
         self.storage.save_triage_session(session_id, sess)

@@ -25,6 +25,7 @@ interface ChatComposerProps {
   quotedMessage?: Message | null;
   onCancelQuote?: () => void;
   accentColor?: string;
+  language?: 'en' | 'hi';
 }
 
 export const ChatComposer: React.FC<ChatComposerProps> = ({
@@ -36,12 +37,24 @@ export const ChatComposer: React.FC<ChatComposerProps> = ({
   onUploadFile,
   quotedMessage,
   onCancelQuote,
-  accentColor = '#00a884'
+  accentColor = '#00a884',
+  language = 'en'
 }) => {
   const [showAttachments, setShowAttachments] = useState(false);
   const [showQuickPrompts, setShowQuickPrompts] = useState(true);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const hindiQuickPrompts = [
+    'सीने में तेज दर्द (इमरजेंसी चेक)',
+    '2 दिन से तेज बुखार और बदन दर्द',
+    'रक्तचाप (BP) और दिल की धड़कन जांच',
+    'खून की जांच (CBC रिपोर्ट) दिखाएं'
+  ];
+
+  const activeQuickPrompts = language === 'hi' ? hindiQuickPrompts : quickPrompts;
+  const activePlaceholder =
+    language === 'hi' ? 'अपने स्वास्थ्य लक्षण या प्रश्न हिन्दी में दर्ज करें...' : placeholder;
 
   // Auto-resize textarea
   useEffect(() => {
@@ -148,12 +161,12 @@ export const ChatComposer: React.FC<ChatComposerProps> = ({
       />
 
       {/* Quick Prompts Bar (Above Composer) */}
-      {showQuickPrompts && quickPrompts.length > 0 && !hasText && (
+      {showQuickPrompts && activeQuickPrompts.length > 0 && !hasText && (
         <div className="px-4 pt-2 pb-1 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
           <span className="text-[11px] font-medium text-[var(--text-muted)] shrink-0 mr-1">
-            Suggestions:
+            {language === 'hi' ? 'सुझाव:' : 'Suggestions:'}
           </span>
-          {quickPrompts.map((prompt, i) => (
+          {activeQuickPrompts.map((prompt, i) => (
             <motion.button
               key={i}
               whileTap={{ scale: 0.95 }}
@@ -276,7 +289,7 @@ export const ChatComposer: React.FC<ChatComposerProps> = ({
             value={draftValue}
             onChange={(e) => onDraftChange(e.target.value)}
             onKeyDown={handleKeyDown}
-            placeholder={placeholder}
+            placeholder={activePlaceholder}
             className="w-full resize-none bg-transparent outline-none text-[15px] leading-[20px] text-[var(--text-primary)] placeholder-[var(--text-placeholder)] overflow-y-auto no-scrollbar max-h-[130px]"
           />
         </div>
@@ -298,8 +311,14 @@ export const ChatComposer: React.FC<ChatComposerProps> = ({
             </motion.button>
           ) : (
             <button
-              title="Voice Input (Clinical Dictation)"
-              onClick={() => onDraftChange('Patient reports persistent dull headache for 2 days.')}
+              title={language === 'hi' ? 'बोलकर लक्षण दर्ज करें' : 'Voice Input (Clinical Dictation)'}
+              onClick={() =>
+                onDraftChange(
+                  language === 'hi'
+                    ? 'रोगी को 2 दिनों से तेज बुखार और लगातार सिरदर्द की शिकायत है।'
+                    : 'Patient reports persistent dull headache for 2 days.'
+                )
+              }
               className="w-10 h-10 rounded-full flex items-center justify-center text-[var(--icon-default)] hover:bg-[rgba(134,150,160,0.12)] transition-colors"
             >
               <Mic size={22} />

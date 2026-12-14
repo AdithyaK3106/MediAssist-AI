@@ -27,7 +27,8 @@ export async function sendChatMessage({
   sessionId = 'default_patient',
   latitude = 12.9716,
   longitude = 77.5946,
-  demographics
+  demographics,
+  language = 'en'
 }: {
   channelId: ChannelId;
   message: string;
@@ -35,6 +36,7 @@ export async function sendChatMessage({
   latitude?: number;
   longitude?: number;
   demographics?: Record<string, any>;
+  language?: 'en' | 'hi';
 }): Promise<ChatApiResponse> {
   const res = await fetch('/api/chat', {
     method: 'POST',
@@ -47,7 +49,8 @@ export async function sendChatMessage({
       session_id: sessionId,
       latitude,
       longitude,
-      demographics
+      demographics,
+      language
     }),
   });
 
@@ -103,6 +106,7 @@ export async function streamChatMessage({
   latitude = 12.9716,
   longitude = 77.5946,
   demographics,
+  language = 'en',
   onToken,
   onMeta,
   onComplete,
@@ -114,6 +118,7 @@ export async function streamChatMessage({
   latitude?: number;
   longitude?: number;
   demographics?: Record<string, any>;
+  language?: 'en' | 'hi';
   onToken: (token: string) => void;
   onMeta: (metadata: any) => void;
   onComplete?: () => void;
@@ -131,7 +136,8 @@ export async function streamChatMessage({
         session_id: sessionId,
         latitude,
         longitude,
-        demographics
+        demographics,
+        language
       }),
     });
 

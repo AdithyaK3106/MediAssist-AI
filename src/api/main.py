@@ -56,41 +56,49 @@ class ChatRequest(BaseModel):
     latitude: Optional[float] = 12.9716
     longitude: Optional[float] = 77.5946
     demographics: Optional[Dict[str, Any]] = None
+    language: Optional[str] = "en"
 
 class TriageRequest(BaseModel):
     message: str
     session_id: Optional[str] = "default_patient"
     latitude: Optional[float] = 12.9716
     longitude: Optional[float] = 77.5946
+    language: Optional[str] = "en"
 
 class CardioRequest(BaseModel):
-    sbp: int
-    dbp: int
+    sbp: Optional[int] = 120
+    dbp: Optional[int] = 80
     pulse: Optional[int] = 75
     age: Optional[int] = None
     session_id: Optional[str] = "default_patient"
     latitude: Optional[float] = 12.9716
     longitude: Optional[float] = 77.5946
+    message: Optional[str] = None
+    language: Optional[str] = "en"
 
 class NutriRequest(BaseModel):
+    message: Optional[str] = None
     weight_kg: Optional[float] = 65.0
     temperature_c: Optional[float] = 37.0
     age_years: Optional[int] = 30
     gender: Optional[str] = "male"
     fever_days: Optional[int] = 1
     session_id: Optional[str] = "default_patient"
+    language: Optional[str] = "en"
 
 class DermRequest(BaseModel):
     message: str
     lesion_site: Optional[str] = "general"
     blanching: Optional[bool] = True
     session_id: Optional[str] = "default_patient"
+    language: Optional[str] = "en"
 
 class LabTextRequest(BaseModel):
     report_text: str
     session_id: Optional[str] = "default_patient"
     age: Optional[int] = 30
     gender: Optional[str] = "male"
+    language: Optional[str] = "en"
 
 # ── ROOT & SYSTEM HEALTH ────────────────────────────────────────────────────
 @app.get("/")
@@ -180,13 +188,26 @@ async def reset_session(session_id: str = "default_patient"):
 async def process_triage(req: TriageRequest):
     session_id = req.session_id or "default_patient"
     ctx = context_bus.get_context(session_id)
+    
+    # Language selection (explicit preference or auto-detection)
+    lang = req.language or "en"
+    if lang != "hi":
+        has_devanagari = bool(re.search(r'[\u0900-\u097F]', req.message))
+        hindi_tokens = ["bukhar", "dard", "khansi", "ulti", "thand", "pet", "sar", "din", "se", "hai", "seene", "chhati", "saans", "behosh"]
+        if has_devanagari or any(token in req.message.lower().split() for token in hindi_tokens):
+            lang = "hi"
 
     # 1. Global Pre-Inference Emergency Safety Firewall
     emergency_res = firewall.evaluate(req.message)
     if emergency_res.get("is_emergency"):
         contacts = emergency_res.get("contacts", {})
-        guidance = emergency_res.get("guidance_en", "Critical Medical Emergency detected.")
-        contacts_text = f"\n\nEmergency Contacts: National Emergency: {contacts.get('national_emergency', '112')} | Ambulance: {contacts.get('ambulance', '108')}"
+        guidance = emergency_res.get("guidance_hi" if lang == "hi" else "guidance_en", "Critical Medical Emergency detected.")
+        if lang == "hi":
+            contacts_text = f"\n\nआपातकालीन संपर्क: राष्ट्रीय आपातकाल: {contacts.get('national_emergency', '112')} | एम्बुलेंस: {contacts.get('ambulance', '108')}"
+            quick_replies = ["112 पर आपातकालीन कॉल करें", "निकटतम इमरजेंसी वार्ड", "आपातकालीन प्राथमिक चिकित्सा"]
+        else:
+            contacts_text = f"\n\nEmergency Contacts: National Emergency: {contacts.get('national_emergency', '112')} | Ambulance: {contacts.get('ambulance', '108')}"
+            quick_replies = ["Call 112 Emergency", "Nearest ER Route", "Emergency First Aid"]
         
         # Route nearest emergency facilities
         emergency_hospitals = hospital_recommender.get_recommendations(
@@ -200,7 +221,7 @@ async def process_triage(req: TriageRequest):
             "message": guidance + contacts_text,
             "recommended_hospitals": emergency_hospitals,
             "referral_card": None,
-            "quick_replies": ["Call 112 Emergency", "Nearest ER Route", "Emergency First Aid"]
+            "quick_replies": quick_replies
         }
 
     # 2. Execute 5-Layer Master Orchestrator
@@ -208,7 +229,8 @@ async def process_triage(req: TriageRequest):
         user_message=req.message,
         session_id=session_id,
         user_lat=req.latitude,
-        user_lon=req.longitude
+        user_lon=req.longitude,
+        language=lang
     )
 
     # 3. Synchronize with Shared Context Bus
@@ -230,15 +252,15 @@ async def process_triage(req: TriageRequest):
     # 5. Dynamic Specialist Referral Cards
     referral_card = None
     q = req.message.lower()
-    if any(w in q for w in ["blood", "cbc", "platelet", "lab", "test", "report", "hemoglobin", "wbc"]):
+    if any(w in q for w in ["blood", "cbc", "platelet", "lab", "test", "report", "hemoglobin", "wbc", "khoon"]):
         referral_card = {
             "targetChannelId": "labs",
             "specialistName": "PathoLab AI — Lab Report Analyzer",
             "specialtyBadge": "[Labs]",
             "avatarColor": "#3b82f6",
-            "description": "Upload a CBC report or paste values to interpret platelets and infection markers.",
-            "buttonText": "Message PathoLab AI",
-            "promptPreset": "Please analyze my blood test report and CBC values."
+            "description": "अपनी सीबीसी रिपोर्ट अपलोड करें या प्लेटलेट्स और संक्रमण मार्करों की जांच करें।" if lang == "hi" else "Upload a CBC report or paste values to interpret platelets and infection markers.",
+            "buttonText": "पैथोलैब से परामर्श करें" if lang == "hi" else "Message PathoLab AI",
+            "promptPreset": "कृपया मेरी रक्त परीक्षण (CBC) रिपोर्ट का विश्लेषण करें।" if lang == "hi" else "Please analyze my blood test report and CBC values."
         }
     elif any(w in q for w in ["bp", "blood pressure", "heart", "pulse", "palpitation", "chest"]):
         referral_card = {
@@ -246,19 +268,19 @@ async def process_triage(req: TriageRequest):
             "specialistName": "CardioVitals — BP & Heart Tracker",
             "specialtyBadge": "[Vitals]",
             "avatarColor": "#ef4444",
-            "description": "Log blood pressure to calculate Mean Arterial Pressure (MAP) and AHA stage.",
-            "buttonText": "Message CardioVitals",
-            "promptPreset": "I want to log my blood pressure readings."
+            "description": "रक्तचाप (BP) दर्ज करें ताकि औसत धमनी दबाव (MAP) और हृदय स्थिति की गणना की जा सके।" if lang == "hi" else "Log blood pressure to calculate Mean Arterial Pressure (MAP) and AHA stage.",
+            "buttonText": "कार्डियोवाइटल्स से परामर्श करें" if lang == "hi" else "Message CardioVitals",
+            "promptPreset": "मैं अपना रक्तचाप (BP) रिकॉर्ड करना चाहता हूँ।" if lang == "hi" else "I want to log my blood pressure readings."
         }
-    elif any(w in q for w in ["skin", "rash", "itch", "spots", "acne", "hive", "mole", "sunburn"]):
+    elif any(w in q for w in ["skin", "rash", "itch", "spots", "acne", "hive", "mole", "sunburn", "khujli"]):
         referral_card = {
             "targetChannelId": "derm",
             "specialistName": "DermVision — Skin & Rash Triage",
             "specialtyBadge": "[Derm]",
             "avatarColor": "#ec4899",
-            "description": "Cutaneous symptom evaluation, lesion border analysis, and blanching tests.",
-            "buttonText": "Message DermVision",
-            "promptPreset": "I have a skin rash that started recently."
+            "description": "त्वचा पर चकत्ते, पित्ती या मुहांसों के लक्षणों की जांच के लिए संपर्क करें।" if lang == "hi" else "Morphological evaluation of rashes, urticaria, lesions, or acne.",
+            "buttonText": "डर्मविजन से परामर्श करें" if lang == "hi" else "Message DermVision",
+            "promptPreset": "मेरी त्वचा पर लाल चकत्ते और खुजली हो रही है।" if lang == "hi" else "I have a skin rash and itchiness."
         }
     elif triage_res.get("status") == "ASSESSMENT_COMPLETE":
         referral_card = {
@@ -309,13 +331,11 @@ async def process_cardio_vitals(req: CardioRequest):
         {"label": "AHA/ACC 2017 Stage", "value": hemo['aha_stage'], "status": hemo['status']}
     ]
 
-    reply_text = (
-        f"CardioVitals Hemodynamic Analysis:\n\n"
-        f"• Blood Pressure: {hemo['sbp']}/{hemo['dbp']} mmHg\n"
-        f"• Mean Arterial Pressure (MAP): {hemo['map']} mmHg — {hemo['perfusion_note']}\n"
-        f"• Pulse Pressure: {hemo['pulse_pressure']} mmHg\n"
-        f"• Classification: {hemo['aha_stage']}\n\n"
-        f"Clinical Guidance: {hemo['guidance']}"
+    reply_text = llm_client.generate_specialist_response(
+        persona="cardio",
+        user_message=req.message or f"Blood pressure reading {hemo['sbp']}/{hemo['dbp']} mmHg",
+        clinical_context=hemo,
+        language=req.language or "en"
     )
 
     return {
@@ -337,7 +357,8 @@ async def analyze_lab_report(
     report_text: Optional[str] = Form(None),
     session_id: str = Form("default_patient"),
     latitude: float = Form(12.9716),
-    longitude: float = Form(77.5946)
+    longitude: float = Form(77.5946),
+    language: Optional[str] = Form("en")
 ):
     ctx = context_bus.get_context(session_id)
     demographics = ctx.demographics
@@ -372,12 +393,11 @@ async def analyze_lab_report(
     )
     ctx.recommended_hospitals = lab_hospitals
 
-    reply_text = (
-        "PathoLab AI Biomarker Grading & Interpretation:\n\n"
-        "• Platelets & Coagulation: Evaluated against WHO Dengue criteria (Normal: >=150,000 /µL).\n"
-        "• Total Leukocytes (WBC): CLSI reference window (4,000–11,000 /µL).\n"
-        "• Erythrocyte Sedimentation Rate (ESR): Calculated via Miller's age-adjusted formula.\n\n"
-        "Please correlate with clinical symptoms from Dr. Aegis (General Triage)."
+    reply_text = llm_client.generate_specialist_response(
+        persona="labs",
+        user_message=report_text or "Laboratory blood report biomarker review",
+        clinical_context=analysis,
+        language=language or "en"
     )
 
     return {
@@ -424,14 +444,14 @@ async def evaluate_derm_symptoms(req: DermRequest):
             "quick_replies": ["Call 112 Emergency", "Nearest Casualty Route"]
         }
 
-    reply_text = (
-        "DermVision Cutaneous Assessment:\n\n"
-        "• Lesion Demarcation: Blanching test is positive, suggesting non-purpuric inflammatory vasodilation (contact dermatitis, heat rash, or viral exanthem).\n"
-        "• Non-Pharmacological Interventions:\n"
-        "  1. Apply cool, clean water compresses for 10–15 minutes.\n"
-        "  2. Avoid harsh chemical cleansers or vigorous scrubbing.\n"
-        "  3. Do not scratch to prevent secondary bacterial impetiginization.\n\n"
-        "Note: We do not prescribe medications. If redness spreads or blistering develops, visit a dermatology clinic."
+    reply_text = llm_client.generate_specialist_response(
+        persona="derm",
+        user_message=req.message,
+        clinical_context={
+            "lesion_site": req.lesion_site,
+            "blanching": req.blanching
+        },
+        language=req.language or "en"
     )
 
     return {
@@ -462,17 +482,11 @@ async def generate_nutri_plan(req: NutriRequest):
         user_lat=12.9716, user_lon=77.5946, persona="nutri", top_k=3
     )
 
-    reply_text = (
-        f"NutriCare Clinical Hydration & Recovery Protocol:\n\n"
-        f"• Target Daily Fluids: {plan['total_target_fluid_liters']} Liters/day\n"
-        f"  (Baseline: {plan['base_fluid_ml']} mL + Febrile Insensible Loss: {plan['insensible_fever_loss_ml']} mL)\n"
-        f"• Basal Energy Requirement: {plan['bmr_kcal']} kcal/day (Recovery Goal: {plan['recovery_calories_kcal']} kcal)\n"
-        f"• Protein Target: {plan['protein_target_g']} g/day for immune and tissue repair\n\n"
-        f"Indian Therapeutic Recovery Meal Schedule:\n"
-        f"• Morning: Warm cumin water + 200 mL tender coconut water (natural potassium replenishment).\n"
-        f"• Lunch: Light Moong Dal Khichdi with a dash of ghee + fresh probiotic curd (supports gut microbiome).\n"
-        f"• Evening: Clear vegetable or lentil broth + roasted makhana (low-glycemic, anti-inflammatory).\n"
-        f"• Fluid Formula: {plan['who_ors_formula']} if managing dehydration."
+    reply_text = llm_client.generate_specialist_response(
+        persona="nutri",
+        user_message=req.message or "General clinical hydration and recovery diet plan",
+        clinical_context=plan,
+        language=req.language or "en"
     )
 
     return {
@@ -503,7 +517,8 @@ async def process_chat(req: ChatRequest):
             message=user_msg,
             session_id=session_id,
             latitude=req.latitude,
-            longitude=req.longitude
+            longitude=req.longitude,
+            language=req.language
         )
         return await process_triage(triage_req)
 
@@ -514,21 +529,24 @@ async def process_chat(req: ChatRequest):
             report_text=user_msg,
             session_id=session_id,
             latitude=req.latitude or 12.9716,
-            longitude=req.longitude or 77.5946
+            longitude=req.longitude or 77.5946,
+            language=req.language or "en"
         )
 
     # 3. CHANNEL: CARDIO (CardioVitals)
     elif channel_id == "cardio":
         bp_match = re.search(r"(\d{2,3})\s*/\s*(\d{2,3})", user_msg)
-        sbp = int(bp_match.group(1)) if bp_match else 126
-        dbp = int(bp_match.group(2)) if bp_match else 82
+        sbp = int(bp_match.group(1)) if bp_match else 120
+        dbp = int(bp_match.group(2)) if bp_match else 80
         
         cardio_req = CardioRequest(
             sbp=sbp,
             dbp=dbp,
             session_id=session_id,
             latitude=req.latitude,
-            longitude=req.longitude
+            longitude=req.longitude,
+            message=user_msg,
+            language=req.language or "en"
         )
         return await process_cardio_vitals(cardio_req)
 
@@ -536,18 +554,21 @@ async def process_chat(req: ChatRequest):
     elif channel_id == "derm":
         derm_req = DermRequest(
             message=user_msg,
-            session_id=session_id
+            session_id=session_id,
+            language=req.language or "en"
         )
         return await evaluate_derm_symptoms(derm_req)
 
     # 5. CHANNEL: NUTRI (NutriCare)
     elif channel_id == "nutri":
         nutri_req = NutriRequest(
+            message=user_msg,
             weight_kg=ctx.demographics.get("weight_kg", 65.0),
-            temperature_c=37.8 if "fever" in user_msg.lower() else 37.0,
+            temperature_c=37.8 if ("fever" in user_msg.lower() or "bukhar" in user_msg.lower()) else 37.0,
             age_years=ctx.demographics.get("age", 30),
             gender=ctx.demographics.get("gender", "male"),
-            session_id=session_id
+            session_id=session_id,
+            language=req.language or "en"
         )
         return await generate_nutri_plan(nutri_req)
 

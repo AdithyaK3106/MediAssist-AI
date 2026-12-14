@@ -1,0 +1,32 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "test_size": 2144,
+  "val_size": 2143,
+  "num_classes": 66,
+  "top1_acc": 95.52,
+  "top3_acc": 97.43,
+  "macro_f1": 95.9,
+  "weighted_f1": 95.9,
+  "raw_ece": 4.1,
+  "raw_mce": 25.84,
+  "raw_top1_brier": 0.0147,
+  "raw_multiclass_brier": 0.0542,
+  "optimal_T": 1.0,
+  "cal_ece": 4.1,
+  "cal_mce": 25.84,
+  "cal_top1_brier": 0.0147,
+  "cal_multiclass_brier": 0.0542,
+  "layer2_firewall_ms": 1.32,
+  "layer3_pubmedbert_rtx4060_gpu_ms": 4.78,
+  "layer3_pubmedbert_int8_onnx_ms": 6.74,
+  "layer4_decision_ms": 1.65,
+  "local_core_gpu_ms": 7.75,
+  "local_core_onnx_ms": 9.71,
+  "e2e_ollama_runs_s": [
+    17.07,
+    31.31,
+    17.22
+  ],
+  "e2e_ollama_mean_s": 21.87,
+  "e2e_emergency_veto_s": 17.32
+}

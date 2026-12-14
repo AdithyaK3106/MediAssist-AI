@@ -12,7 +12,8 @@ export async function POST(req: NextRequest) {
       channel_id = 'triage',
       session_id = 'user_session',
       latitude = 12.9716,
-      longitude = 77.5946
+      longitude = 77.5946,
+      language = 'en'
     } = body;
 
     if (!message || typeof message !== 'string') {
@@ -35,6 +36,7 @@ export async function POST(req: NextRequest) {
           session_id,
           latitude,
           longitude,
+          language,
         }),
         signal: controller.signal,
       });
@@ -55,7 +57,8 @@ export async function POST(req: NextRequest) {
     }
 
     // 2. Intelligent Built-in Fallback Streaming
-    const fallbackReply = await generateSpecialistReply(channel_id as ChannelId, message);
+    const fallbackReply = await generateSpecialistReply(channel_id as ChannelId, message, language as 'en' | 'hi');
+    const isEmergency = Boolean(fallbackReply.is_emergency);
     const fullText = fallbackReply.text || 'Clinical assessment processed.';
     const words = fullText.match(/\S+|\s+/g) || [fullText];
 
@@ -71,14 +74,14 @@ export async function POST(req: NextRequest) {
 
         const metaPayload = JSON.stringify({
           type: 'meta',
-          status: 'SUCCESS',
+          status: isEmergency ? 'EMERGENCY_OVERRIDE' : 'SUCCESS',
           channel_id,
           referral_card: fallbackReply.referralCard || null,
           vitals_summary: fallbackReply.vitalsSummary || null,
           recommended_hospitals: null,
           citation: null,
           quick_replies: fallbackReply.quickReplies || null,
-          is_emergency: false,
+          is_emergency: isEmergency,
           source: 'local_clinical_engine'
         });
         controller.enqueue(encoder.encode(`data: ${metaPayload}\n\n`));

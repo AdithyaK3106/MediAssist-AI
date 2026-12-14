@@ -11,7 +11,9 @@ import {
   Phone,
   BookOpen,
   MapPin,
-  ShieldCheck
+  ShieldCheck,
+  AlertTriangle,
+  PhoneCall
 } from 'lucide-react';
 import { Message, ChannelId } from '@/types/chat';
 import { TailIn, TailOut, DoubleTick } from '@/components/icons/WhatsAppIcons';
@@ -23,6 +25,10 @@ interface MessageBubbleProps {
   onSwitchSpecialist: (targetId: ChannelId, presetText?: string) => void;
   onQuickReplyClick?: (text: string) => void;
   onQuoteReply?: (message: Message) => void;
+}
+
+function isHindiText(text: string): boolean {
+  return /[\u0900-\u097F]/.test(text || '');
 }
 
 function renderFormattedContent(rawText: string) {
@@ -46,12 +52,33 @@ function renderFormattedContent(rawText: string) {
 
         // Section header recognition
         const bare = trimmed.replace(/^[\s*#\-•]+/, '').replace(/[\s*:]+$/, '');
-        const isMainTitle = bare === 'Clinical Triage Assessment' || bare === 'प्रारंभिक स्वास्थ्य विश्लेषण';
-        const isStandaloneHeader = /^(?:Suspected Conditions|Top Possible Conditions|Possible Conditions|Clinical Rationale|Urgency Level|Recommended Action|Supportive Self-Care Guidelines|Red-Flag Warning Signs|When to Seek Immediate Care|Caution|Medical Disclaimer|Nearest Hospitals|संभावित स्थितियां|चिकित्सीय कारण|आवश्यकता स्तर|सलाह|सहायक घरेलू देखभाल|डॉक्टर को कब तुरंत दिखाएं|चिकित्सा अस्वीकरण)$/i.test(bare);
+        const isMainTitle =
+          bare === 'Clinical Triage Assessment' ||
+          bare === 'प्रारंभिक स्वास्थ्य विश्लेषण' ||
+          bare === 'Emergency Medical Assessment' ||
+          bare === 'आपातकालीन चिकित्सा मूल्यांकन' ||
+          bare === 'Emergency Veto Override' ||
+          bare === 'Critical Medical Emergency' ||
+          bare === 'गंभीर चिकित्सीय आपातकाल' ||
+          bare === 'आपातकालीन सुरक्षा चेतावनी';
+
+        const isEmergencyTitle =
+          bare.toLowerCase().includes('emergency') ||
+          bare.includes('आपातकाल') ||
+          bare.toLowerCase().includes('veto override');
+
+        const isStandaloneHeader = /^(?:Suspected Conditions|Top Possible Conditions|Possible Conditions|Clinical Rationale|Urgency Level|Recommended Action|Supportive Self-Care Guidelines|Red-Flag Warning Signs|When to Seek Immediate Care|Caution|Medical Disclaimer|Nearest Hospitals|Emergency Contacts|Immediate Emergency Instructions|संभावित स्थितियां|चिकित्सीय कारण|आवश्यकता स्तर|सलाह|सहायक घरेलू देखभाल|डॉक्टर को कब तुरंत दिखाएं|चिकित्सा अस्वीकरण|आपातकालीन संपर्क|तत्काल आपातकालीन निर्देश|आपातकालीन सुरक्षा निर्देश)$/i.test(bare);
 
         if (isMainTitle) {
           return (
-            <div key={lineIdx} className="font-bold text-[14.5px] text-[#00a884] pb-1 border-b border-[var(--border-subtle)]">
+            <div
+              key={lineIdx}
+              className={`font-bold text-[14.5px] pb-1 border-b ${
+                isEmergencyTitle
+                  ? 'text-red-600 dark:text-red-400 border-red-300 dark:border-red-800'
+                  : 'text-[#00a884] border-[var(--border-subtle)]'
+              }`}
+            >
               {bare}
             </div>
           );
@@ -59,7 +86,14 @@ function renderFormattedContent(rawText: string) {
 
         if (isStandaloneHeader) {
           return (
-            <div key={lineIdx} className="font-semibold text-[13.5px] text-[var(--text-primary)] mt-2 pt-0.5">
+            <div
+              key={lineIdx}
+              className={`font-semibold text-[13.5px] mt-2 pt-0.5 ${
+                bare.toLowerCase().includes('emergency') || bare.includes('आपातकाल')
+                  ? 'text-red-600 dark:text-red-400'
+                  : 'text-[var(--text-primary)]'
+              }`}
+            >
               {bare}:
             </div>
           );
@@ -106,6 +140,8 @@ export const MessageBubble: React.FC<MessageBubbleProps> = ({
   const [copied, setCopied] = useState(false);
 
   const isUser = message.sender === 'user';
+  const isEmergency = Boolean(message.clinicalAlert || message.is_emergency);
+  const isHindi = isHindiText(message.text) || message.language === 'hi';
 
   const handleCopy = () => {
     navigator.clipboard.writeText(message.text);
@@ -136,6 +172,10 @@ export const MessageBubble: React.FC<MessageBubbleProps> = ({
         animate={{ opacity: 1, scale: 1, x: 0, y: 0 }}
         transition={{ type: 'spring', stiffness: 500, damping: 32 }}
         className={`relative max-w-[88%] md:max-w-[75%] lg:max-w-[65%] px-2.5 pt-1.5 pb-2 text-[14.2px] leading-[19px] select-text break-words shadow-sm transition-colors ${
+          isEmergency
+            ? 'border-2 border-red-500/80 shadow-red-500/10 '
+            : ''
+        }${
           isUser
             ? `bg-[var(--bubble-outgoing)] text-[var(--text-primary)] ${
                 isFirstInGroup ? 'rounded-[7.5px] rounded-tr-none' : 'rounded-[7.5px]'
@@ -228,6 +268,41 @@ export const MessageBubble: React.FC<MessageBubbleProps> = ({
             <p className="text-[var(--text-secondary)] truncate">
               {message.quotedMessage.text}
             </p>
+          </div>
+        )}
+
+        {/* Critical Emergency Action Banner */}
+        {isEmergency && (
+          <div className="mb-2.5 p-3 rounded-lg border-2 border-red-500 bg-red-50 dark:bg-red-950/60 text-red-900 dark:text-red-100 select-none shadow-sm">
+            <div className="flex items-center gap-2 mb-1.5 font-bold text-[13.5px] uppercase tracking-wide text-red-600 dark:text-red-400">
+              <AlertTriangle size={18} className="shrink-0 text-red-600 dark:text-red-400 animate-pulse" />
+              <span>
+                {isHindi
+                  ? 'गंभीर चिकित्सीय आपातकाल — तुरंत सहायता लें'
+                  : 'Critical Medical Emergency — Immediate Care Required'}
+              </span>
+            </div>
+            <p className="text-[12px] text-red-700 dark:text-red-300 mb-2.5 leading-snug">
+              {isHindi
+                ? 'लक्षणों के आधार पर तत्काल अस्पताल आपातकालीन विभाग (ER) की आवश्यकता है। कृपया तुरंत 112 या 108 पर संपर्क करें।'
+                : 'Immediate emergency room (ER) resuscitation is required based on reported acute symptoms. Do not delay care.'}
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <a
+                href="tel:112"
+                className="flex-1 min-w-[130px] flex items-center justify-center gap-1.5 py-2 px-3 rounded-md bg-red-600 hover:bg-red-700 text-white font-bold text-[12.5px] shadow-sm transition-transform active:scale-95 no-underline"
+              >
+                <PhoneCall size={14} />
+                <span>{isHindi ? '112 आपातकालीन कॉल' : 'Call 112 (National)'}</span>
+              </a>
+              <a
+                href="tel:108"
+                className="flex-1 min-w-[130px] flex items-center justify-center gap-1.5 py-2 px-3 rounded-md bg-amber-600 hover:bg-amber-700 text-white font-bold text-[12.5px] shadow-sm transition-transform active:scale-95 no-underline"
+              >
+                <PhoneCall size={14} />
+                <span>{isHindi ? '108 एम्बुलेंस' : 'Call 108 (Ambulance)'}</span>
+              </a>
+            </div>
           </div>
         )}
 

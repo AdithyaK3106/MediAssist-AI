@@ -9,7 +9,8 @@ import {
   Info,
   MapPin,
   ChevronDown,
-  Check
+  Check,
+  Globe
 } from 'lucide-react';
 import { SpecialistChannel } from '@/types/chat';
 import { SpecialistAvatar } from '@/components/common/SpecialistAvatar';
@@ -20,6 +21,8 @@ interface ChatHeaderProps {
   channel: SpecialistChannel;
   currentZone?: BangaloreZone;
   onSelectZone?: (zone: BangaloreZone) => void;
+  language?: 'en' | 'hi';
+  onToggleLanguage?: (lang: 'en' | 'hi') => void;
   onToggleDrawer: () => void;
   onClearChat?: () => void;
   onExportChat?: () => void;
@@ -30,6 +33,8 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
   channel,
   currentZone = BANGALORE_ZONES[0],
   onSelectZone,
+  language = 'en',
+  onToggleLanguage,
   onToggleDrawer,
   onClearChat,
   onExportChat,
@@ -89,8 +94,28 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
         </div>
       </div>
 
-      {/* Right Controls: Bangalore Quick-Zone Selector + Action Icons */}
+      {/* Right Controls: Bangalore Quick-Zone Selector + Language Toggle + Action Icons */}
       <div className="flex items-center gap-2 text-[var(--icon-default)]">
+        {/* Language Toggle Button (Hindi / English) */}
+        <motion.button
+          whileTap={{ scale: 0.94 }}
+          onClick={() => onToggleLanguage?.(language === 'hi' ? 'en' : 'hi')}
+          title={
+            language === 'hi'
+              ? 'Switch consultation language to English'
+              : 'परामर्श की भाषा हिन्दी में बदलें (Force Hindi Mode)'
+          }
+          className="flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-[12px] font-semibold transition-all shadow-xs"
+          style={{
+            backgroundColor: language === 'hi' ? 'rgba(0, 168, 132, 0.16)' : 'var(--bg-sidebar)',
+            borderColor: language === 'hi' ? '#00a884' : 'var(--border-subtle)',
+            color: language === 'hi' ? '#00a884' : 'var(--text-primary)'
+          }}
+        >
+          <Globe size={13} className={language === 'hi' ? 'text-[#00a884]' : 'text-[var(--text-muted)]'} />
+          <span className="font-bold">{language === 'hi' ? 'हिन्दी' : 'EN | हिन्दी'}</span>
+        </motion.button>
+
         {/* Bangalore Quick-Zone Location Pill Selector */}
         <div className="relative">
           <motion.button
